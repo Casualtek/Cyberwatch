@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Korea Exchange (KRX)",
+        "domain": "krx.co.kr",
+        "country": "KOR",
+        "summary": "La Korea Exchange (KRX), qui gère les infrastructures clés du marché du capital coréen, a subi une cyberattaque entraînant une fuite de données personnelles. L'incident a été détecté le 30 novembre 2026, suite à l'insertion de code malveillant dans son système de divulgation d'informations cotées. Jusqu'à présent, 138 personnes ont été identifiées comme victimes, et les informations divulguées incluent le nom et le numéro de téléphone de l'entreprise. La KRX a bloqué le point d'accès suspect immédiatement et a renforcé ses systèmes de surveillance. L'institution a présenté ses excuses officielles et a promis une réévaluation complète de ses mesures de sécurité pour prévenir de futurs incidents.",
+        "description": "",
+        "title": "한국거래소 해킹에 개인정보 138명 유출… 자본시장 사이버 보안 ‘비상’ - 충청시사신문",
+        "url": "https://www.csnnews.co.kr/news/articleView.html?idxno=34611",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-27",
         "victim": "College Board",
         "domain": "collegeboard.org",
