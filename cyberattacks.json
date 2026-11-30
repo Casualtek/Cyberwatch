@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "Ville de Reykjavík",
+        "domain": "reykjavik.is",
+        "country": "ISL",
+        "summary": "Les systèmes de services numériques de la ville de Reykjavík sont hors service suite à une cyberattaque sérieuse qui a touché certains systèmes informatiques de la ville la veille de la publication de l'article. Les équipes municipales collaborent avec Syndis et CERT-IS pour évaluer l'étendue de l'attaque, sécuriser les systèmes et rétablir les services. Des perturbations sont attendues dans les jours à venir, avec un espoir de restauration partielle des systèmes ce soir ou demain matin.",
+        "description": "",
+        "title": "Disruption to digital services due to a cyberattack",
+        "url": "https://www.reykjavik.is/en/news/2026/disruption-digital-services-due-cyberattack",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-28",
         "victim": "3Tecnos Tecnologia",
         "domain": "3tecnos.com.br",
