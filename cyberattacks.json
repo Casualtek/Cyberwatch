@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "Université",
+        "domain": "liverpool.ac.uk",
+        "country": "GBR",
+        "summary": "L'université a confirmé que des données ont été compromises suite à une activité suspect dans ses systèmes, ce qui a nécessité la réinitialisation des mots de passe pour le personnel et les étudiants le mercredi 25 novembre. Les spécialistes de la réponse aux incidents ont sécurisé le point d'accès initial et les investigations sont toujours en cours. Les autorités compétentes, dont l'ICO et le NCSC, ont été informées de cet incident.",
+        "description": "",
+        "title": "Update on Monday, 30 November: Cyber incident latest - University of Liverpool News",
+        "url": "https://news.liverpool.ac.uk/2026/11/30/update-on-monday-30-november-cyber-incident-latest/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Bank of Ghana",
         "domain": "bog.gov.gh",
