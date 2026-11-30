@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Kubii",
+        "domain": "kubii.fr",
+        "country": "FRA",
+        "summary": "Kubii, entreprise française spécialisée dans la vente de matériel électronique, a confirmé avoir été victime d'une cyberattaque. L'incident a entraîné un accès non autorisé à ses systèmes, exposant potentiellement des données clients telles que noms, adresses, dates de naissance, historiques de commandes, factures et mots de passe chiffrés. Kubii a supprimé un code malveillant et corrigé la faille de sécurité exploitée. L'entreprise est actuellement en cours d'investigation pour confirmer si les données ont été effectivement consultées ou copiées.",
+        "description": "",
+        "title": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+        "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-26",
         "victim": "Théâtre français de Toronto (TfT)",
         "domain": "theatrefrancais.com",
