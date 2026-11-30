@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "College Board",
+        "domain": "collegeboard.org",
+        "country": "USA",
+        "summary": "Le College Board, organisme américain qui organise les examens SAT et AP ainsi que le service de bourses universitaires, a confirmé avoir été victime d'une cyberattaque. Les pirates ont compromis les systèmes de création de comptes et de soumission de demandes de bourses, entraînant la fuite des informations de base de certains utilisateurs. Le College Board a suspendu l'inscription de nouveaux comptes. Bien que les données personnelles comme le nom et l'email aient été exposées, il n'y a pas de preuve que la base de données des résultats des examens ait été affectée. Les enquêteurs pensent que les pirates ont pu utiliser un outil d'intelligence artificielle open-source nommé ARTEX.",
+        "description": "",
+        "title": "美国大学委员会遭网络攻击 部分考生基本资料外泄 - Dosya Haber",
+        "url": "https://dosyahaber.com/post/zh-37d57d67-17537384584861",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-28",
         "victim": "JERA",
         "domain": "jera.co.jp",
