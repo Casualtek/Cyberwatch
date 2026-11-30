@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Shinhan Bank Việt Nam",
+        "domain": "shinhan.com.vn",
+        "country": "VNM",
+        "summary": "Shinhan Bank Việt Nam a subi une interruption de ses services bancaires en ligne. L'incident a début par une tentative d'intrusion externe détectée le 26 novembre 2026. Les problèmes de service ont commencé à apparaître le 26 novembre, et le 27 novembre, la banque a suspendu ses services en ligne pour une vérification et une maintenance d'urgence. Bien que la maintenance ait été officiellement terminée le 28 novembre, des perturbations sont réapparues le 30 novembre, jour où les besoins en transactions de fin de mois sont élevés. La banque a confirmé qu'aucune fuite de données ou dommage financier n'a été enregistré. Les services alternatifs comme les guichets automatiques et les transactions en agence ont été maintenus.",
+        "description": "",
+        "title": "Shinhan Bank Việt Nam gián đoạn dịch vụ 4 ngày liên tiếp sau khi bị tấn công mạng",
+        "url": "https://vietnamfinance.vn/shinhan-bank-viet-nam-gian-doan-dich-vu-4-ngay-lien-tiep-sau-no-luc-tan-cong-mang-d154438.html",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-22",
         "victim": "Éducation Software (KyoikuSW)",
         "domain": "kyoikusw.co.jp",
