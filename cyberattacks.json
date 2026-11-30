@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-22",
+        "victim": "Éducation Software (KyoikuSW)",
+        "domain": "kyoikusw.co.jp",
+        "country": "JPN",
+        "summary": "L'entreprise Éducation Software a annoncé le 25 novembre 2026 que certains de ses services sont temporairement suspendus suite à la détection d'activités d'accès non autorisés sur certains de ses serveurs. Les services « Kaiten Navi Cloud » et « CBT Navi » continuent de fonctionner normalement. Cette nouvelle incident fait suite à un précédent incident de rançongiciel en août 2026, qui avait affecté des serveurs dormants et potentiellement exposé 4 627 enregistrements de données (incluant noms, prénoms et numéros d'étudiant). Les causes exactes de l'intrusion de novembre et l'étendue de la fuite de données actuelle ne sont pas encore précisées.",
+        "description": "",
+        "title": "教育ソフトウェアのサーバーに不正アクセス、一部サービスを停止-8月にも休眠サーバーでランサムウェア被害|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/kyoikusw-unauthorized-access-service-suspension-2026/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Korea Exchange (KRX)",
         "domain": "krx.co.kr",
