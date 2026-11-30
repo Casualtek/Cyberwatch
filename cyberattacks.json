@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Bank of Ghana",
+        "domain": "bog.gov.gh",
+        "country": "GHA",
+        "summary": "La Banque du Ghana (BoG) a identifié les récentes perturbations des applications bancaires et des services USSD comme étant le résultat d'attaques de type « essaim d'agents » (agent swarm). Ces attaques sophistiquées impliquent plusieurs agents d'intelligence artificielle travaillant de concert pour mener des intrusions coordonnées, ce qui les rend difficiles à détecter car ils exploitent des identifiants valides et se fondent dans les opérations normales. En réponse, la BoG a ordonné aux institutions financières de déployer des systèmes de surveillance de fraude intelligents, a créé une équipe d'intervention d'urgence cyber 24h/24, et a élargi la couverture de son centre d'opérations de sécurité de l'industrie financière (FICSOC) à environ 900 institutions.",
+        "description": "",
+        "title": "BoG uncovers 'sophisticated' cyber-attack behind banking disruptions",
+        "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-10-08",
         "victim": "Vitec Hotellinx",
         "domain": "vitec-hotellinx.com",
