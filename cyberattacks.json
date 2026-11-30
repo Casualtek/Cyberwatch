@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-10-08",
+        "victim": "Vitec Hotellinx",
+        "domain": "vitec-hotellinx.com",
+        "country": "FIN",
+        "summary": "Plusieurs hôtels finlandais ont subi une fuite de données affectant les informations de leurs clients, dont noms et adresses e-mail. Il a été confirmé que la violation de données concerne principalement le système de réservation de Vitec Hotellinx, et concerne les réservations dont la date de survenue est le 6 octobre 2026 ou ultérieure. Les données compromises incluent les informations clients, les coordonnées et les dates de réservation, mais pas les informations de paiement. Les victimes ont également été ciblées par des messages d'hameçonnage (phishing) envoyés au nom de certains hôtels, comme Tahko Span et Santasport.",
+        "description": "",
+        "title": "Miehen puhelimeen kilahti outo viesti – nyt suomalaishotelli varoittaa asiakkaitaan",
+        "url": "https://www.is.fi/digitoday/tietoturva/art-2000012329422.html",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-26",
         "victim": "Shinhan Bank Việt Nam",
         "domain": "shinhan.com.vn",
