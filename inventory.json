@@ -336878,6 +336878,18 @@
         ]
     },
     {
+        "victim": "traconelectric.com",
+        "domain": "traconelectric.com",
+        "country": "HU",
+        "timeline": [
+            {
+                "date": "2026-10-09",
+                "type": "assessed",
+                "group": "safepay"
+            }
+        ]
+    },
+    {
         "victim": "tracsa.com.mx",
         "domain": "tracsa.com.mx",
         "country": "MX",
