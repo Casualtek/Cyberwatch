@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-11-29",
+        "victim": "Waterbury Public Schools",
+        "domain": "waterbury.k12.ct.us",
+        "country": "USA",
+        "summary": "Les écoles publiques de Waterbury, dans le Connecticut, ont mis ses systèmes hors ligne et restreint l'accès au réseau suite à la détection d'un incident de cybersécurité. Les autorités n'ont pas fourni de calendrier pour la restauration des services, mais ont notifié les forces de l'ordre et engagé des experts en cybersécurité pour évaluer l'incident. Le district compte environ 18 800 élèves pour l'année scolaire 2024-25.",
+        "description": "",
+        "title": "Waterbury Public Schools in Connecticut takes systems offline after cyber incident",
+        "url": "https://dysruptionhub.com/waterbury-schools-cyber-incident/",
+        "added": "2026-11-30"
+    },
+    {
+        "date": "2026-11-29",
         "victim": "BilimClass",
         "domain": "bilimclass.kz",
         "country": "KAZ",
