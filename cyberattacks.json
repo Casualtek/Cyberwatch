@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-11",
+        "victim": "Unimed Natal",
+        "domain": "unimed.natal.br",
+        "country": "BRA",
+        "summary": "Unimed Natal a reconnu un incident de cybersécurité qui a provoqué des défaillances dans ses connexions Internet et ses systèmes depuis le début de la journée du mercredi 11. L'institution a informé le public, le jeudi 12, que les services d'assistance et hospitaliers restent opérationnels, bien que des procédures alternatives soient utilisées dans certains cas. La coopérative a engagé des consultants spécialisés pour l'enquête, mais n'a pas encore précisé la cause de l'incident, les systèmes touchés, ou s'il y a eu accès non autorisé ou fuite de données. Le délai initial de rétablissement a dû être prolongé en raison de la complexité de l'événement.",
+        "description": "",
+        "title": "Unimed Natal investiga ataque cibernético após sistemas ficarem fora do ar",
+        "url": "https://www.bnewsrn.com.br/noticias/geral/unimed-natal-investiga-ataque-cibernetico-apos-sistemas-ficarem-fora-do-ar.html",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-28",
         "victim": "Ville d'Olching",
         "domain": "olching.de",
