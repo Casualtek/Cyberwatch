@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-28",
+        "victim": "JERA",
+        "domain": "jera.co.jp",
+        "country": "JPN",
+        "summary": "JERA, une grande entreprise de production d'énergie, a annoncé le 29 novembre 2026 qu'elle a subi une cyberattaque entraînant la fuite de 428 informations. L'incident, qui a été détecté vers le 28 novembre 2026 à 23h, concerne un accès non autorisé à un système utilisé par JERA. Bien que l'impact sur les installations de production d'énergie et l'approvisionnement en électricité ne soit pas rapporté à ce stade, l'entreprise est en cours d'enquête pour déterminer la nature et l'étendue des données compromises.",
+        "description": "",
+        "title": "発電大手 JERA（ジェラ）にサイバー攻撃、428件の情報流出を確認-発電設備の運転や電力供給への影響なし|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/jera-cyberattack-428-data-leak-202611/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-29",
         "victim": "Waterbury Public Schools",
         "domain": "waterbury.k12.ct.us",
