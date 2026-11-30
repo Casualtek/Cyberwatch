@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-11-27",
+        "victim": "Codau",
+        "domain": "codau.com.br",
+        "country": "BRA",
+        "summary": "A hacker attack has crippled the system of Codau, the meal voucher provider, wiping out all credit and debit data. The problem was detected by the BPF on Friday, November 27, 2026. Codau contacted the BPF and requested the suspension of the November transfers, scheduled for November 30. The company assures that no employee will be adversely affected, as the amounts will be deposited directly into their payroll accounts on Monday.",
+        "description": "",
+        "title": "Ataque cibernético na operadora do ticket da Codau",
+        "url": "https://jmonline.com.br/colunas/alternativa/ataque-cibernetico-na-operadora-do-ticket-da-codau-1.688863",
+        "added": "2026-11-30"
+    },
+    {
+        "date": "2026-11-27",
         "victim": "Cook County Court Portal",
         "domain": "cookcountyil.gov",
         "country": "USA",
