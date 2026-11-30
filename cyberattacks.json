@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-05",
+        "victim": "PanLink",
+        "domain": "panlink.se",
+        "country": "SWE",
+        "summary": "PanLink a détecté une violation de ses systèmes informatiques en Pologne au début du mois de novembre. Les attaquants ont copié des fichiers et menacent de les publier. Les opérations de production et de livraison se déroulent normalement. L'entreprise a signalé l'incident à la police et aux autorités compétentes, et travaille avec des spécialistes externes et des conseillers juridiques pour évaluer l'étendue de l'incident et assurer la conformité avec le RGPD.",
+        "description": "",
+        "title": "Post archive - Day: November 22, 2026",
+        "url": "https://panlink.se/2026/11/22/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Retirement Systems of Alabama (RSA)",
         "domain": "rsa.org",
