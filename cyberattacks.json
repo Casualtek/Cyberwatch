@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-28",
+        "victim": "Ville d'Olching",
+        "domain": "olching.de",
+        "country": "DEU",
+        "summary": "La ville d'Olching a été victime d'une cyberattaque étendue sur ses infrastructures informatiques, entraînant la mise hors service de divers services. Les attaquants ont obtenu un accès non autorisé aux systèmes de stockage de données des bureaux municipaux, affectant notamment les structures d'accueil pour enfants, les services des pompiers, le service des travaux publics et le centre social. Il est possible que des données personnelles, y compris des informations sensibles sur les citoyens, les enfants et les employés, aient été consultées, copiées ou utilisées à mauvais escient. La ville a mis en place des mesures pour contenir l'incident et rétablir la sécurité des systèmes, tout en prévenant les citoyens contre les tentatives de phishing et d'usurpation d'identité.",
+        "description": "",
+        "title": "Kitas lahmgelegt, Daten gestohlen: großflächiger Hacker-Angriff auf Olching - Stadt warnt ihre Bürger",
+        "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/olching-ort29215/kitas-lahmgelegt-daten-gestohlen-grossflaechiger-hacker-angriff-auf-die-stadt-olching-internet-cyber-94611729.html",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-25",
         "victim": "Ville de Reykjavík",
         "domain": "reykjavik.is",
