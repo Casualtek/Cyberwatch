@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-24",
+        "victim": "Ministero della Cultura",
+        "domain": "cultura.gov.it",
+        "country": "ITA",
+        "summary": "Le Ministère de la Culture a signalé qu'une cyberattaque a été détectée le 24 novembre 2026, affectant certains systèmes informatiques ministériels. Cette intrusion a entraîné un accès non autorisé et l'exfiltration de données personnelles stockées dans le système documentaire. Bien que l'acquisition de mots de passe en clair ne soit pas confirmée, des vérifications techniques sont en cours pour évaluer l'étendue réelle de la compromission. L'incident a été notifié au CSIRT Italia de l'Agence pour la Cybersécurité Nationale (ACN) et à l'Autorité Garante pour la protection des données personnelles.",
+        "description": "",
+        "title": "AVVISO AGLI INTERESSATI – COMUNICAZIONE DI UNA VIOLAZIONE DEI DATI PERSONALI (DATA BREACH), INCIDENTE DEL 24 NOVEMBRE 2026 - ai sensi dell'art. 34 del Regolamento (UE) 2016/679 (GDPR)",
+        "url": "https://cultura.gov.it/comunicato/avviso-agli-interessati-comunicazione-di-una-violazione-dei-dati-personali-data-breach-incidente-del-24-novembre-2026-ai-sensi-dellart-34-del-regolamento-ue-2016679-gdpr",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-25",
         "victim": "Université",
         "domain": "liverpool.ac.uk",
