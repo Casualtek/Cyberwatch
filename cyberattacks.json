@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Retirement Systems of Alabama (RSA)",
+        "domain": "rsa.org",
+        "country": "USA",
+        "summary": "Les systèmes de retraite de l'Alabama (RSA) ont identifié une tentative de cyberattaque sur leurs systèmes le lundi matin. En réponse, le site web des services en ligne des membres de RSA a été temporairement mis hors service pour permettre la mise en œuvre de mesures de sécurité. Les membres sont avertis de ne pas répondre à tout courriel demandant de réinitialiser leur mot de passe ou de fournir des informations personnelles.",
+        "description": "",
+        "title": "RSA identifies ‘attempted cyberattack’ on its systems",
+        "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-24",
         "victim": "Ministero della Cultura",
         "domain": "cultura.gov.it",
