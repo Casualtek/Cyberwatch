@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Théâtre français de Toronto (TfT)",
+        "domain": "theatrefrancais.com",
+        "country": "CAN",
+        "summary": "Le Théâtre français de Toronto (TfT) a signalé un incident de cybersécurité survenu le 26 novembre. Les pirates auraient pu accéder aux noms, adresses courriel et numéros de téléphone de ses clients. Le TfT a précisé que son système de billetterie et les informations de paiement n'ont pas été affectés. La police de Toronto est informée de l'incident. Il encourage à la vigilance « face à tout courriel ou message suspect qui semblerait provenir du TfT ou d'un groupe se faisant appeler WALL STREET RANSOM ».",
+        "description": "",
+        "title": "Le Théâtre français de Toronto victime d’une cyberattaque",
+        "url": "https://ici.radio-canada.ca/article/info/2304007/toronto-theatre-francais-cyberattaque-tft",
+        "added": "2026-11-30"
+    },
+    {
         "date": "2026-11-05",
         "victim": "PanLink",
         "domain": "panlink.se",
