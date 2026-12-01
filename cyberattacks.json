@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-09-30",
+        "victim": "Sagawa Express",
+        "domain": "sagawa.co.jp",
+        "country": "JPN",
+        "summary": "Le service de requête de colis de Sagawa Express a été victime d'un accès non autorisé le 21 juin 2026. L'entreprise a détecté l'intrusion le 30 septembre 2026. Les informations potentiellement compromises incluent des détails sur l'expéditeur et le destinataire (pour environ 100 jours), noms, adresses, numéros de téléphone. Plus de 53 millions d'enregistrements sont concernés.",
+        "description": "",
+        "title": "佐川急便「お荷物問い合わせサービス」不正アクセスにより情報流出の可能性、ウェブの荷物問い合わせなどを停止中",
+        "url": "https://internet.watch.impress.co.jp/docs/news/2145343.html",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Port of Rotterdam Authority",
         "domain": "portofrotterdam.com",
