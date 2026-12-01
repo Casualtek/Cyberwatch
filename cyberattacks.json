@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "Loft",
+        "domain": "loft.co.jp",
+        "country": "JPN",
+        "summary": "La société japonaise Loft a annoncé avoir détecté des signes d'accès non autorisé à son réseau le 27 novembre 2026. Suite à cette intrusion, elle a suspendu certaines fonctionnalités de son application, ainsi que ses boutiques en ligne « Loft Net Store » et « MoMA Design Store Online Store ». Au moment de l'annonce (17h le 27 novembre), il n'y avait pas de confirmation de fuite ou d'exfiltration de données clients. Les investigations se poursuivent, et des informations supplémentaires ont été communiquées le 30 novembre concernant l'impact sur les politiques de points et l'évaluation des niveaux d'adhérent. Les achats et points accumulés pendant la période de suspension seront crédités une fois la sécurité confirmée.",
+        "description": "",
+        "title": "ロフトにサイバー攻撃、ロフトネットストア・MoMA Design Storeオンラインストアを停止―アプリのポイント付与や商品発送にも影響|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/loft-cyberattack-online-store-app-suspension-202611/",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-25",
         "victim": "TWS (fournisseur de système pour la ville d'Ostende)",
         "domain": "twsbenelux.com",
