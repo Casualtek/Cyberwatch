@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-10",
+        "victim": "Sharpe Energy Solutions",
+        "domain": "sharpenergysolutions.com",
+        "country": "JPN",
+        "summary": "Sharpe Energy Solutions a publié un deuxième rapport concernant un accès non autorisé à son service de gestion d'énergie domestique (HEMS) « COCORO ENERGY ». L'incident a été détecté le 10 novembre 2026, entraînant la suspension de toutes les fonctionnalités du service. La société prévoit une reprise progressive du service à partir du 14 décembre 2026. Bien que les systèmes de panneaux solaires et les batteries continuent de fonctionner, les fonctions de contrôle par IA basées sur le cloud sont arrêtées. Au moment de la publication du rapport, aucune fuite de données personnelles ni manipulation non autorisée des équipements n'a été confirmée.",
+        "description": "",
+        "title": "シャープ「COCORO ENERGY」にサイバー攻撃、HEMSの全機能停止が長期化|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/sharp-cocoro-energy-cyberattack-hems-recovery-2026/",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-26",
         "victim": "Init Cloud Solutions",
         "domain": "initse.com",
