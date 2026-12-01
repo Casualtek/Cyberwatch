@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-11-30",
+        "victim": "Port of Rotterdam Authority",
+        "domain": "portofrotterdam.com",
+        "country": "NLD",
+        "summary": "L'Autorité du Port de Rotterdam enquête sur un incident de cybersécurité ayant entraîné l'accès aux données personnelles de ses employés. Les informations compromises incluent les noms, titres, numéros de téléphone professionnels et adresses e-mail des employés. Les autorités ont pris des mesures immédiates pour sécuriser les systèmes internes. Il est à noter que le trafic maritime du port n'est pas affecté et qu'aucune donnée de tiers (clients ou fournisseurs) n'a été compromise.",
+        "description": "",
+        "title": "The Port of Rotterdam Authority investigates cyber incident | Port of Rotterdam",
+        "url": "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
+        "added": "2026-12-01"
+    },
+    {
+        "date": "2026-11-30",
         "victim": "Uvaco (filiale de Grape King Bio Ltd)",
         "domain": "uvaco.com.my",
         "country": "MYS",
