@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-11-27",
+        "victim": "ENEOS",
+        "domain": "eneos.co.jp",
+        "country": "JPN",
+        "summary": "ENEOS a annoncé le 30 novembre 2026 une fuite de données provenant de serveurs de fichiers contenant des informations d'ENEOS et de ses sociétés affiliées. L'incident a été détecté le 27 novembre 2026, et les autorités sont en cours d'enquête sur l'étendue de la fuite, qui pourrait inclure des informations personnelles. À la date de l'annonce, aucun impact sur l'approvisionnement des produits ou les services n'a été confirmé.",
+        "description": "",
+        "title": "ENEOSホールディングスに不正アクセスによるサイバー攻撃、ファイルサーバから情報漏洩を確認 個人情報漏洩の可能性も|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/eneos_holdings_file_server_data_breach_20261130/",
+        "added": "2026-12-01"
+    },
+    {
+        "date": "2026-11-27",
         "victim": "Loft",
         "domain": "loft.co.jp",
         "country": "JPN",
