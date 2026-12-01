@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Init Cloud Solutions",
+        "domain": "initse.com",
+        "country": "DEU",
+        "summary": "Plusieurs applications de billetterie de transport public en Allemagne rencontrent des problèmes techniques depuis jeudi, car le prestataire de services Init Cloud Solutions est en cause. Bien que l'entreprise ait initialement parlé d'irrégularités sur un système allemand, des informations internes suggèrent qu'il s'agit d'une cyberattaque ciblée. Les données des clients pourraient être affectées, et des experts externes sont mobilisés pour contenir l'incident, entraînant une restriction temporaire de l'accès des clients aux données dans les systèmes du prestataire.",
+        "description": "",
+        "title": "Cyberangriff-Verdacht: Deutschlandticket-App weiter gestört - Dosya Haber",
+        "url": "https://dosyahaber.com/post/cyberangriff-verdacht-deutschlandticket-app-weiter-gestoert-17537384587797",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-19",
         "victim": "IIJ",
         "domain": "iij.ad.jp",
