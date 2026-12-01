@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Trail",
+        "domain": "getttrail.com",
+        "country": "NZL",
+        "summary": "Le système CRM de Trail, utilisé par plus de 1 300 conseillers en prêts hypothécaires, assurances et investissements, a été victime d'une cyberattaque. L'incident, survenu jeudi dernier, a forcé les conseillers à trouver des méthodes alternatives pour créer les formulaires de demande de prêt hypothécaire. Bien que l'activité suspect ait été détectée et que la plateforme ait été mise hors ligne par précaution, l'enquête de Trail n'a, à ce jour, révélé aucune preuve de prise de contrôle des comptes de conseillers, de clients ou du personnel.",
+        "description": "",
+        "title": "GoodReturns | NZ’s financial adviser news-item centre",
+        "url": "https://www.goodreturns.co.nz/article/trail-cyber-attack-puts-advisers-in-a-spin",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-27",
         "victim": "ENEOS",
         "domain": "eneos.co.jp",
