@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Uvaco (filiale de Grape King Bio Ltd)",
+        "domain": "uvaco.com.my",
+        "country": "MYS",
+        "summary": "La filiale Uvaco de la société de produits de santé et de nutrition, Grape King Bio (1707), a été victime d'une attaque réseau anormale ciblant son système de gestion des processus d'entreprise (BPM). Des données de certains membres ont été accédées sans autorisation. Les investigations préliminaires indiquent que moins de 100 dossiers ont été affectés. Uvaco a immédiatement désactivé le système et a engagé des consultants en cybersécurité externes pour l'enquête. L'entreprise prévoit d'informer les membres concernés par courrier électronique et estime que l'impact sur les finances, les opérations et les activités de Pouzhong n'est pas significatif. L'incident a été détecté le 30 novembre 2026.",
+        "description": "",
+        "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+        "url": "https://www.ithome.com.tw/news/180913",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-26",
         "victim": "inline",
         "domain": "inline.app",
