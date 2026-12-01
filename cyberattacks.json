@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-19",
+        "victim": "IIJ",
+        "domain": "iij.ad.jp",
+        "country": "JPN",
+        "summary": "IIJ a annoncé que son service MailSaaS destiné aux fournisseurs d'accès à Internet (ISP) et aux opérateurs de télévision par câble a été victime d'un accès non autorisé. Il est possible que les informations de connexion (adresses e-mail et mots de passe) de jusqu'à 309 342 utilisateurs, provenant d'un maximum de 13 entreprises, aient été compromises. L'incident a été détecté après que des utilisateurs ont signalé des activités suspectées le 19 novembre 2026, et le serveur concerné a été isolé le 26 novembre 2026. L'opérateur local Ehime CATV a également été affecté et a demandé à ses utilisateurs de changer leurs mots de passe. IIJ confirme que d'autres services, tels que IIJ Secure MX et IIJmio, n'ont pas été impactés par cette intrusion.",
+        "description": "",
+        "title": "IIJのメール基盤にサイバー攻撃、最大30万9,342件のメールアドレス・パスワードなどが情報漏洩の恐れ|セキュリティと情報漏洩のニュース-セキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/iij-mailsaas-202611/",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-26",
         "victim": "Trail",
         "domain": "getttrail.com",
