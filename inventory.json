@@ -349736,6 +349736,18 @@
         ]
     },
     {
+        "victim": "Valvo Electrical Supply Ltd",
+        "domain": "valvo.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-21",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Valvorobica Industirale S.p.A",
         "domain": "valvorobica.eu",
         "country": "IT",
