@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "TWS (fournisseur de système pour la ville d'Ostende)",
+        "domain": "twsbenelux.com",
+        "country": "BEL",
+        "summary": "La ville d'Ostende a alerté ses habitants suite à une cyberattaque qui a touché TWS, le fournisseur du système utilisé dans le parc de recyclage de Zandvoorde. Il est possible que des données personnelles aient été compromises, bien que l'on ne sache pas si des informations concernant les résidents d'Ostende sont parmi les données volées. L'enquête est en cours pour déterminer l'étendue de la fuite. La ville insiste sur la nécessité d'être vigilant face au phishing et aux fraudes numériques. Il est précisé que les autres services municipaux ne sont pas connectés au système du parc de recyclage de Zandvoorde, et que le parc de recyclage de Vuurtorenwijk n'est pas affecté par cet incident.",
+        "description": "",
+        "title": "Cyberaanval op systeem recyclagepark Zandvoorde: Oostende onderzoekt mogelijk datalek",
+        "url": "https://www.westnieuws.be/en/cyberaanval-op-systeem-recyclagepark-zandvoorde-oostende-onderzoekt-mogelijk-datalek/",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-09-30",
         "victim": "Sagawa Express",
         "domain": "sagawa.co.jp",
