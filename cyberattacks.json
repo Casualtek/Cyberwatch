@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-29",
+        "victim": "Agence numérique et d'information (Digitální a informační agentura)",
+        "domain": "dia.gov.cz",
+        "country": "CZE",
+        "summary": "L'Agence numérique et d'information de la République tchèque a annoncé que les portails citoyen, administration publique et eDoklady sont de nouveau accessibles suite à une cyberattaque survenue le dimanche. L'agence n'a pas divulgué de détails sur l'attaque pour préserver les preuves, et l'enquête est menée par la police et l'Office national de cybersécurité et d'information (NÚKIB). L'attaque a été signalée le dimanche matin, avec l'indication \"HACKED BY GOTHIC PANDA ENTERPRISES\", bien que l'implication de ce groupe de cyberespionnage chinois ne soit pas confirmée. L'agence s'est excusée pour le manque d'information détaillé.",
+        "description": "",
+        "title": "Portál občana po kybernetickém útoku znovu funguje | ČeskéNoviny.cz",
+        "url": "https://www.ceskenoviny.cz/zpravy/portal-obcana-zustane-po-kyberutoku-nepristupny-zrejme-do-pondelniho-rana/2908251",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-12-01",
         "victim": "Cypress Technology",
         "domain": "cypress.com.tw",
