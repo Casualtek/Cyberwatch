@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-28",
+        "victim": "Chunghwa Telecom",
+        "domain": "cht.com.tw",
+        "country": "TWN",
+        "summary": "Chunghwa Telecom, le plus grand opérateur télécom de Taïwan, a annoncé qu'un de ses systèmes (non classé comme infrastructure critique) a été attaqué par des pirates externes utilisant des outils d'IA automatisés, exposant potentiellement environ 46 000 enregistrements de données de participants à des tirages au sort passés, incluant noms, numéros d'identification nationale et téléphones, mais sans compte de mots de passe ni données de paiement. L'entreprise, qui a découvert l'incident lors d'une surveillance de routine, a activé son mécanisme de réponse, notifié les régulateurs, mandaté une société tierce pour l'expertise judiciaire et contacté les clients concernés par SMS, tout en renforçant la vérification KYC pour prévenir les usages frauduleux ; aucun élément ne prouve à ce jour que les données ont été détournées, et les réseaux centraux et services principaux restent intacts.",
+        "description": "",
+        "title": "",
+        "url": "https://finance.biggo.com/news/75b48702-6493-47ae-a40b-ef2a25ee3f61",
+        "added": "2026-12-01"
+    },
+    {
         "date": "2026-11-10",
         "victim": "Sharpe Energy Solutions",
         "domain": "sharpenergysolutions.com",
