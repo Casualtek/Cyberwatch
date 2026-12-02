@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "East Greenwich",
+        "domain": "eastgreenwichri.gov",
+        "country": "USA",
+        "summary": "Les autorités de East Greenwich ont mis hors service leurs systèmes informatiques suite à une cyberattaque découverte le mercredi 25 novembre 2026. Les services de messagerie sont actuellement indisponibles, et les autorités mènent une enquête pour déterminer si les données des résidents ont été compromises. Les services d'urgence et le système téléphonique restent opérationnels. Les résidents sont invités à rester vigilants face aux tentatives d'usurpation d'identité.",
+        "description": "",
+        "title": "East Greenwich, RI Cyber Attack Takes Town Systems Offline",
+        "url": "https://hoodline.com/2026/12/east-greenwich-shuts-down-town-computers-after-cyber-attack-hits-nov-25/",
+        "added": "2026-12-02"
+    },
+    {
         "date": "2026-11-27",
         "victim": "Ionos",
         "domain": "ionos.com",
