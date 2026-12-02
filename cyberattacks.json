@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "BRED Banque Populaire",
+        "domain": "bred.fr",
+        "country": "FRA",
+        "summary": "BRED Banque Populaire a été victime d'une attaque informatique le 1er décembre, entraînant une fuite de données. Suite à la détection de l'incident, la banque a suspendu temporairement l'accès à son portail bancaire en ligne et à son application, ainsi que certaines opérations pour prévenir la fraude. Les premières investigations n'ont révélé aucun impact financier ou opération frauduleux à ce stade.",
+        "description": "",
+        "title": "𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗧𝗜𝗢𝗡 - 𝗔𝗖𝗖𝗘̀𝗦 𝗔𝗨𝗫 𝗦𝗘𝗥𝗩𝗜𝗖𝗘𝗦 𝗕𝗥𝗘𝗗 𝗘𝗧 𝗔𝗣𝗣𝗟𝗜",
+        "url": "https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html",
+        "added": "2026-12-02"
+    },
+    {
         "date": "2026-11-29",
         "victim": "Agence numérique et d'information (Digitální a informační agentura)",
         "domain": "dia.gov.cz",
