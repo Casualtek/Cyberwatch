@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "Ionos",
+        "domain": "ionos.com",
+        "country": "DEU",
+        "summary": "Le fournisseur d'hébergement Ionos a été victime d'une cyberattaque qui a entraîné des perturbations de ses services. L'incident, qui a été signalé depuis au moins la semaine dernière, a été confirmé par l'entreprise. Les systèmes affectés incluent la Public Cloud, les serveurs Cloud, les VPS, le panneau de contrôle Cloud, les outils de support internes, les VPN-gateways et les Load Balancers. Ionos a confirmé que ses systèmes de sécurité ont détecté un accès non autorisé à sa Public Cloud et a pris des mesures pour protéger ses clients et ses systèmes internes. Il est actuellement inconnu si des données clients ont été exfiltrées. Les perturbations sont toujours en cours, et l'entreprise n'a pas fourni de calendrier précis pour la résolution du problème.",
+        "description": "",
+        "title": "Nach Cyberangriff: Ausfälle und Abschaltungen bei Ionos",
+        "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+        "added": "2026-12-02"
+    },
+    {
         "date": "2026-12-01",
         "victim": "BRED Banque Populaire",
         "domain": "bred.fr",
