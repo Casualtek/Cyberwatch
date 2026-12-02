@@ -26058,6 +26058,18 @@
         ]
     },
     {
+        "victim": "Antwerp House Dentistry",
+        "domain": "antwerphousedentistry.co.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Shiba"
+            }
+        ]
+    },
+    {
         "victim": "ANUBIS COSMETICS, S.L.",
         "domain": "anubis-cosmetics.com",
         "country": "ES",
@@ -34701,6 +34713,29 @@
                 "date": "2023-08-11",
                 "type": "assessed",
                 "group": "cactus"
+            }
+        ]
+    },
+    {
+        "victim": "au.bank.in",
+        "domain": "au.bank.in",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Scarlettgroup"
+            },
+            {
+                "date": "2026-11-10",
+                "type": "discovered",
+                "summary": "AU Small Finance Bank a été victime d'une cyberattaque et d'une fuite de données, selon des informations rapportées le 30 octobre 2026. Le groupe de hackers 'ScarlettGroup' a affirmé avoir volé des données sensibles de millions de clients, incluant des informations personnelles (PAN, Aadhaar), des relevés bancaires, des dossiers de prêts et des données d'employés. Bien que la banque ait déclaré que ses serveurs principaux étaient sécurisés, elle mène une enquête approfondie sur une fuite potentielle liée à une plateforme SaaS (Salesforce) utilisée pour les clients de prêts automobiles. La banque conseille aux clients de rester extrêmement vigilants face aux tentatives de fraude.",
+                "title": "धक्कादायक! AU Small Finance Bank च्या डेटावर हॅकर्सचा दरोडा; पॅन, आधार कार्डसह लाखो ग्राहकांची वैयक्तिक माहिती लीक झाल्याचा दावा",
+                "url": "https://marathi.timesnownews.com/india/au-small-finance-bank-data-compromised-hackers-allegedly-steal-pan-aadhaar-and-other-sensitive-customer-data-article-156434164/amp"
+            },
+            {
+                "date": "2026-10-30",
+                "type": "reported"
             }
         ]
     },
@@ -44049,6 +44084,18 @@
                 "date": "2023-12-07",
                 "type": "claimed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "Becker & Poliakoff",
+        "domain": "beckerlawyers.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Syntax"
             }
         ]
     },
@@ -73240,6 +73287,18 @@
         ]
     },
     {
+        "victim": "Circleville Police Department",
+        "domain": "circlevillepolice.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "Circulating Air",
         "domain": "circulatingair.com",
         "country": "US",
@@ -74559,14 +74618,19 @@
         ]
     },
     {
-        "victim": "claimtek.com",
+        "victim": "ClaimTek Systems",
         "domain": "claimtek.com",
-        "country": "",
+        "country": "US",
         "timeline": [
             {
                 "date": "2023-10-26",
                 "type": "claimed",
                 "group": "threeam"
+            },
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "rhysida"
             }
         ]
     },
@@ -80048,6 +80112,29 @@
         ]
     },
     {
+        "victim": "City of Columbia, SC",
+        "domain": "columbiasc.gov",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "qilin"
+            },
+            {
+                "date": "2026-10-22",
+                "type": "discovered",
+                "summary": "Un incident de sécurité réseau a perturbé les services en ligne de la ville de Columbia, en Caroline du Sud. Les services d'urgence, l'eau et les paiements en ligne sont restés opérationnels. Les perturbations ont affecté les demandes de services, les licences commerciales et les permis. Les autorités enquêtent, mais aucune compromission de données ou attribution d'attaquant n'a été confirmée.",
+                "title": "Network security incident disrupts Columbia’s online services in South Carolina",
+                "url": "https://dysruptionhub.com/columbia-south-carolina-security-outage/"
+            },
+            {
+                "date": "2026-10-20",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "Columbia Surgical Partners",
         "domain": "columbiasurgicalpartners.com",
         "country": "US",
@@ -85213,6 +85300,18 @@
         ]
     },
     {
+        "victim": "corp-smart.com",
+        "domain": "corp-smart.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "everstake"
+            }
+        ]
+    },
+    {
         "victim": "c******m.com",
         "domain": "corpcomm.com",
         "country": "US",
@@ -89264,6 +89363,18 @@
                 "date": "2026-05-10",
                 "type": "claimed",
                 "group": "lynx"
+            }
+        ]
+    },
+    {
+        "victim": "California School Boards Association",
+        "domain": "csba.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -132571,6 +132682,18 @@
         ]
     },
     {
+        "victim": "Friendly Senior Living",
+        "domain": "friendlyseniorliving.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Shiba"
+            }
+        ]
+    },
+    {
         "victim": "Friendship Christian School",
         "domain": "friendshipchristian.net",
         "country": "US",
@@ -173245,6 +173368,18 @@
         ]
     },
     {
+        "victim": "INTAX, Inc.",
+        "domain": "intax.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "rhysida"
+            }
+        ]
+    },
+    {
         "victim": "International Delights",
         "domain": "intdelights.com",
         "country": "US",
@@ -177149,6 +177284,18 @@
                 "date": "2024-11-01",
                 "type": "assessed",
                 "group": "frag"
+            }
+        ]
+    },
+    {
+        "victim": "IT Foods Industries",
+        "domain": "itfoods.co.th",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Shiba"
             }
         ]
     },
@@ -196684,6 +196831,18 @@
         ]
     },
     {
+        "victim": "LA PROFUMERIA SRL",
+        "domain": "laprofumeriasrl.com",
+        "country": "IT",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "emperador"
+            }
+        ]
+    },
+    {
         "victim": "la providence",
         "domain": "laprovidence-blois.fr",
         "country": "FR",
@@ -201550,6 +201709,18 @@
                 "date": "2026-06-25",
                 "type": "claimed",
                 "group": "incransom"
+            }
+        ]
+    },
+    {
+        "victim": "LifeFone",
+        "domain": "lifefone.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -207204,6 +207375,18 @@
                 "date": "2026-03-10",
                 "type": "claimed",
                 "group": "dragonforce"
+            }
+        ]
+    },
+    {
+        "victim": "MAA Group Consulting Engineers",
+        "domain": "maaconsultants.com",
+        "country": "TW",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "emperador"
             }
         ]
     },
@@ -227513,6 +227696,18 @@
         ]
     },
     {
+        "victim": "Morgan White Group",
+        "domain": "morganwhite.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Shiba"
+            }
+        ]
+    },
+    {
         "victim": "Morgenstern AG",
         "domain": "morgenstern.de",
         "country": "DE",
@@ -232754,6 +232949,18 @@
                 "date": "2026-06-25",
                 "type": "claimed",
                 "group": "anubis"
+            }
+        ]
+    },
+    {
+        "victim": "National Association of Credit Management",
+        "domain": "nacm.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -270491,6 +270698,18 @@
         ]
     },
     {
+        "victim": "Programs for Parents, Inc.",
+        "domain": "programsforparents.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "www.progress-security.com",
         "domain": "progress-security.com",
         "country": "DE",
@@ -271442,6 +271661,18 @@
                 "date": "2023-03-06",
                 "type": "claimed",
                 "group": "royal"
+            }
+        ]
+    },
+    {
+        "victim": "Proterial",
+        "domain": "proterial.com",
+        "country": "JP",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -285423,6 +285654,18 @@
                 "date": "2024-09-10",
                 "type": "assessed",
                 "group": "ransomhub"
+            }
+        ]
+    },
+    {
+        "victim": "rolly.io",
+        "domain": "rolly.io",
+        "country": "CR",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Whitearmor"
             }
         ]
     },
@@ -310536,6 +310779,18 @@
         ]
     },
     {
+        "victim": "South Weber City",
+        "domain": "southwebercity.gov",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "Southwest Tennessee Community College (SWTCC)",
         "domain": "southwest.tn.edu",
         "country": "US",
@@ -319710,6 +319965,18 @@
         ]
     },
     {
+        "victim": "sunnybrook.ca",
+        "domain": "sunnybrook.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Scarlettgroup"
+            }
+        ]
+    },
+    {
         "victim": "sunnydayssunshinecenter.com",
         "domain": "sunnydayssunshinecenter.com",
         "country": "US",
@@ -320782,6 +321049,18 @@
                 "date": "2023-11-28",
                 "type": "claimed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "susannecerda.com",
+        "domain": "susannecerda.com",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-10-28",
+                "type": "claimed",
+                "group": "lockbit5"
             }
         ]
     },
@@ -325860,7 +326139,7 @@
         ]
     },
     {
-        "victim": "TDS",
+        "victim": "TDS Telecommunications LLC.",
         "domain": "tdstelecom.com",
         "country": "US",
         "timeline": [
@@ -325868,6 +326147,11 @@
                 "date": "2026-05-09",
                 "type": "claimed",
                 "group": "thegentlemen"
+            },
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Global Secret Group"
             }
         ]
     },
@@ -336656,6 +336940,29 @@
         ]
     },
     {
+        "victim": "Terrebonne Parish Government",
+        "domain": "tpcg.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Booba Project"
+            },
+            {
+                "date": "2026-10-01",
+                "type": "discovered",
+                "summary": "Le gouvernement du comté de Terrebonne a été victime d'une cyberattaque qui a mis ses systèmes hors ligne. L'incident, survenu le 30 septembre, est actuellement sous enquête de la part du Bureau de la sécurité intérieure de l'État de Louisiane. Il n'est pas encore connu si des informations personnelles ont été compromises.",
+                "title": "Terrebonne Parish Government offline after cyber attack",
+                "url": "https://www.houmatoday.com/story/news/crime/2026/09/30/terrebonne-parish-government-hit-by-cyber-attack-goes-offline/92029494007/"
+            },
+            {
+                "date": "2026-09-30",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "tpgagedcare.com.au",
         "domain": "tpgagedcare.com.au",
         "country": "AU",
@@ -343320,6 +343627,18 @@
                 "date": "2023-12-14",
                 "type": "assessed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Udima",
+        "domain": "udima.es",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-10-28",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -352848,6 +353167,18 @@
         ]
     },
     {
+        "victim": "www.viehhauser-kfz.at",
+        "domain": "viehhauser-kfz.at",
+        "country": "AT",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "krybit"
+            }
+        ]
+    },
+    {
         "victim": "viennaairport.com",
         "domain": "viennaairport.com",
         "country": "AT",
@@ -356523,6 +356854,18 @@
                 "date": "2023-12-05",
                 "type": "assessed",
                 "group": "blackbasta"
+            }
+        ]
+    },
+    {
+        "victim": "W Interactive",
+        "domain": "w-interactive.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-28",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -367656,6 +367999,18 @@
             {
                 "date": "2026-01-22",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "xspringcapital.com",
+        "domain": "xspringcapital.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-10-28",
+                "type": "claimed",
+                "group": "lockbit5"
             }
         ]
     },
