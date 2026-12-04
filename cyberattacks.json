@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "DoorDash",
+        "domain": "doordash.com",
+        "country": "USA",
+        "summary": "DoorDash a subi une cyberattaque impliquant l'utilisation d'outils d'intelligence artificielle, entraînant le vol des renseignements personnels de certains clients. Les données compromises incluent des noms, numéros de téléphone, adresses courriel et adresses de livraison. L'entreprise assure que les informations bancaires, les mots de passe, les numéros d'identification gouvernementaux et les données de permis de conduire n'ont pas été affectés. L'incident s'est déroulé entre le 22 octobre et le 25 novembre. DoorDash a corrigé les systèmes et collaboré avec les autorités, tout en invitant les clients à rester vigilants contre le hameçonnage.",
+        "description": "",
+        "title": "Cyberattaque chez DoorDash: des renseignements personnels de clients volés",
+        "url": "https://www.qub.ca/article/cyberattaque-chez-doordash-des-renseignements-personnels-de-clients-compromis-414262275",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Business Engineering (B-EN-G)",
         "domain": "b-en-g.co.jp",
