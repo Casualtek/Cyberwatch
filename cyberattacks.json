@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Intersolve",
+        "domain": "intersolve.com",
+        "country": "NLD",
+        "summary": "Intersolve, le plus grand fournisseur de cartes cadeaux aux Pays-Bas, a été victime d'une cyberattaque qui a rendu impossible l'échange de cartes cadeaux dans de nombreux grands magasins. L'incident, survenu la veille de la publication, a conduit l'entreprise à mettre son plateforme hors ligne pour enquête. Il est actuellement inconnu si des données personnelles de clients ont été volées, bien que des noms, adresses et adresses e-mail d'environ demi-million de clients HEMA aient été divulgués. De nature de l'attaque et les responsables restent inconnus, et la remise en service du système n'est pas encore prévue.",
+        "description": "",
+        "title": "Cadeaukaarten van onder meer Bol, VVV en Hema niet te gebruiken",
+        "url": "https://www.rtl.nl/nieuws/artikel/5668523/hack-intersolve-cadeaukaarten-niet-te-verzilveren",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Logic (fournisseur du logiciel Care-wing)",
         "domain": "carelogica.jp",
