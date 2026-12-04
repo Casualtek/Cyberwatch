@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Institut National de Santé Publique de Pologne (PZH)",
+        "domain": "pzh.gov.pl",
+        "country": "POL",
+        "summary": "Un incident de cybersécurité a été détecté au sein de l'Institut National de Santé Publique de Pologne (PZH). L'incident est survenu le 30 novembre. Bien que des mesures préventives aient été prises, notamment la déconnexion de l'intégration avec des systèmes externes, les services clés, y compris les services aux patients, continuent de fonctionner sans perturbation. Les équipes CSIRT NASK et CSIRT CeZ, ainsi que le Bureau Central de la Cybercriminalité, sont impliquées dans l'enquête.",
+        "description": "",
+        "title": "Cyber incident detected at Poland’s National Institute of Public Health",
+        "url": "https://ua.news/en/world/u-pols-komu-instituti-gromadskogo-zdorovia-viiavili-kiberintsident-rmf24",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-10-15",
         "victim": "Système de traitement de l'eau de Wołkowice",
         "domain": "wojkowickiewody.pl",
