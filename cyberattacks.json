@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "Monash IVF",
+        "domain": "monashivf.com",
+        "country": "AUS",
+        "summary": "Monash IVF, un fournisseur de services de fertilité australien, a suspendu la cotation de ses actions suite à la détection d'un accès non autorisé et matériel à ses données. L'entreprise enquête sur cette cyberattaque, mais n'a pas encore précisé quelles informations ont été consultées ni si les dossiers des patients ont été compromis. Cet incident s'inscrit dans une série d'attaques ciblant des organisations australiennes, rappelant notamment une cyberattaque contre Genea en février 2025.",
+        "description": "",
+        "title": "Major Australian IVF firm hit by 'material' cyber attack",
+        "url": "https://www.dailymail.com/news/article-16341073/major-australian-ivf-company-hit-material-cyber-attack.html",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Jackson-Madison County School System",
         "domain": "jmcss.org",
