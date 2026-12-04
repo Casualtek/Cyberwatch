@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-03",
+        "victim": "Cormeilles-en-Parisis",
+        "domain": "ville-cormeilles95.fr",
+        "country": "FRA",
+        "summary": "La ville de Cormeilles-en-Parisis, dans le Val-d'Oise, est victime d'une cyberattaque accompagnée d'une demande de rançon. L'intrusion a perturbé plusieurs services publics municipaux. La collectivité a isolé les serveurs pour contenir l'attaque et a saisi l'ANSSI, informé la CNIL et déposé plainte, tout en refusant de céder au chantage. À ce stade, aucun chiffrement ni vol de données n'est confirmé, et l'identité des attaquants reste inconnue.",
+        "description": "",
+        "title": "Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une rançon exigée",
+        "url": "https://www.cyberattaque.org/cormeilles-en-parisis-une-cyberattaque-frappe-la-mairie-une-rancon-exigee/",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-03",
         "victim": "lootjestrekken.nl",
         "domain": "lootjestrekken.nl",
         "country": "NLD",
