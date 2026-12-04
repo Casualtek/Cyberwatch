@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-02",
+        "victim": "Texas Commission on Environmental Quality (TCEQ) et Employees Retirement System of Texas (ERS)",
+        "domain": "tceq.texas.gov",
+        "country": "USA",
+        "summary": "La Commission de la Qualité Environnementale du Texas (TCEQ) et le Système de Retraite des Employés du Texas (ERS) ont confirmé des incidents de cybersécurité survenus cette semaine. La TCEQ a subi une panne informatique depuis mercredi matin, entraînant des indisponibilités de certains services, bien que ses fonctions essentielles continuent. L'ERS a dû suspendre son portail en ligne pour les membres, mais a assuré que les paiements de retraite et les données des membres n'ont pas été affectés. Les deux agences collaborent avec le bureau du gouverneur et le Texas Cyber Command pour résoudre les problèmes. Des incidents de cybersécurité plus larges ont été signalés dans d'autres entités texanes, comme le Barreau du Texas, qui a signalé une violation de données en novembre.",
+        "description": "",
+        "title": "Cyber incident disrupts 2 Texas agency operations",
+        "url": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-02",
         "victim": "Sonnen Gesundheits Zentrum",
         "domain": "sonnen-gesundheitszentrum.de",
         "country": "DEU",
