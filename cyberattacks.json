@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Hôpital Universitaire de Hwasun Jeonnam",
+        "domain": "cnuh.com",
+        "country": "KOR",
+        "summary": "Un dysfonctionnement informatique, suspecté d'être une attaque par rançongiciel, a été signalé à l'Hôpital Universitaire de Hwasun Jeonnam. L'incident, survenu le 2 décembre à 14h00, a empêché l'accès aux informations des patients. L'hôpital a signalé l'attaque aux autorités compétentes. Les autorités enquêtent actuellement pour déterminer si des informations personnelles des patients ont été divulguées. À ce jour, aucun cas de dommage n'a été confirmé, et les activités médicales de l'hôpital se déroulent normalement.",
+        "description": "",
+        "title": "화순전남대병원, 랜섬웨어 공격···진료는 정상",
+        "url": "https://www.khan.co.kr/article/202612042250001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-30",
         "victim": "macompta.fr",
         "domain": "macompta.fr",
