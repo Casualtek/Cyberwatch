@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "manaable (plateforme de formation)",
+        "domain": "manaable.com",
+        "country": "JPN",
+        "summary": "Le système de gestion de formation \"manaable\" a été victime d'une cyberattaque par accès non autorisé, entraînant une possible fuite des informations personnelles des membres et participants de 43 organisations clientes. L'attaque, qui a eu lieu de manière intermittente entre le 25 et le 27 novembre 2026, a été découverte le 1er décembre 2026 et bloquée le même jour. Les informations potentiellement compromises incluent le nom, les coordonnées, l'adresse et la date de naissance, mais pas les mots de passe, les informations de paiement ou les numéros de permis. En conséquence, l'Association des infirmières de la préfecture de Gifu a suspendu l'utilisation complète du système depuis le 2 décembre 2026. Les utilisateurs sont avertis de faire attention aux tentatives de phishing utilisant ces données.",
+        "description": "",
+        "title": "研修管理システム「manaable（マナブル）」にサイバー攻撃、43団体の会員・受講者情報漏洩の恐れ 岐阜県看護協会は全機能を停止|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/manaable-data-breach-43-organizations-202612/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Texas Commission on Environmental Quality (TCEQ) et Employees Retirement System of Texas (ERS)",
         "domain": "tceq.texas.gov",
