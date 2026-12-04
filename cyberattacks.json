@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "Nippon Nouyaku (filiale d'ADEKA)",
+        "domain": "nichino.co.jp",
+        "country": "JPN",
+        "summary": "La société japonaise Nippon Nouyaku, filiale d'ADEKA, a annoncé avoir subi une violation de données concernant 1 833 utilisateurs enregistrés suite à un accès non autorisé aux serveurs de ses applications mobiles : « Reimi » (diagnostic de maladies, ravageurs et mauvaises herbes par IA) et « AcroSeeker » (version internationale). Les informations potentiellement compromises incluent les adresses e-mail, les attributs des utilisateurs, les informations de localisation au moment de la dernière connexion, les mots de passe hachés, et les numéros de téléphone pour la version internationale. L'accès non autorisé a eu lieu le 26 novembre 2026 et a été détecté le 27 novembre 2026. Les services des deux applications ont été temporairement suspendus depuis le 30 novembre 2026. Nippon Nouyaku a signalé l'incident à la Commission de protection des données personnelles le 30 novembre 2026 et l'a rendu public le 1er décembre 2026.",
+        "description": "",
+        "title": "ADEKA傘下の日本農薬、AI病害虫診断アプリにサイバー攻撃、1,833件の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/nichino-adeka-ai-app-cyberattack-data-breach-1833-20261201/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Monash IVF",
         "domain": "monashivf.com",
