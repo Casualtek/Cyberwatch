@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "macompta.fr",
+        "domain": "macompta.fr",
+        "country": "FRA",
+        "summary": "L'éditeur de logiciels macompta.fr a été victime d'une cyberattaque détectée le lundi 30 novembre au soir, entraînant la suspension préventive de ses services jusqu'au jeudi 3 décembre au matin. L'entreprise précise que sa plateforme agréée de facturation électronique n'a pas été touchée, car elle repose sur des serveurs et des centres de données distincts de ceux compromis. Aucun accès frauduleux aux flux de facturation ou aux annuaires n'a été constaté, et les échanges avec Chorus Pro et le réseau Peppol se sont poursuivis normalement.",
+        "description": "",
+        "title": "Error 1109",
+        "url": "https://www.actusnews.com/fr/macomptafr/cp/2026/12/04/macompta_fr-a-retabli-ses-services-sa-plateforme-agreee-n_a-pas-ete-touchee-par-la-cyberattaque",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Direction Générale des Systèmes d'Information (Γενική Γραμματεία Πληροφοριακών Συστημάτων)",
         "domain": "gsis.gr",
