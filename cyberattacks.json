@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Jackson-Madison County School System",
+        "domain": "jmcss.org",
+        "country": "USA",
+        "summary": "Le système scolaire du comté de Jackson-Madison, dans le Tennessee, a été affecté par un incident de cybersécurité qui a perturbé l'accès à Internet et les systèmes locaux. L'incident, qui était dans sa troisième journée au moment de la publication, a touché le réseau local et les services hébergés par le district, bien que les services cloud comme Microsoft 365 soient restés opérationnels. Le district envisage de reporter les examens finaux d'État. Les autorités n'ont pas indiqué que des données personnelles avaient été compromises, mais une enquête est en cours. Les familles sont mises en garde contre les tentatives d'hameçonnage liées à cet incident.",
+        "description": "",
+        "title": "Tennessee’s Jackson-Madison County schools may reschedule exams after cyber incident",
+        "url": "https://dysruptionhub.com/jackson-madison-county-tennessee-schools-cyber-incident/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-01",
         "victim": "manaable (plateforme de formation)",
         "domain": "manaable.com",
