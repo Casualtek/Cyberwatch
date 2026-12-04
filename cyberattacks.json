@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "Bureau du Premier Ministre de Thaïlande",
+        "domain": "thaigov.go.th",
+        "country": "THA",
+        "summary": "Le gouvernement thaïlandais a confirmé qu'une cyberattaque avait permis à des pirates informatiques de s'introduire dans les systèmes d'information du Bureau du Premier Ministre. Le ministre Paradon Prissananantakul a précisé que les données du Département des Affaires Consulaires ont été compromises. Il a été donné instruction à l'Agence Nationale de Cybersécurité de déterminer quelles données ont été divulguées et de prévenir d'autres fuites, avec pour objectif principal de limiter les dommages.",
+        "description": "",
+        "title": "Tayland Başbakanlık Ofisinin bilgi sistemlerine siber saldırı düzenlendi",
+        "url": "https://aa.com.tr/tr/dunya/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlendi/4147224",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-25",
         "victim": "DoorDash",
         "domain": "doordash.com",
