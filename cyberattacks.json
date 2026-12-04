@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-02",
+        "victim": "LifeStance Health",
+        "domain": "lifestance.com",
+        "country": "USA",
+        "summary": "La plateforme américaine de santé mentale LifeStance Health a été victime d'une cyberattaque. Le groupe de hackers se faisant appeler « Redwire » a affirmé avoir volé les données personnelles d'environ 2,1 millions de personnes. Les données potentiellement compromises incluent les informations sur les organismes d'assurance et les heures de rendez-vous des patients. Bien que LifeStance Health ait confirmé un accès non autorisé par un tiers à certaines données, elle n'a trouvé aucune trace d'accès aux dossiers médicaux électroniques centraux. L'entreprise a refusé la demande de rançon des pirates. Suite à cette nouvelle, le cours de l'action de LifeStance Health a chuté de 7,14% le mercredi.",
+        "description": "",
+        "title": "美國心理健康平台遭駭 估 210 萬人個資外洩股價重挫逾 7% | LIFE生活網",
+        "url": "https://life.tw/article/美國心理健康平台遭駭-估-210-萬人個資外洩股價重挫逾-7-3246002",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-02",
         "victim": "Hochschule für nachhaltige Entwicklung",
         "domain": "hnee.de",
         "country": "DEU",
