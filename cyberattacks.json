@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Direction Générale des Systèmes d'Information (Γενική Γραμματεία Πληροφοριακών Συστημάτων)",
+        "domain": "gsis.gr",
+        "country": "GRC",
+        "summary": "La Direction Générale des Systèmes d'Information (Γενική Γραμματεία Πληροφοριακών Συστημάτων) est victime d'une cyberattaque majeure. Bien qu'il n'y ait pas de preuves d'exfiltration de données personnelles des citoyens, le serveur d'un service, potentiellement le système 'Pothén Esches', a été affecté. Des tentatives d'accès au Registre Central ont été signalées dès mercredi. Les autorités nationales, y compris l'Agence Nationale de Cybersécurité et l'Autorité Nationale de l'Information, enquêtent sur la nature de cette activité suspecte. Les équipes techniques ont réussi à contenir l'attaque grâce à des gardes 24 heures sur 24. Un expert souligne le manque de culture de cybersécurité dans la fonction publique grecque et le fait que les attaquants surveillent les systèmes pendant de longues périodes avant de frapper.",
+        "description": "",
+        "title": "Κυβερνοεπίθεση στη Γενική Γραμματεία Πληροφοριακών Συστημάτων – Συναγερμός στις αρμόδιες αρχές | MEGA TV",
+        "url": "https://www.megatv.com/2026/12/04/kyvernoepithesi-sti-geniki-grammateia-pliroforiakon-systimaton-synagermos-stis-armodies-arxes/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-30",
         "victim": "Institut National de Santé Publique de Pologne (PZH)",
         "domain": "pzh.gov.pl",
