@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-24",
+        "victim": "American Bar Association (ABA)",
+        "domain": "americanbar.org",
+        "country": "USA",
+        "summary": "L'American Bar Association (ABA) a mis son site en ligne le 24 novembre 2026 en réponse à un volume élevé d'activités malveillantes alimentées par l'IA. L'incident, qui dure depuis plus d'une semaine, empêche le traitement des renouvellements de membres en ligne. L'ABA n'a pas confirmé si ses systèmes ont été piratés ou si elle a reçu une demande d'extorsion. Parallèlement, le State Bar of Texas a restauré ses systèmes après une investigation, bien qu'un incident réseau séparé ait affecté les données d'environ 3 439 clients en septembre et octobre.",
+        "description": "",
+        "title": "American Bar Association battles AI-powered cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-21",
         "victim": "Acquia",
         "domain": "acquia.com",
