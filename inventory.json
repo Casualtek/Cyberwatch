@@ -32988,6 +32988,18 @@
         ]
     },
     {
+        "victim": "Astino Berhad",
+        "domain": "astino.com.my",
+        "country": "MY",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "astley.",
         "domain": "astley-uk.com",
         "country": "",
@@ -33705,6 +33717,18 @@
                 "date": "2024-10-20",
                 "type": "claimed",
                 "group": "hunters"
+            }
+        ]
+    },
+    {
+        "victim": "Ateşsan Ambalaj",
+        "domain": "atessan.com.tr",
+        "country": "TR",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "HYFLOCK"
             }
         ]
     },
@@ -83182,6 +83206,18 @@
         ]
     },
     {
+        "victim": "Isapre Consalud",
+        "domain": "consalud.cl",
+        "country": "CL",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "Consultores de Seguros",
         "domain": "consegsa.com",
         "country": "BR",
@@ -97585,6 +97621,11 @@
         "domain": "deom.be",
         "country": "BE",
         "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "safepay"
+            },
             {
                 "date": "2026-10-27",
                 "type": "assessed",
@@ -154054,6 +154095,18 @@
         ]
     },
     {
+        "victim": "Harry's International",
+        "domain": "harrys.com.sg",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Orova"
+            }
+        ]
+    },
+    {
         "victim": "hartalega.com.my",
         "domain": "hartalega.com.my",
         "country": "MY",
@@ -160424,6 +160477,11 @@
                 "date": "2026-09-01",
                 "type": "claimed",
                 "group": "SilentRansomGroup"
+            },
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Redact"
             }
         ]
     },
@@ -163579,6 +163637,18 @@
                 "date": "2024-11-06",
                 "type": "claimed",
                 "group": "medusa"
+            }
+        ]
+    },
+    {
+        "victim": "Howells Motor Freight",
+        "domain": "howellsmotorfreight.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -173987,6 +174057,18 @@
                 "date": "2023-07-13",
                 "type": "assessed",
                 "group": "medusalocker"
+            }
+        ]
+    },
+    {
+        "victim": "insurancehouse.com",
+        "domain": "insurancehouse.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-10-08",
+                "type": "claimed",
+                "group": "settra"
             }
         ]
     },
@@ -189883,6 +189965,18 @@
             {
                 "date": "2026-11-13",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "kingdomtitle.net",
+        "domain": "kingdomtitle.net",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-10-08",
+                "type": "claimed",
+                "group": "settra"
             }
         ]
     },
@@ -208590,6 +208684,18 @@
                 "date": "2023-09-26",
                 "type": "claimed",
                 "group": "losttrust"
+            }
+        ]
+    },
+    {
+        "victim": "mackinengineering.com",
+        "domain": "mackinengineering.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-06",
+                "type": "claimed",
+                "group": "settra"
             }
         ]
     },
@@ -231013,6 +231119,29 @@
         ]
     },
     {
+        "victim": "Michigan State University",
+        "domain": "msu.edu",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-01",
+                "type": "claimed",
+                "group": "BYOD"
+            },
+            {
+                "date": "2026-11-10",
+                "type": "discovered",
+                "summary": "L'Université de Michigan State a été ciblée par le groupe de ransomware BYOD. L'université a découvert une activité suspectée début octobre 2026, ce qui a nécessité la réinitialisation des mots de passe pour tous les comptes étudiants et employés. Le groupe BYOD a ensuite affirmé avoir volé les informations personnelles de 1,3 million d'étudiants et anciens étudiants. L'université affirme que, selon les preuves actuelles, il n'y a pas eu de compromission réussie de son environnement Active Directory central et que ses mesures de sécurité fonctionnent comme prévu.",
+                "title": "Michigan State cyber incident claimed by ransomware gang behind recent hospital attack",
+                "url": "https://therecord.media/michigan-state-university-byod-gang-cyber-incident"
+            },
+            {
+                "date": "2026-10-01",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "mswalker.com",
         "domain": "mswalker.com",
         "country": "US",
@@ -236899,6 +237028,18 @@
                 "date": "2024-09-20",
                 "type": "assessed",
                 "group": "blacksuit"
+            }
+        ]
+    },
+    {
+        "victim": "Neiman & Company, Inc.",
+        "domain": "neimanandco.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "pear"
             }
         ]
     },
@@ -270891,6 +271032,18 @@
         ]
     },
     {
+        "victim": "Princeton Management",
+        "domain": "princetonmanagement.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "akira"
+            }
+        ]
+    },
+    {
         "victim": "Principle Cleaning Services",
         "domain": "principlecleaning.co.uk",
         "country": "GB",
@@ -279645,6 +279798,18 @@
                 "date": "2025-09-09",
                 "type": "assessed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "REFSA S.A.",
+        "domain": "recursosyenergia.com.ar",
+        "country": "AR",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "nightspire"
             }
         ]
     },
@@ -350302,6 +350467,11 @@
         "domain": "usnx.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "akira"
+            },
             {
                 "date": "2026-10-13",
                 "type": "discovered",
