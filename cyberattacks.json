@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-10-22",
+        "victim": "Bazaarvoice",
+        "domain": "bazaarvoice.com",
+        "country": "USA",
+        "summary": "Dm a informé ses clients suite à une cyberattaque sur un prestataire de services d'évaluation de produits, identifié comme Bazaarvoice. L'accès non autorisé aux données a eu lieu entre le 15 et le 22 octobre 2026. Les données compromises incluent des noms, des adresses e-mail, des numéros de commande, le montant total des achats, la date et l'heure de la commande, ainsi que l'adresse IP (avec le dernier octet masqué) et le pays de géolocalisation pour les commandes passées entre le 10 septembre et le 22 octobre 2026. Les mots de passe, les informations de connexion aux comptes dm et les détails de paiement n'ont pas été compromis. D'autres entreprises ont été affectées, dont Hornbach, Hema, JBC, Netrauda, ou encore Rossmann. L'attaque a été revendiquée par l'enseigne n0n le 4 décembre.",
+        "description": "",
+        "title": "Cyberangriff bei dm-Dienstleister: Kunden jetzt gewarnt",
+        "url": "https://karlobag.eu/de/technik/dm-warnt-kunden-nach-cyberangriff-auf-bewertungsdienstleister-daten-zu-online-be-z1et4/",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-24",
         "victim": "American Bar Association (ABA)",
         "domain": "americanbar.org",
