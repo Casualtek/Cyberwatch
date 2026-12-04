@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "Octopus Card Company (八达通卡有限公司)",
+        "domain": "octopus.com.hk",
+        "country": "HKG",
+        "summary": "Octopus Card Company (八达通卡有限公司) a communiqué regarding a data security incident that occurred on November 27th. The investigation revealed that a third party accessed unauthorized data, including approximately 600,000 recipient details obtained via the 'FPS' (Fast Payment System) connection, and copies of identification documents for about 700 individuals applying for Octopus Card services. Octopus Card stated that no financial losses have been found to date, and stored balances remain protected. The company has hired two independent cybersecurity consultants to investigate and strengthen defenses. Experts warn that while bank account numbers and passwords were not compromised, the leaked ID copies pose a risk of identity theft and targeted phishing scams.",
+        "description": "",
+        "title": "八达通遭网络攻击 约60万项「转数快」收款人资料外泄 700份身分证副本被存取",
+        "url": "https://www.stheadline.com/zh-hans/society/3643616/八达通遭网络攻击-约60万项转数快收款人资料外泄-700份身分证副本被存取",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-02",
         "victim": "LifeStance Health",
         "domain": "lifestance.com",
