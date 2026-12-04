@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-02",
+        "victim": "Alsbach-Hähnlein",
+        "domain": "alsbach-haehnlein.de",
+        "country": "DEU",
+        "summary": "La municipalité d'Alsbach-Hähnlein, située dans le sud de Hesse, est victime d'une cyberattaque depuis mercredi. Des perturbations techniques affectent actuellement l'administration, et des données sur les systèmes informatiques de la commune ont été chiffrées. L'ampleur de l'attaque et l'impact sur les données personnelles sont encore en cours d'évaluation. L'administration est temporairement paralysée, et les services aux citoyens sont limités. Les équipes travaillent en étroite collaboration avec un prestataire informatique pour rétablir rapidement le fonctionnement.",
+        "description": "",
+        "title": "Cyberangriff auf Alsbach-Hähnlein: Ausmaß der Attacke ist noch unklar",
+        "url": "https://www.hessenschau.de/panorama/cyberangriff-auf-alsbach-haehnlein-verwaltung-stark-eingeschraenkt-v1,cyberangriff-alsbach-haehnlein-100.html",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-02",
         "victim": "Intersolve",
         "domain": "intersolve.com",
         "country": "NLD",
