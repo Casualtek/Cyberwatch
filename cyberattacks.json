@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-03",
+        "victim": "Gruppo Ospedaliero Moncucco",
+        "domain": "moncucco.ch",
+        "country": "ITA",
+        "summary": "Le Groupe Hospitalier Moncucco n'a pas encore pu déterminer quels types de données pourraient être compromis suite à un incident. Si des violations de données personnelles sont confirmées, le Groupe contactera individuellement les personnes concernées. Il est conseillé de vérifier l'authenticité des communications via les canaux officiels du Groupe.",
+        "description": "",
+        "title": "Attacco hacker alle cliniche Moncucco e Santa Chiara",
+        "url": "https://www.ticinonews.ch/ticino/attacco-hacker-alle-cliniche-moncucco-e-santa-chiara-447916",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-03",
         "victim": "Cormeilles-en-Parisis",
         "domain": "ville-cormeilles95.fr",
         "country": "FRA",
