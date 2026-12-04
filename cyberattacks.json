@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Roche",
+        "domain": "roche.com",
+        "country": "CHE",
+        "summary": "Le groupe pharmaceutique Roche est visé par une revendication de cyberattaque émanant du groupe de pirates Inception. Ce dernier affirme détenir 169 Go de données confidentielles concernant plus de 3 millions de personnes, dont près de 2,9 millions de patients. Les cybercriminels menacent de divulguer ces informations à partir du 4 décembre 2026. Roche enquête sur l'incident, mais n'a pas encore confirmé l'exfiltration des données. La nature exacte des informations médicales potentiellement compromises n'a pas été précisée.",
+        "description": "",
+        "title": "Cyberattaque chez Roche : les données personnelles de plus de 3 millions de personnes, dont 2,8 millions de patients, potentiellement dérobées",
+        "url": "https://frenchbreaches.com/blog/roche-cyberattaque-fuite-donnees-3-millions-patients-inception",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Bureau du Premier Ministre de Thaïlande",
         "domain": "thaigov.go.th",
