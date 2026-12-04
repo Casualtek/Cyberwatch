@@ -23281,6 +23281,17 @@
             {
                 "date": "2023-03-06",
                 "type": "reported"
+            },
+            {
+                "date": "2026-12-04",
+                "type": "discovered",
+                "summary": "L'American Bar Association (ABA) a mis son site en ligne le 24 novembre 2026 en réponse à un volume élevé d'activités malveillantes alimentées par l'IA. L'incident, qui dure depuis plus d'une semaine, empêche le traitement des renouvellements de membres en ligne. L'ABA n'a pas confirmé si ses systèmes ont été piratés ou si elle a reçu une demande d'extorsion. Parallèlement, le State Bar of Texas a restauré ses systèmes après une investigation, bien qu'un incident réseau séparé ait affecté les données d'environ 3 439 clients en septembre et octobre.",
+                "title": "American Bar Association battles AI-powered cyberattack",
+                "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+            },
+            {
+                "date": "2026-11-24",
+                "type": "reported"
             }
         ]
     },
@@ -176547,6 +176558,18 @@
         ]
     },
     {
+        "victim": "IRL Group",
+        "domain": "irlgroup.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-21",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "irmler.org",
         "domain": "irmler.org",
         "country": "DE",
@@ -286003,7 +286026,19 @@
         "victim": "r***e.com",
         "domain": "roche.com",
         "country": "CH",
-        "timeline": []
+        "timeline": [
+            {
+                "date": "2026-12-04",
+                "type": "discovered",
+                "summary": "Le groupe pharmaceutique Roche est visé par une revendication de cyberattaque émanant du groupe de pirates Inception. Ce dernier affirme détenir 169 Go de données confidentielles concernant plus de 3 millions de personnes, dont près de 2,9 millions de patients. Les cybercriminels menacent de divulguer ces informations à partir du 4 décembre 2026. Roche enquête sur l'incident, mais n'a pas encore confirmé l'exfiltration des données. La nature exacte des informations médicales potentiellement compromises n'a pas été précisée.",
+                "title": "Cyberattaque chez Roche : les données personnelles de plus de 3 millions de personnes, dont 2,8 millions de patients, potentiellement dérobées",
+                "url": "https://frenchbreaches.com/blog/roche-cyberattaque-fuite-donnees-3-millions-patients-inception"
+            },
+            {
+                "date": "2026-11-26",
+                "type": "reported"
+            }
+        ]
     },
     {
         "victim": "The law firm of Rochelle McCullough, L.L.P",
