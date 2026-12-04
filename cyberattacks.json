@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-03",
+        "victim": "Business Engineering (B-EN-G)",
+        "domain": "b-en-g.co.jp",
+        "country": "JPN",
+        "summary": "Business Engineering (B-EN-G), une société fournissant des systèmes d'entreprise pour l'industrie manufacturière, a annoncé avoir été victime d'une cyberattaque par rançongiciel le 3 décembre 2026. L'attaque a entraîné le chiffrement de données dans les environnements de trois clients utilisant les services cloud de comptabilité et de gestion des ventes, ainsi que chez un client utilisant le service d'hébergement de gestion de la chaîne d'approvisionnement. L'entreprise est en cours de migration des données vers un environnement sécurisé et de reconstruction des services. L'entreprise enquête sur la possibilité d'une fuite de données et a contacté les autorités. Il est à noter qu'un incident antérieur concernant une possible fuite de journaux de chat via Notion AI a été rapporté le 17 novembre 2026, mais il n'y a pas de lien de causalité établi avec cette attaque par rançongiciel.",
+        "description": "",
+        "title": "ビジネスエンジニアリング（B-EN-G）にランサムウェア攻撃、顧客向け会計・販売管理クラウドとサプライチェーン管理サービスが停止|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/b-en-g-ransomware-erp-supply-chain-service-outage-2026/",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-03",
         "victim": "Gruppo Ospedaliero Moncucco",
         "domain": "moncucco.ch",
         "country": "ITA",
