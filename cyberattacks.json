@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-21",
+        "victim": "Acquia",
+        "domain": "acquia.com",
+        "country": "USA",
+        "summary": "Acquia a rétabli ses outils cloud principaux suite à une cyberattaque détectée le 21 novembre. Cependant, les clients doivent remplacer leurs clés de sécurité et réparer les outils de déploiement, car certains services restent restreints. L'entreprise a averti que des données de configuration contenant des identifiants auraient pu être copiées et conseille de considérer tous les identifiants stockés dans son environnement comme étant à risque.",
+        "description": "",
+        "title": "Acquia tells customers to replace security keys after cyberattack",
+        "url": "https://dysruptionhub.com/acquia-cloud-console-cyberattack/?utm_source=rss",
+        "added": "2026-12-04"
+    },
+    {
         "date": "2026-11-26",
         "victim": "Roche",
         "domain": "roche.com",
