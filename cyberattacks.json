@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Transnet Port Terminals (TPT)",
+        "domain": "transnet.net",
+        "country": "ZAF",
+        "summary": "Transnet Port Terminals (TPT) a déclaré la force majeure dans ses terminaux à conteneurs suite à une cyberattaque ayant rendu le système d'exploitation Navis hors service. L'incident, détecté suite à la présence de logiciels malveillants dans les systèmes de Transnet, a été contenu et les systèmes affectés sont isolés. Aucune compromission de données n'a été identifiée. Les équipes de cybersécurité travaillent à la restauration du système, mais aucune date de rétablissement n'a été confirmée.",
+        "description": "",
+        "title": "Transnet Declares Force Majeure At All Container Terminals After Cyber Incident",
+        "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/",
+        "added": "2026-12-06"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Hôpital Universitaire de Hwasun Jeonnam",
         "domain": "cnuh.com",
