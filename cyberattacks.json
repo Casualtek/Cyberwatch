@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Somerset Council",
+        "domain": "somerset.gov.uk",
+        "country": "GBR",
+        "summary": "Le Somerset Council a pris des mesures suite à une tentative de cyberattaque détectée et bloquée par ses systèmes de sécurité. Une enquête approfondie n'a révélé aucune preuve d'accès ou de vol d'informations personnelles sensibles. Par précaution, certains systèmes ont été temporairement mis hors ligne, entraînant une perturbation limitée de certains services, mais les équipes travaillent à une restauration sécurisée.",
+        "description": "",
+        "title": "Council takes action following attempted cyber attack",
+        "url": "https://www.somerset.gov.uk/news/council-takes-action-following-attempted-cyber-attack/",
+        "added": "2026-12-06"
+    },
+    {
         "date": "2026-12-06",
         "victim": "Transnet Port Terminals (TPT)",
         "domain": "transnet.net",
