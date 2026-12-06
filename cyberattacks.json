@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Hôpital universitaire de Hwasun Jeonnam",
+        "domain": "cnudh.com",
+        "country": "KOR",
+        "summary": "L'hôpital universitaire de Hwasun Jeonnam a subi une panne de son système informatique, suspectée d'être due à une attaque par rançongiciel. L'incident a été détecté le 2 décembre à 14h00. Bien que les autorités enquêtent sur la possibilité d'une fuite de données personnelles des patients, les opérations médicales telles que les examens, les consultations, les prescriptions et les chirurgies se déroulent normalement. L'hôpital a signalé l'incident aux autorités compétentes, y compris le Service national de renseignement et le Ministère de la Santé et du Bien-être.",
+        "description": "",
+        "title": "화순전남대병원, 랜섬웨어 공격에 전산장애…진료는 정상",
+        "url": "https://stock.mk.co.kr/news/view/1211814",
+        "added": "2026-12-06"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Somerset Council",
         "domain": "somerset.gov.uk",
