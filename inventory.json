@@ -149467,6 +149467,18 @@
         ]
     },
     {
+        "victim": "grupotelles.com",
+        "domain": "grupotelles.com",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "grupotersa.com.mx",
         "domain": "grupotersa.com.mx",
         "country": "MX",
