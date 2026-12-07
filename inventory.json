@@ -30487,6 +30487,18 @@
         ]
     },
     {
+        "victim": "Arthur Chapman Kettering Smetak Pikala PA",
+        "domain": "arthurchapman.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "artiflexmfg.com",
         "domain": "artiflexmfg.com",
         "country": "US",
@@ -48958,6 +48970,18 @@
         ]
     },
     {
+        "victim": "Buchanan Ingersoll & Rooney PC",
+        "domain": "bipc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Falcon"
+            }
+        ]
+    },
+    {
         "victim": "Bira 91",
         "domain": "bira91.com",
         "country": "IN",
@@ -49241,6 +49265,18 @@
                 "date": "2023-08-31",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Bison Bag",
+        "domain": "bisonbag.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -50409,14 +50445,19 @@
         ]
     },
     {
-        "victim": "BLISS 1041",
+        "victim": "bliss1041.com",
         "domain": "bliss1041.com",
-        "country": "MT",
+        "country": "US",
         "timeline": [
             {
                 "date": "2026-08-29",
                 "type": "claimed",
                 "group": "qilin"
+            },
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -51711,6 +51752,18 @@
                 "date": "2025-01-21",
                 "type": "claimed",
                 "group": "ransomhub"
+            }
+        ]
+    },
+    {
+        "victim": "Boardman Park",
+        "domain": "boardmanpark.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -53545,6 +53598,18 @@
             {
                 "date": "2025-04-30",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Bright Property Service",
+        "domain": "bpsm.com.my",
+        "country": "MY",
+        "timeline": [
+            {
+                "date": "2026-10-14",
+                "type": "claimed",
+                "group": "Orova"
             }
         ]
     },
@@ -58670,6 +58735,18 @@
                 "date": "2025-05-12",
                 "type": "assessed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "butler.legal",
+        "domain": "butler.legal",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -74059,6 +74136,18 @@
                 "date": "2024-02-01",
                 "type": "claimed",
                 "group": "knight"
+            }
+        ]
+    },
+    {
+        "victim": "City of Edgewater",
+        "domain": "cityofedgewater.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -93685,6 +93774,18 @@
         ]
     },
     {
+        "victim": "darrequipment.com",
+        "domain": "darrequipment.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "chaos"
+            }
+        ]
+    },
+    {
         "victim": "Darvin Furniture",
         "domain": "darvin.com",
         "country": "US",
@@ -98532,6 +98633,18 @@
             {
                 "date": "2024-09-01",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Detronics Pte Ltd",
+        "domain": "detronics.com.sg",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-10-13",
+                "type": "claimed",
+                "group": "Orova"
             }
         ]
     },
@@ -105256,6 +105369,18 @@
                 "date": "2026-03-30",
                 "type": "claimed",
                 "group": "coinbasecartel"
+            }
+        ]
+    },
+    {
+        "victim": "DROUIN SAS",
+        "domain": "drouin.fr",
+        "country": "FR",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -126569,6 +126694,18 @@
                 "date": "2026-05-02",
                 "type": "claimed",
                 "group": "stormous"
+            }
+        ]
+    },
+    {
+        "victim": "fidepartners.com",
+        "domain": "fidepartners.com",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -159484,6 +159621,18 @@
         ]
     },
     {
+        "victim": "hillandbeyer.com",
+        "domain": "hillandbeyer.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
+            }
+        ]
+    },
+    {
         "victim": "Law Office of Ronald W. Hillberg",
         "domain": "hillberglaw.biz",
         "country": "US",
@@ -166225,6 +166374,18 @@
                 "date": "2023-02-16",
                 "type": "claimed",
                 "group": "mallox"
+            }
+        ]
+    },
+    {
+        "victim": "Hydrogel Vision Corporation",
+        "domain": "hydrogelvision.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Orova"
             }
         ]
     },
@@ -173070,6 +173231,18 @@
                 "date": "2025-05-28",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "innovativedriven.com",
+        "domain": "innovativedriven.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -189372,6 +189545,18 @@
         ]
     },
     {
+        "victim": "Raffles United Holdings Pte Ltd",
+        "domain": "kianho.com.sg",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Orova"
+            }
+        ]
+    },
+    {
         "victim": "Kichler Lighting",
         "domain": "kichler.com",
         "country": "US",
@@ -201952,6 +202137,17 @@
                 "date": "2025-11-17",
                 "type": "claimed",
                 "group": "akira"
+            },
+            {
+                "date": "2026-12-07",
+                "type": "discovered",
+                "summary": "LG Energy Solution a été victime d'une cyberattaque présumée par rançongiciel, ce qui a conduit à la mise hors ligne de ses systèmes nationaux et internationaux pour enquêter sur les dégâts. L'entreprise a signalé l'incident à des organismes tels que KISA. Il est à noter qu'un incident antérieur de fuite de données personnelles d'employés, survenu le 27 du mois précédent via le système de gestion des comptes clients (VARS), n'a pas été lié à cette nouvelle attaque.",
+                "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
+                "url": "https://www.nocutnews.co.kr/news/6617706"
+            },
+            {
+                "date": "2026-12-06",
+                "type": "reported"
             }
         ]
     },
@@ -211889,6 +212085,18 @@
         ]
     },
     {
+        "victim": "MARDEC Berhad",
+        "domain": "mardec.com.my",
+        "country": "MY",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Orova"
+            }
+        ]
+    },
+    {
         "victim": "Prefeitura de Marechal Floriano",
         "domain": "marechalfloriano.es.gov.br",
         "country": "BR",
@@ -212518,6 +212726,18 @@
                 "date": "2026-09-15",
                 "type": "claimed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "marlo-inc.com",
+        "domain": "marlo-inc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-07",
+                "type": "claimed",
+                "group": "settra"
             }
         ]
     },
@@ -218250,6 +218470,18 @@
                 "date": "2026-02-02",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "medinahealthcare.net",
+        "domain": "medinahealthcare.net",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Scarlettgroup"
             }
         ]
     },
@@ -252196,6 +252428,18 @@
         ]
     },
     {
+        "victim": "Orient Corporation",
+        "domain": "orientcorporation.com",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-10-14",
+                "type": "claimed",
+                "group": "Orova"
+            }
+        ]
+    },
+    {
         "victim": "Orient Petroleum",
         "domain": "orientpetroleum.com",
         "country": "GB",
@@ -259632,6 +259876,18 @@
             {
                 "date": "2023-03-18",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Pelham Plastics",
+        "domain": "pelhamplastics.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -267371,6 +267627,18 @@
                 "date": "2026-01-05",
                 "type": "claimed",
                 "group": "sinobi"
+            }
+        ]
+    },
+    {
+        "victim": "Here at Pope and Johnson County Title Company",
+        "domain": "popecountytitle.com",
+        "country": "AR",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "rhysida"
             }
         ]
     },
@@ -288020,6 +288288,18 @@
         ]
     },
     {
+        "victim": "roundglass.com",
+        "domain": "roundglass.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "incransom"
+            }
+        ]
+    },
+    {
         "victim": "https://www.roundshield.com/",
         "domain": "roundshield.com",
         "country": "GB",
@@ -307539,6 +307819,18 @@
         ]
     },
     {
+        "victim": "SK Global Software",
+        "domain": "sksoft.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "akira"
+            }
+        ]
+    },
+    {
         "victim": "Saskatoon Tribal Council",
         "domain": "sktc.sk.ca",
         "country": "CA",
@@ -315857,6 +316149,18 @@
                 "date": "2022-03-01",
                 "type": "claimed",
                 "group": "ransomexx"
+            }
+        ]
+    },
+    {
+        "victim": "Stahlbau Mann GmbH",
+        "domain": "stahlbau-mann.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "payload"
             }
         ]
     },
@@ -350082,6 +350386,11 @@
                 "date": "2025-05-06",
                 "type": "claimed",
                 "group": "SilentRansomGroup"
+            },
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "direwolf"
             }
         ]
     },
@@ -354163,6 +354472,18 @@
                 "date": "2026-08-06",
                 "type": "claimed",
                 "group": "Orova"
+            }
+        ]
+    },
+    {
+        "victim": "Vetstoria",
+        "domain": "vetstoria.com",
+        "country": "SE",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
