@@ -316931,6 +316931,18 @@
         ]
     },
     {
+        "victim": "starmark.co.th",
+        "domain": "starmark.co.th",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-10-28",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "STARMOUNTLIFE.COM",
         "domain": "starmountlife.com",
         "country": "",
