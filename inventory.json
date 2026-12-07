@@ -310550,6 +310550,18 @@
         ]
     },
     {
+        "victim": "softlinefurniture.com",
+        "domain": "softlinefurniture.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Softproject GmbH",
         "domain": "softproject.de",
         "country": "DE",
