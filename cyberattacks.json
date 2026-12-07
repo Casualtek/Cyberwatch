@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-06",
+        "victim": "WHI Holdings",
+        "domain": "works-hi.com",
+        "country": "JPN",
+        "summary": "L'éditeur de PGI WHI Holdings, soutenu par Bain, ne pourra probablement pas annoncer sa tarification pour son introduction en bourse lundi comme prévu, car l'entreprise est actuellement mobilisée pour gérer une cyberattaque.",
+        "description": "",
+        "title": "Cyberangriff durchkreuzt laut Insidern die Börsengangpläne des von Bain unterstützten Softwareunternehmens WHI",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47I008:0/",
+        "added": "2026-12-07"
+    },
+    {
+        "date": "2026-12-06",
         "victim": "Université de Sherbrooke",
         "domain": "usherbrooke.ca",
         "country": "CAN",
