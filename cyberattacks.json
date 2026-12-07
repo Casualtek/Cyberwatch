@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Infomaniak",
+        "domain": "infomaniak.com",
+        "country": "CHE",
+        "summary": "Infomaniak, un hébergeur web suisse majeur, a confirmé un incident de sécurité suite à la détection d'un téléchargement non autorisé de sauvegardes de bases de données clients. L'incident, survenu le 4 décembre 2026, a entraîné la potentielle exposition de données telles que noms, prénoms, adresses e-mail et postales, numéros de téléphone, identifiants et mots de passe hachés, ainsi que des historiques de commandes. L'accès non autorisé a été immédiatement bloqué par l'entreprise, qui affirme avoir corrigé l'origine du problème. Le nombre exact de clients et de sites concernés reste inconnu.",
+        "description": "",
+        "title": "Infomaniak piraté : des bases de données compromises",
+        "url": "https://frenchbreaches.com/alertes/infomaniak-cyberattaque-fuite-donnees-hebergement-web-mx9jj4pp8u8nknjb2oj",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Carmel Catholic High School",
         "domain": "carmelhs.org",
