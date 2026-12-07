@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "Mooney S.p.A. / Mooney Servizi S.p.A.",
+        "domain": "mymooney.it",
+        "country": "ITA",
+        "summary": "Mooney S.p.A. et Mooney Servizi S.p.A. ont confirmé avoir subi une cyberattaque entraînant une exfiltration de données. L'intrusion a été détectée le 4 décembre 2026. Le groupe criminel h4x0r LAaB revendique le vol d'environ 66 Go de données, incluant des documents d'identité, des informations financières et des données de comptes d'utilisateurs de l'institution d'argent électronique. Les sociétés ont bloqué l'intrusion, refusé les demandes de rançon et notifié les autorités. Mooney précise que la majorité des problèmes signalés ne sont pas directement liés à son infrastructure technologique.",
+        "description": "",
+        "title": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo - Cyber Security 360",
+        "url": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Bears Co., Ltd.",
         "domain": "happy-bears.com",
