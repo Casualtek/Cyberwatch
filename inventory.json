@@ -323091,11 +323091,16 @@
     {
         "victim": "susannecerda.com",
         "domain": "susannecerda.com",
-        "country": "MX",
+        "country": "ES",
         "timeline": [
             {
                 "date": "2026-10-28",
                 "type": "claimed",
+                "group": "lockbit5"
+            },
+            {
+                "date": "2026-10-25",
+                "type": "assessed",
                 "group": "lockbit5"
             }
         ]
