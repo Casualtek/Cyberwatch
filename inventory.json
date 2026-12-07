@@ -68282,6 +68282,18 @@
         ]
     },
     {
+        "victim": "centratamagroup.com",
+        "domain": "centratamagroup.com",
+        "country": "ID",
+        "timeline": [
+            {
+                "date": "2026-10-26",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Centre Ellipse",
         "domain": "centre-ellipse.fr",
         "country": "FR",
