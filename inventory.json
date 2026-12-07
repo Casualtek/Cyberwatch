@@ -321631,6 +321631,18 @@
         ]
     },
     {
+        "victim": "sunclinicallaboratories.com",
+        "domain": "sunclinicallaboratories.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-31",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "suncoast-chc.org",
         "domain": "suncoast-chc.org",
         "country": "",
