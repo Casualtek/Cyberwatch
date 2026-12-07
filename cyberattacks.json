@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "Constructiv",
+        "domain": "constructiv.be",
+        "country": "BEL",
+        "summary": "Constructiv a été affecté par un incident de cybersécurité le 25 novembre, impliquant un accès non autorisé à ses systèmes. L'entreprise a isolé son environnement informatique pour prévenir d'autres dommages, ce qui entraîne actuellement une indisponibilité des services. Une enquête approfondie est en cours avec l'aide de partenaires IT, et les autorités compétentes ont été informées. Constructiv travaille à la restauration de ses services. L'attaque a été revendiquée par The Gentlemen le 4 décembre.",
+        "description": "",
+        "title": "Cybersicherheitsvorfall bei Constructiv",
+        "url": "https://constructiv.be/de/crisis/cybersicherheitsvorfall-bei-constructiv/",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-06",
         "victim": "LG Energy Solution",
         "domain": "lgensol.com",
