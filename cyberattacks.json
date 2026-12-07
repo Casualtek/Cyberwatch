@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "ULB",
+        "domain": "ulb.be",
+        "country": "BEL",
+        "summary": "L'Université Libre de Bruxelles (ULB) a été victime d'une cyberattaque en cours, dont les utilisateurs ont été informés lundi matin. En réponse, tous les systèmes d'information hébergés sur les infrastructures de l'université ont été fermés, bien que certains services comme Microsoft (mails et Teams) et l'université virtuelle restent accessibles. La majorité des services sont devenus indisponibles vers 11h, y compris les réseaux WiFi. L'université a également mentionné une attaque similaire survenue le mois précédent.",
+        "description": "",
+        "title": "L’ULB victime d’une cyberattaque ce lundi matin",
+        "url": "https://www.bruxellestoday.be/actualite/cyberattaque-en-cours-ulb-decembre-2026.html",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-11-30",
         "victim": "NRG Energy",
         "domain": "nrg.com",
