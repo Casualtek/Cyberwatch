@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "webgo GmbH",
+        "domain": "webgo.de",
+        "country": "DEU",
+        "summary": "Webgo, un hébergeur allemand, a été compromis le 3 décembre 2026, permettant l'accès à des données clients telles que noms, coordonnées, informations bancaires et identifiants.",
+        "description": "",
+        "title": "Sicherheits-News zum 4.12.2026",
+        "url": "https://borncity.com/blog/2026/12/04/sicherheits-news-zum-4-12-2026/",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-11-25",
         "victim": "Constructiv",
         "domain": "constructiv.be",
