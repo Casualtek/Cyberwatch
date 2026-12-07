@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-06",
+        "victim": "Bangkok Dusit Medical Services (BDMS)",
+        "domain": "bdms.co.th",
+        "country": "THA",
+        "summary": "Le groupe Bangkok Dusit Medical Services (BDMS) a confirmé avoir subi des cyberattaques ciblant certains de ses hôpitaux privés à Bangkok. Les données potentiellement compromises incluent des noms, numéros de téléphone, adresses e-mail et adresses résidentielles de patients. BDMS assure que les données de santé, les numéros de carte de crédit ou toute autre information financière n'ont pas été compromises. L'incident a été signalé aux autorités thaïlandaises compétentes, et les patients sont avertis de faire preuve de prudence face aux tentatives d'escroquerie potentielles.",
+        "description": "",
+        "title": "Cyberangriff auf BDMS-Kliniken, Thailand",
+        "url": "https://der-farang.com/de/pages/cyberangriff-auf-bdms-kliniken",
+        "added": "2026-12-07"
+    },
+    {
+        "date": "2026-12-06",
         "victim": "WHI Holdings",
         "domain": "works-hi.com",
         "country": "JPN",
