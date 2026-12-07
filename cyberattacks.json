@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Clinique Bizet",
+        "domain": "cliniquebizet.fr",
+        "country": "FRA",
+        "summary": "La clinique privée Bizet, située dans le 16e arrondissement de Paris, a été victime d'une cyberattaque par rançongiciel dans la nuit du dimanche au lundi. L'attaque a affecté tous les logiciels et la téléphonie de l'établissement, rendant les services inaccessibles et entraînant l'annulation de 150 opérations programmées. Une cellule de crise a été activée pour évaluer les dégâts, notamment l'intégrité des systèmes de sauvegarde.",
+        "description": "",
+        "title": "Une clinique privée parisienne victime d'une cyberattaque, près de 150 opérations annulées",
+        "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-clinique-privee-parisienne-visee-par-une-cyberattaque-7856942",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-07",
         "victim": "ULB",
         "domain": "ulb.be",
