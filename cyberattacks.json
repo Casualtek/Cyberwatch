@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Carmel Catholic High School",
+        "domain": "carmelhs.org",
+        "country": "USA",
+        "summary": "La Carmel Catholic High School de Mundelein a dû annuler les cours le lundi suite à une cyberattaque par rançongiciel (ransomware) menée par le groupe Qilin. L'école a pris connaissance d'une activité suspecte dans son réseau le mercredi, 2 décembre, et a fait appel à des spécialistes en cybersécurité et a prévenu les autorités. L'enquête est en cours pour déterminer si des informations d'étudiants ou d'employés ont été compromises. Bien que la direction ait affirmé que les programmes éducatifs n'étaient pas interrompus, un étudiant a rapporté que le Wi-Fi, le système de sonnerie et le portail des élèves étaient hors service. Le département de police de Mundelein a indiqué n'avoir pas été notifié de l'incident.",
+        "description": "",
+        "title": "Hackers target Carmel Catholic High School in Mundelein with ransomware, school cancels classes as it investigates",
+        "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-03",
         "victim": "webgo GmbH",
         "domain": "webgo.de",
