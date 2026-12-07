@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "NRG Energy",
+        "domain": "nrg.com",
+        "country": "USA",
+        "summary": "L'entreprise énergétique américaine NRG Energy a notifié la SEC d'une violation de données impliquant des informations personnelles de ses clients, telles que noms, adresses et dates de naissance. L'incident, signalé le 4 décembre 2026, n'aurait pas affecté les données financières ou personnelles sensibles. NRG Energy a lancé une enquête interne avec l'aide d'experts externes et a informé les autorités compétentes, tout en affirmant que cela n'aura pas d'impact significatif sur ses opérations ou ses résultats financiers.",
+        "description": "",
+        "title": "Κυβερνοεπίθεση στην NRG Energy – Πρόσβαση σε προσωπικά δεδομένα πελατών",
+        "url": "https://www.energymag.gr/epikairotita/130141_kybernoepithesi-stin-nrg-energy-prosbasi-se-prosopika-dedomena-pelaton",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Mooney S.p.A. / Mooney Servizi S.p.A.",
         "domain": "mymooney.it",
