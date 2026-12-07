@@ -16775,6 +16775,11 @@
                 "date": "2026-09-30",
                 "type": "claimed",
                 "group": "play"
+            },
+            {
+                "date": "2026-09-26",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
