@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Bears Co., Ltd.",
+        "domain": "happy-bears.com",
+        "country": "JPN",
+        "summary": "La société de services à domicile Bears a annoncé le 4 décembre 2026 une fuite de données personnelles concernant 183 886 personnes (97 572 clients et 86 314 employés) suite à un accès non autorisé à son système informatique principal. Les informations compromises incluent les noms, adresses, numéros de téléphone, adresses e-mail, dates de naissance, informations bancaires et informations de gestion des clés. Bien que les informations spécifiques varient par personne, la fuite de données d'adresse et de gestion des clés nécessite des mesures de sécurité renforcées, y compris la vigilance contre les visites et appels suspects. L'entreprise a confirmé ne pas détenir d'informations de carte de crédit. Les autorités ont également signalé que 14 dossiers de services d'aide à domicile dans le quartier de Chuo à Tokyo sont potentiellement concernés par cette fuite.",
+        "description": "",
+        "title": "家事代行のベアーズにサイバー攻撃、18万3,886人の個人情報漏洩を確認 住所・口座情報・鍵管理情報も流出、利用者が取るべき対策は|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/bears-data-breach-183886-key-management-information-personal-security/",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Principal Financial Group",
         "domain": "principal.com",
