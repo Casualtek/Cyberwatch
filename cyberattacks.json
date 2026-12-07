@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-06",
+        "victim": "Université de Sherbrooke",
+        "domain": "usherbrooke.ca",
+        "country": "CAN",
+        "summary": "L'Université de Sherbrooke (UdeS) a été victime d'une cyberattaque ciblant un seul serveur au cours des derniers jours. Par mesure préventive, l'université a suspendu ou limité l'accès à plusieurs services informatiques et a demandé à certains membres de la communauté de modifier leurs mots de passe. L'établissement travaille à rétablir progressivement les services.",
+        "description": "",
+        "title": "L’Université de Sherbrooke victime d’une cyberattaque",
+        "url": "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention",
+        "added": "2026-12-07"
+    },
+    {
+        "date": "2026-12-06",
         "victim": "Clinique Bizet",
         "domain": "cliniquebizet.fr",
         "country": "FRA",
