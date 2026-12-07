@@ -370729,6 +370729,18 @@
         ]
     },
     {
+        "victim": "yatra.com",
+        "domain": "yatra.com",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-10-31",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "YAZAKI Corp",
         "domain": "yazaki.com",
         "country": "JP",
