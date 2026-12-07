@@ -270981,6 +270981,18 @@
         ]
     },
     {
+        "victim": "primecareofmi.com",
+        "domain": "primecareofmi.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-15",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Prime Consulting Group",
         "domain": "primeconsultinggroup.com",
         "country": "",
