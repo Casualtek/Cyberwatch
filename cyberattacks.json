@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-23",
+        "victim": "Mairie de Mazamet",
+        "domain": "ville-mazamet.com",
+        "country": "FRA",
+        "summary": "La mairie de Mazamet a été victime d'une cyberattaque qui a paralysé ses services informatiques, y compris les mails et les logiciels métiers, pendant une semaine. Une alerte a été diffusée sur les réseaux sociaux le 23 novembre pour informer la population de l'indisponibilité des services numériques.",
+        "description": "",
+        "title": "MAZAMET. Mazamet : une cyberattaque a paralysé les services informatiques de la mairie pendant plusieurs jours",
+        "url": "https://www.letarnlibre.com/actualite-15921-mazamet-mazamet-une-cyberattaque-a-paralyse-les-services-informatiques-de-la-mairie-pendant-plusieurs-jours",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Infomaniak",
         "domain": "infomaniak.com",
