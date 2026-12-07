@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "LG Energy Solution",
+        "domain": "lgensol.com",
+        "country": "KOR",
+        "summary": "LG Energy Solution a été victime d'une cyberattaque présumée par rançongiciel, ce qui a conduit à la mise hors ligne de ses systèmes nationaux et internationaux pour enquêter sur les dégâts. L'entreprise a signalé l'incident à des organismes tels que KISA. Il est à noter qu'un incident antérieur de fuite de données personnelles d'employés, survenu le 27 du mois précédent via le système de gestion des comptes clients (VARS), n'a pas été lié à cette nouvelle attaque.",
+        "description": "",
+        "title": "[단독]LG에너지솔루션, 외부 사이버 공격에 국내외 시스템 차단",
+        "url": "https://www.nocutnews.co.kr/news/6617706",
+        "added": "2026-12-07"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Hôpital universitaire de Hwasun Jeonnam",
         "domain": "cnudh.com",
