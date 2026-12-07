@@ -255112,6 +255112,18 @@
         ]
     },
     {
+        "victim": "pah.com.my",
+        "domain": "pah.com.my",
+        "country": "MY",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Paignton Zoo",
         "domain": "paigntonzoo.org.uk",
         "country": "GB",
