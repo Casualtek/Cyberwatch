@@ -292246,6 +292246,11 @@
             {
                 "date": "2026-10-08",
                 "type": "reported"
+            },
+            {
+                "date": "2026-10-06",
+                "type": "assessed",
+                "group": "lockbit5"
             }
         ]
     },
