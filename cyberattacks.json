@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Ambulances de Catalogne",
+        "domain": "ambulanciescatalunya.com",
+        "country": "ESP",
+        "summary": "Les ambulances de Catalogne ont été victimes d'une cyberattaque durant le week-end de la fête de la Constitution. L'intrusion, survenue le dimanche matin, a été initiée via un courriel et a affecté la surveillance des ambulances de transport non urgent de patients. Après environ 36 heures d'efforts coordonnés avec les Mossos d'Esquadra et l'Agence de Cybersécurité de Catalogne, la menace a été neutralisée. Il est précisé que les ambulances d'urgence n'ont pas été touchées et que les données des patients n'ont pas été compromises. L'attaque a perturbé la communication automatique entre le système Pandora du SEM et le planificateur de ressources GAM, obligeant le personnel à travailler manuellement.",
+        "description": "",
+        "title": "Un ciberataque golpea a empresas de ambulancias de Cataluña en pleno puente de la Constitución",
+        "url": "https://cronicaglobal.elespanol.com/business/20261207/ciberataque-golpea-empresas-ambulancias-cataluna-puente-constitucion/1003742818603_0.html",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-12-07",
         "victim": "Wockhardt",
         "domain": "wockhardt.com",
