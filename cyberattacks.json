@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-07",
+        "victim": "East Midlands Ambulance Service (EMAS)",
+        "domain": "emas.nhs.uk",
+        "country": "GBR",
+        "summary": "L'East Midlands Ambulance Service (EMAS) enquête sur une violation de données suite à un incident de cybersécurité survenu ce mois-ci. Bien que l'incident ait eu lieu, EMAS confirme que tous les systèmes, y compris le traitement des appels d'urgence 999 et les services d'ambulance, fonctionnent normalement. L'organisation collabore avec le Cyber Security Operations Centre d'NHS England pour évaluer l'étendue de la violation et contactera les personnes directement impactées.",
+        "description": "",
+        "title": "East Midlands Ambulance Service (EMAS) confirms cyber-incident data breach",
+        "url": "https://www.bbc.com/news/articles/c98r748k76e0o",
+        "added": "2026-12-08"
+    },
+    {
+        "date": "2026-12-07",
         "victim": "NHN PAYCO",
         "domain": "nhn.com",
         "country": "KOR",
