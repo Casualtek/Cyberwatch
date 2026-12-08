@@ -305429,11 +305429,16 @@
     {
         "victim": "siinqeebank.com",
         "domain": "siinqeebank.com",
-        "country": "SO",
+        "country": "ET",
         "timeline": [
             {
                 "date": "2026-09-20",
                 "type": "claimed",
+                "group": "lockbit5"
+            },
+            {
+                "date": "2026-09-11",
+                "type": "assessed",
                 "group": "lockbit5"
             }
         ]
