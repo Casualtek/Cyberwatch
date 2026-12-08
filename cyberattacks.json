@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-07",
+        "victim": "Munich Re",
+        "domain": "munichre.com",
+        "country": "DEU",
+        "summary": "Suite à une cyberattaque, le réassureur Munich Re a initié un redémarrage contrôlé de tous ses systèmes en ligne. Le retour à une fonctionnalité complète des services prendra un certain temps. L'entreprise enquête sur l'incident et collabore étroitement avec les autorités compétentes.",
+        "description": "",
+        "title": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+        "url": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html",
+        "added": "2026-12-08"
+    },
+    {
+        "date": "2026-12-07",
         "victim": "São Leopoldo",
         "domain": "saoleopoldo.rs.gov.br",
         "country": "BRA",
