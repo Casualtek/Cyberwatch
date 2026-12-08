@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-26",
+        "victim": "Urząd Transportu Kolejowego (UTK)",
+        "domain": "utk.gov.pl",
+        "country": "POL",
+        "summary": "L'Urząd Transportu Kolejowego (UTK), l'autorité polonaise de régulation du transport ferroviaire, a subi un incident de cybersécurité le 26 novembre 2026. Des personnes non autorisées ont accédé à une partie des systèmes informatiques et ont extrait des données. Les informations compromises incluent des données du système Kolejowe e-Bezpieczeństwo (KeB), une partie de la correspondance électronique, la liste des utilisateurs de l'e-mail de l'autorité, et des informations sur les mécaniciens ayant obtenu leur licence en 2016 (nom, prénom, code d'identification national PESEL et numéro de licence). L'UTK a bloqué l'attaque, sécurisé les systèmes, éliminé la vulnérabilité de l'application KeB et forcé le changement de mots de passe. L'autorité recommande aux personnes concernées de surveiller leurs tentatives de fraude financière et de rester vigilantes face aux tentatives de phishing.",
+        "description": "",
+        "title": "Autoritatea Feroviară din Polonia confirmă un atac cibernetic și scurgerea de date din sistemele UTK",
+        "url": "https://mobilitate.eu/autoritatea-feroviara-polonia-12826/",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-11-23",
         "victim": "Département d'État (États-Unis)",
         "domain": "state.gov",
