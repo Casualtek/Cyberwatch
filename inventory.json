@@ -148616,6 +148616,11 @@
                 "date": "2026-10-15",
                 "type": "claimed",
                 "group": "lockbit5"
+            },
+            {
+                "date": "2026-10-01",
+                "type": "assessed",
+                "group": "lockbit5"
             }
         ]
     },
@@ -232475,6 +232480,17 @@
                 "date": "2023-03-23",
                 "type": "claimed",
                 "group": "clop"
+            },
+            {
+                "date": "2026-12-08",
+                "type": "discovered",
+                "summary": "Suite à une cyberattaque, le réassureur Munich Re a initié un redémarrage contrôlé de tous ses systèmes en ligne. Le retour à une fonctionnalité complète des services prendra un certain temps. L'entreprise enquête sur l'incident et collabore étroitement avec les autorités compétentes.",
+                "title": "Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+                "url": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html"
+            },
+            {
+                "date": "2026-12-07",
+                "type": "reported"
             }
         ]
     },
@@ -346601,6 +346617,17 @@
                 "date": "2026-08-09",
                 "type": "claimed",
                 "group": "qilin"
+            },
+            {
+                "date": "2026-12-07",
+                "type": "discovered",
+                "summary": "L'Université Libre de Bruxelles (ULB) a été victime d'une cyberattaque en cours, dont les utilisateurs ont été informés lundi matin. En réponse, tous les systèmes d'information hébergés sur les infrastructures de l'université ont été fermés, bien que certains services comme Microsoft (mails et Teams) et l'université virtuelle restent accessibles. La majorité des services sont devenus indisponibles vers 11h, y compris les réseaux WiFi. L'université a également mentionné une attaque similaire survenue le mois précédent.",
+                "title": "L’ULB victime d’une cyberattaque ce lundi matin",
+                "url": "https://www.bruxellestoday.be/actualite/cyberattaque-en-cours-ulb-decembre-2026.html"
+            },
+            {
+                "date": "2026-12-07",
+                "type": "reported"
             }
         ]
     },
@@ -350765,6 +350792,17 @@
             },
             {
                 "date": "2023-12-06",
+                "type": "reported"
+            },
+            {
+                "date": "2026-12-07",
+                "type": "discovered",
+                "summary": "L'Université de Sherbrooke (UdeS) a été victime d'une cyberattaque ciblant un seul serveur au cours des derniers jours. Par mesure préventive, l'université a suspendu ou limité l'accès à plusieurs services informatiques et a demandé à certains membres de la communauté de modifier leurs mots de passe. L'établissement travaille à rétablir progressivement les services.",
+                "title": "L’Université de Sherbrooke victime d’une cyberattaque",
+                "url": "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention"
+            },
+            {
+                "date": "2026-12-06",
                 "type": "reported"
             }
         ]
