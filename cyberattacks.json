@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "NHN PAYCO",
+        "domain": "nhn.com",
+        "country": "KOR",
+        "summary": "Le service de paiement numérique NHN PAYCO a été victime d'une cyberattaque ayant entraîné la fuite de données personnelles de plus de 5,7 millions d'utilisateurs et 360 000 commerçants adhérents. La fuite, causée par un logiciel malveillant installé par un utilisateur non autorisé, a été détectée dimanche. Les données compromises incluent noms, adresses, numéros de téléphone, numéros de compte, nationalité, ainsi que des informations sensibles comme le numéro d'identification personnelle et la photo d'identité. NHN PAYCO a bloqué le serveur compromis, éliminé le code malveillant et signalé l'incident aux autorités compétentes.",
+        "description": "",
+        "title": "Cyberattaque : fuites d'informations personnelles de 5,7 mlns d'utilisateurs de NHN PAYCO | AGENCE DE PRESSE YONHAP",
+        "url": "https://fr.yna.co.kr/view/AFR20261208002400884",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-11-24",
         "victim": "ISB",
         "domain": "isb.co.jp",
