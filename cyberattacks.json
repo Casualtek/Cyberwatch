@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Paroisse catholique de Bremgarten",
+        "domain": "kath-bremgarten.ch",
+        "country": "CHE",
+        "summary": "Un incident de sécurité informatique a été détecté au sein de la paroisse catholique de Bremgarten. Des inconnus ont accédé à la plateforme de serveurs de la paroisse et ont volé des données privées stockées électroniquement.",
+        "description": "",
+        "title": "Cyberangriff auf die Kirchgemeinde",
+        "url": "https://bremgarterbezirksanzeiger.ch/cyberangriff-auf-die-kirchgemeinde",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-12-05",
         "victim": "Siewert & Kau Technologies Vertriebs GmbH",
         "domain": "siewert-kau.de",
