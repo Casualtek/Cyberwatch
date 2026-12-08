@@ -199810,6 +199810,11 @@
                 "date": "2026-10-15",
                 "type": "claimed",
                 "group": "lockbit5"
+            },
+            {
+                "date": "2026-10-14",
+                "type": "assessed",
+                "group": "lockbit5"
             }
         ]
     },
