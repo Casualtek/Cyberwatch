@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-07",
+        "victim": "Wockhardt",
+        "domain": "wockhardt.com",
+        "country": "IND",
+        "summary": "La société pharmaceutique Wockhardt a subi une cyberattaque par ransomware, entraînant une chute de 5% de ses actions. L'entreprise a activé ses protocoles de réponse aux incidents de cybersécurité et travaille avec des experts pour contenir l'attaque et restaurer ses systèmes.",
+        "description": "",
+        "title": "Ransomware attack! Wockhardt shares fall 5% after firm reports cyber security incident",
+        "url": "https://m.economictimes.com/markets/stocks/news/ransomware-attack-wockhardt-shares-fall-5-after-firm-reports-cyber-security-incident/articleshow/136547305.cms",
+        "added": "2026-12-08"
+    },
+    {
+        "date": "2026-12-07",
         "victim": "East Midlands Ambulance Service (EMAS)",
         "domain": "emas.nhs.uk",
         "country": "GBR",
