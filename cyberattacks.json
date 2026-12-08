@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-24",
+        "victim": "ISB",
+        "domain": "isb.co.jp",
+        "country": "JPN",
+        "summary": "Le 7 décembre, ISB a publié un troisième rapport concernant un accès non autorisé à ses services MDM « FiT SDM » et « FiT Signage », confirmant qu'il s'agissait d'une attaque par rançongiciel. Initialement, le 30 novembre, il avait été indiqué qu'aucune fuite de données externes n'était confirmée, mais le troisième rapport indique désormais un risque de fuite. Les services sont entièrement suspendus depuis le 24 novembre. L'attaque a entraîné le chiffrement de fichiers sur certains serveurs, et il existe un risque que des informations relatives aux entreprises clientes aient été compromises, potentiellement incluant des données personnelles. L'origine de l'intrusion n'est pas encore connue. ISB a collaboré avec des experts en sécurité externes et les autorités policières.",
+        "description": "",
+        "title": "アイ・エス・ビーのMDMがランサムウェア被害に遭い契約企業の情報が流出のおそれ",
+        "url": "https://cybersecurity-jp.com/news/120278",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Intellect Design",
         "domain": "intellectdesign.com",
