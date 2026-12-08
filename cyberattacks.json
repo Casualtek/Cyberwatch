@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-23",
+        "victim": "Département d'État (États-Unis)",
+        "domain": "state.gov",
+        "country": "USA",
+        "summary": "Un outil de paiement du Département d'État, utilisé pour envoyer des fonds à l'échelle mondiale, a été compromis il y a deux semaines. Cette intrusion pourrait avoir des répercussions importantes sur d'autres agences fédérales dépendant du même système.",
+        "description": "",
+        "title": "State Department payment tool shuts down after hack, sources say",
+        "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Paroisse catholique de Bremgarten",
         "domain": "kath-bremgarten.ch",
