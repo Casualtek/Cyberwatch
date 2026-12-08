@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "AG Insurance",
+        "domain": "aginsurance.be",
+        "country": "BEL",
+        "summary": "AG Insurance a signalé un incident de cybersécurité affectant plusieurs systèmes cloud de son infrastructure. L'assureur enquête sur une possible fuite de données clients, qui pourrait inclure des noms, adresses, adresses électroniques, et potentiellement des numéros de compte bancaire ou d'identification nationale pour un nombre limité de personnes. Les documents confidentiels (contrats, données médicales) ne sont pas concernés. Les services restent opérationnels et l'entreprise collabore avec les autorités.",
+        "description": "",
+        "title": "Possible fuite de données lors d’un incident de cybersécurité chez AG Insurance",
+        "url": "https://www.lesoir.be/787267/article/2026-12-08/possible-fuite-de-donnees-lors-dun-incident-de-cybersecurite-chez-ag-insurance",
+        "added": "2026-12-08"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Nikkan Sports",
         "domain": "nikkansports.com",
