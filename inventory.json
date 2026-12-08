@@ -83436,6 +83436,11 @@
                 "date": "2026-10-01",
                 "type": "claimed",
                 "group": "lockbit5"
+            },
+            {
+                "date": "2026-09-30",
+                "type": "assessed",
+                "group": "lockbit5"
             }
         ]
     },
