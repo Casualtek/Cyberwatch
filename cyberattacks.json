@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-17",
+        "victim": "ChatPlus",
+        "domain": "chatplus.jp",
+        "country": "JPN",
+        "summary": "ChatPlus a annoncé qu'un accès non autorisé à ses services (ChatPlus, AI AgentPlus, FAQPlus) était dû à une faille dans la fonction de téléchargement de fichiers. Les attaquants ont exploité cette vulnérabilité pour installer des programmes malveillants, voler des informations de connexion et accéder à des bases de données et des espaces de stockage cloud. L'incident a eu lieu entre le 12 et le 17 novembre. Des entreprises clientes, telles qu'ELecom, ont signalé un risque de fuite de données (jusqu'à 112 053 inscriptions pour ELecom). ChatPlus a mis en place des mesures correctives permanentes, y compris la reconstruction des serveurs et le renforcement du WAF, et a informé les autorités. Les entreprises clientes sont encouragées à mener leurs propres enquêtes sur l'impact.",
+        "description": "",
+        "title": "チャットプラスへのサイバー攻撃、ファイルアップロード機能の不備が原因と判明 認証情報を窃取されデータベース・クラウドストレージにも侵入|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/chatplus-cyberattack-file-upload-database-cloud-storage-followup-2026/",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-12-06",
         "victim": "StreamAMG",
         "domain": "streamamg.com",
