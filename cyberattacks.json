@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-27",
+        "victim": "Fundación Integra Chile",
+        "domain": "integra.cl",
+        "country": "CHL",
+        "summary": "The Integra Chile Foundation, a public early childhood education organization, was the victim of a ransomware cyberattack by the WallStreet group. The incident reportedly began on November 27. The group published stolen data on the dark web on December 8, including employees’ personal information such as certificates of disqualification, criminal records, and ID cards; however, as of the date of publication, no data breach involving children or their guardians has been confirmed.",
+        "description": "",
+        "title": "Ciberataque a Fundación Integra Chile: WallStreet publica datos de jardines infantiles y empleados",
+        "url": "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-10-19",
         "victim": "Hygiena",
         "domain": "hygiena.com",
