@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-08",
+        "victim": "Oxnard Union High School District",
+        "domain": "oxnardunion.org",
+        "country": "USA",
+        "summary": "Le district scolaire Oxnard Union a subi un incident de cybersécurité qui a nécessité la mise hors ligne de la majorité de ses systèmes numériques et pourrait avoir exposé des données d'employés et d'étudiants. Le district enquête sur cette intrusion et a fait appel à une équipe médico-légale externe.",
+        "description": "",
+        "title": "Oxnard Union cyber attack takes out systems, possibly exposes data",
+        "url": "https://www.vcstar.com/story/news/education/schoolwatch/2026/12/08/oxnard-union-cyber-attack-takes-out-systems-possibly-exposes-data/93146399007/",
+        "added": "2026-12-09"
+    },
+    {
+        "date": "2026-12-08",
         "victim": "Latitude.sh (via Megaport)",
         "domain": "latitude.sh",
         "country": "AUS",
