@@ -694,8 +694,8 @@
     },
     {
         "date": "2026-11-30",
-        "victim": "Logic (fournisseur du logiciel Care-wing)",
-        "domain": "carelogica.jp",
+        "victim": "Logic Co., Ltd.",
+        "domain": "logic-is.co.jp",
         "country": "JPN",
         "summary": "La société Logic, fournisseur de logiciels de dossiers de soins pour l'aide à domicile, a annoncé le 2 décembre 2026 qu'une cyberattaque avait entraîné une fuite de données personnelles de certains utilisateurs de son logiciel Care-wing. L'accès non autorisé a été confirmé le 30 novembre 2026, suite à l'exploitation d'une vulnérabilité dans le système. Les informations compromises incluent des noms, numéros de téléphone, dates de naissance, ainsi que le numéro de chambre de l'établissement et l'identifiant de gestion de la puce IC. L'accès via l'application mobile a été suspendu du 30 novembre au 2 décembre pour permettre la mise à disposition d'une version corrigée. Les autorités compétentes ont été informées.",
         "description": "",
