@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Latitude.sh (via Megaport)",
+        "domain": "latitude.sh",
+        "country": "AUS",
+        "summary": "Megaport a révélé qu'un incident de cybersécurité avait compromis cinq serveurs physiques sur les vingt de l'infrastructure de sa plateforme de cloud computing Latitude.sh. Une base de données de bureau contenant des informations client limitées semble avoir été accédée. Les clients concernés ont été notifiés. Les systèmes sont en cours de restauration, bien que les API et le portail Latitude.sh soient de nouveau en ligne avec certaines limitations de fonctionnalité.",
+        "description": "",
+        "title": "Australia’s Megaport says 5 of 20 servers compromised in cybersecurity incident",
+        "url": "https://www.straitstimes.com/business/australias-megaport-says-20-servers-accessed-in-cybersecurity-incident",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-12-02",
         "victim": "Cape Breton Regional Municipality (CBRM)",
         "domain": "cbrm.ns.ca",
