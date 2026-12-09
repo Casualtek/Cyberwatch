@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-17",
+        "victim": "Airbyte",
+        "domain": "airbyte.com",
+        "country": "USA",
+        "summary": "Les 16 et 17 novembre 2026, un attaquant utilisant probablement des agents d'IA autonomes s'est introduit dans Airbyte Cloud en exploitant des failles sur un MCP et le Connector Builder, ce qui a exposé les identifiants de connexion d'environ 20 % des clients. L'entreprise a temporairement mis la plateforme hors ligne pour contenir l'intrusion et a ensuite supprimé des images Docker malveillantes publiées le 25 novembre, tout en confirmant qu'aucune donnée synchronisée des clients ni les environnements Airbyte Flex n'ont été compromis. Airbyte a depuis corrigé ces vulnérabilités, et remplacé les clés d'accès par des identifiants à courte durée de vie.",
+        "description": "",
+        "title": "A November update from our CEO",
+        "url": "https://airbyte.com/blog/what-happened-in-november",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-12-07",
         "victim": "AG Insurance",
         "domain": "aginsurance.be",
