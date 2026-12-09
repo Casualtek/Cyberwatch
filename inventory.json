@@ -139186,6 +139186,18 @@
         ]
     },
     {
+        "victim": "genica.com.ve",
+        "domain": "genica.com.ve",
+        "country": "VE",
+        "timeline": [
+            {
+                "date": "2026-11-17",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Genie Healthcare",
         "domain": "geniehealthcare.com",
         "country": "US",
