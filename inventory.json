@@ -166577,6 +166577,17 @@
                 "group": "play"
             },
             {
+                "date": "2026-12-09",
+                "type": "discovered",
+                "summary": "La société de biotechnologie Hygiena a subi une violation de données de ses réseaux informatiques, découverte le 19 octobre 2026. Un groupe de ransomware nommé Play a revendiqué l'attaque le 27 octobre 2026, affirmant avoir obtenu des données. Hygiena a confirmé le 4 novembre 2026 que certaines données avaient été compromises. La société a notifié les consommateurs concernés le 4 décembre 2026.",
+                "title": "Hygiena Data Breach Exposes Consumer Data in Ransomware Attack",
+                "url": "https://www.claimdepot.com/data-breach/hygiena-2026-12"
+            },
+            {
+                "date": "2026-10-19",
+                "type": "reported"
+            },
+            {
                 "date": "2026-09-30",
                 "type": "assessed",
                 "group": "play"
@@ -192024,6 +192035,18 @@
             {
                 "date": "2024-08-06",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Kirby, Mathews & Walrath",
+        "domain": "kmwenergylaw.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-23",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
