@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-08",
+        "victim": "Waianae Coast Comprehensive Health Center",
+        "domain": "wcchc.com",
+        "country": "USA",
+        "summary": "Le Waianae Coast Comprehensive Health Center à Hawaï a signalé un incident de cybersécurité qui l'a empêché d'émettre de nouvelles ordonnances. L'établissement est resté ouvert, mais les patients ont dû s'attendre à des délais plus longs et à des difficultés à joindre le personnel. Le centre n'a pas précisé le logiciel affecté ni si les dossiers de santé électroniques ou les informations des patients ont été compromis.",
+        "description": "",
+        "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
+        "url": "https://dysruptionhub.com/waianae-health-center-cyber-incident/",
+        "added": "2026-12-09"
+    },
+    {
+        "date": "2026-12-08",
         "victim": "Grupo Águas de Portugal (EPAL)",
         "domain": "epal.pt",
         "country": "PRT",
