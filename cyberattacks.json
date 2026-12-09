@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-02",
+        "victim": "Cape Breton Regional Municipality (CBRM)",
+        "domain": "cbrm.ns.ca",
+        "country": "CAN",
+        "summary": "La Municipalité Régionale de Cape Breton (CBRM) a été victime d'une cyberattaque par rançongiciel la semaine dernière. L'incident est survenu alors que la municipalité n'était pas assurée contre ce type d'événement. Un rapport confidentiel révèle que l'attaque impliquait des identifiants utilisateurs compromis et que l'environnement informatique de la CBRM présentait des vulnérabilités telles que des logiciels obsolètes, des mots de passe faibles et un manque de séparation des systèmes. Bien que l'attaque ait été contenue et que la CBRM ne croie pas que des données sensibles aient été accédées, des coûts futurs de renforcement des systèmes sont estimés entre 100 000 $ et plus de 750 000 $. La municipalité a engagé Bell et le cabinet comptable MNP pour gérer l'enquête et la récupération.",
+        "description": "",
+        "title": "CBRM hit by ransomware attack without insurance: confidential report",
+        "url": "https://ca.news.yahoo.com/cbrm-hit-ransomware-attack-without-100000308.html",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-11-28",
         "victim": "Nihonchokuhan",
         "domain": "666-666.jp",
