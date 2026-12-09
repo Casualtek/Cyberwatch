@@ -223734,6 +223734,18 @@
         ]
     },
     {
+        "victim": "Midtown Signs",
+        "domain": "midtownsigns.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-27",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "midwayimporting.com",
         "domain": "midwayimporting.com",
         "country": "US",
