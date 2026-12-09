@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-28",
+        "victim": "Nihonchokuhan",
+        "domain": "666-666.jp",
+        "country": "JPN",
+        "summary": "La société Nihonchokuhan a annoncé le 8 décembre 2026 une intrusion non autorisée sur les terminaux de stockage de données utilisés par ses employés. Environ 18 000 adhésions ont été affectées, exposant des codes d'adhésion et des adresses e-mail. De plus, les informations de 25 clients, incluant noms, adresses, numéros de téléphone et détails de commande, ont été compromises. Il est important de noter que les mots de passe de connexion et les informations de carte de crédit n'étaient pas inclus dans les données compromises. Aucune fuite externe ou abus de données n'a été confirmé à la date de l'annonce. L'entreprise a isolé les terminaux concernés et a signalé l'incident à la Commission de protection des informations personnelles et à la police.",
+        "description": "",
+        "title": "日本直販にサイバー攻撃、約1万8,000名の情報漏洩の恐れ 従業員のデータ保管用端末に不正アクセス|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/nihonchokuhan-cyberattack-data-breach-18000/",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-11-27",
         "victim": "Fundación Integra Chile",
         "domain": "integra.cl",
