@@ -232949,6 +232949,18 @@
         ]
     },
     {
+        "victim": "Canadian Music Centre",
+        "domain": "musiccentre.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-20",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "musimmas.com",
         "domain": "musimmas.com",
         "country": "DE",
