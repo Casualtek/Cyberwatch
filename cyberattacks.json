@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Grupo Águas de Portugal (EPAL)",
+        "domain": "epal.pt",
+        "country": "PRT",
+        "summary": "Le Groupe Águas de Portugal (EPAL), responsable de l'approvisionnement de la région de Lisbonne, a été la cible d'une nouvelle infiltration. L'attaque a affecté une partie des systèmes d'information de l'EPAL, bien que l'entreprise assure que les services d'approvisionnement et la qualité de l'eau ne sont pas compromis. Des travaux de récupération sont en cours, avec l'implication du Centre National de Cybersécurité. L'incident de l'EPAL a été confirmé par un communiqué en soirée de mardi.",
+        "description": "",
+        "title": "Justiça recupera, EPAL visada. Empresa do Grupo Águas de Portugal debate-se com ciberataque",
+        "url": "https://www.rtp.pt/noticias/pais/justica-recupera-epal-visada-empresa-do-grupo-aguas-de-portugal-debate-se-com-ciberataque_n1784206",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-11-17",
         "victim": "ChatPlus",
         "domain": "chatplus.jp",
