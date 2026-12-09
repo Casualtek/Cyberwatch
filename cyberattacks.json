@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "StreamAMG",
+        "domain": "streamamg.com",
+        "country": "GBR",
+        "summary": "Port Vale a suspendu tous ses services vidéo sur son site web et son application suite à une cyberattaque sur son fournisseur de streaming, StreamAMG. StreamAMG a confirmé que l'attaque concernait une base de données de sauvegarde de 2020 à 2022 et que Port Vale n'était pas affecté, assurant qu'aucune donnée n'a été compromise. Les services devraient reprendre normalement mardi ou au plus tard en fin de semaine. Pour le match de la Coupe Jersey Mike's contre Stockport County, l'accès sera limité aux supporters disposant d'un abonnement saisonnier, et une solution temporaire sera communiquée plus tard mardi.",
+        "description": "",
+        "title": "Port Vale video services suspended after cyber attack on streaming provider",
+        "url": "https://www.sixtownsdaily.co.uk/stoke/port-vale-video-services-suspended-after-cyber-attack-on-streaming-provider",
+        "added": "2026-12-09"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Oxnard Union High School District",
         "domain": "oxnardunion.org",
