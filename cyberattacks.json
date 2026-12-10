@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-09",
+        "victim": "Imodirect",
+        "domain": "imodirect.com",
+        "country": "FRA",
+        "summary": "L'agence immobilière française Imodirect a été victime d'une cyberattaque ayant entraîné le vol de données personnelles. L'entreprise confirme que des documents d'identité ainsi que des coordonnées bancaires (RIB) ont été téléchargés de manière non autorisée. Imodirect a sécurisé les accès concernés et désactivé les liens de téléchargement compromis. L'incident a été déclaré à la CNIL. Les victimes sont invitées à surveiller leurs comptes bancaires en raison du risque d'usurpation d'identité et de fraude bancaire. Le nombre de personnes impactées et le volume exact des données volées restent inconnus.",
+        "description": "",
+        "title": "Cyberattaque : des documents d’identité et des RIB dérobés chez Imodirect, spécialiste de la gestion locative",
+        "url": "https://www.cyberattaque.org/cyberattaque-des-documents-didentite-et-des-rib-derobes-chez-imodirect-specialiste-de-la-gestion-locative/",
+        "added": "2026-12-10"
+    },
+    {
+        "date": "2026-12-09",
         "victim": "Dynamatic Technologies Limited",
         "domain": "dynamatics.com",
         "country": "IND",
