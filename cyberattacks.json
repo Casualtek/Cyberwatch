@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Upper Arlington Schools",
+        "domain": "uaschools.org",
+        "country": "USA",
+        "summary": "Les écoles d'Upper Arlington, en Ohio, ont maintenu les cours le 8 décembre suite à un incident cybernétique qui a interrompu les services Internet et téléphoniques du district. Le superintendent, Robert Hunt, a suggéré une cyberattaque comme cause possible. Le district a mis en place des lignes téléphoniques temporaires et a indiqué qu'il progressait dans la restauration de ses systèmes. Les écoles de Perry Local, dans le comté de Stark, avaient également subi une perte de téléphone et d'Internet en novembre, attribuée à un logiciel malveillant.",
+        "description": "",
+        "title": "Cyber incident cuts phones and internet at Ohio’s Upper Arlington Schools",
+        "url": "https://dysruptionhub.com/upper-arlington-schools-ohio-cyber-incident-network-disruption/",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-01",
         "victim": "Maerki Baumann",
         "domain": "maerki-baumann.ch",
