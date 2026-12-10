@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Abacus Research",
+        "domain": "abacus.ch",
+        "country": "CHE",
+        "summary": "Abacus Research, un éditeur de logiciels de Suisse orientale, est la cible d'une cyberattaque assistée par intelligence artificielle (IA). L'entreprise a isolé plusieurs serveurs internes. Bien que le logiciel ERP d'Abacus ne soit pas affecté, les services d'échange électronique de documents (EDI) sont actuellement indisponibles. L'entreprise travaille avec des spécialistes externes pour contrer l'attaque et a informé l'Office fédéral de la cybersécurité (BACS) et le Commissaire fédéral à la protection des données (EDÖB).",
+        "description": "",
+        "title": "Abacus Research kämpft gegen KI-gestützten Cyberangriff",
+        "url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Waianae Coast Comprehensive Health Center",
         "domain": "wcchc.com",
