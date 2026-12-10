@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Universidad Nacional de Colombia",
+        "domain": "unicolombia.edu.co",
+        "country": "COL",
+        "summary": "L’Université nationale de Colombie (Universidad Nacional de Colombia) a subi une cyberattaque de grande ampleur, touchant à la fois son infrastructure principale et ses dispositifs de secours, ce qui empêche l’accès aux courriels institutionnels. L’attaque a affecté, depuis la nuit du 8 décembre, le fournisseur de services d’identité et d’authentification.",
+        "description": "",
+        "title": "Universidad Nacional sufre ciberataque “de gran magnitud” en sus servicios",
+        "url": "https://www.noticiascaracol.com/colombia/universidad-nacional-sufre-ciberataque-de-gran-magnitud-en-sus-servicios-rg10",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-09",
         "victim": "McPherson's",
         "domain": "mcpher.com.au",
