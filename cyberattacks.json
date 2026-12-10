@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-09",
+        "victim": "Computerschule Bern",
+        "domain": "csbe.ch",
+        "country": "CHE",
+        "summary": "La Computerschule Bern a subi une attaque par rançongiciel. L'établissement a décrit l'attaque récente et les mesures prises, déclarant qu'il ne paierait pas la rançon demandée.",
+        "description": "",
+        "title": "Computerschule Bern erleidet Ransomware-Angriff",
+        "url": "https://www.inside-it.ch/computerschule-bern-erleidet-ransomware-angriff-20261209",
+        "added": "2026-12-10"
+    },
+    {
+        "date": "2026-12-09",
         "victim": "Hargreaves Lansdown",
         "domain": "hl.co.uk",
         "country": "GBR",
