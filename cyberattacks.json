@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Jumpoline Co., Ltd.",
+        "domain": "jumpoline.com",
+        "country": "KOR",
+        "summary": "La plateforme immobilière Jumpoline, spécialisée dans l'achat/vente de locaux commerciaux et les informations de création d'entreprise, a subi une cyberattaque externe entraînant le chiffrement de sa base de données, ce qui est présumé être une attaque par rançongiciel. L'incident a été découvert le 4 décembre 2026, et la plateforme a officiellement notifié la cyberattaque et le risque de fuite de données le 8 décembre 2026. Les informations potentiellement compromises incluent le nom, l'identifiant, le mot de passe chiffré, le numéro de téléphone portable, l'e-mail, le pseudonyme et le type de membre pour les utilisateurs généraux. Les membres agents immobiliers risquent également la fuite de données professionnelles telles que le nom du bureau, l'adresse, le nom du représentant, le numéro de téléphone et le numéro d'enregistrement commercial. La plateforme a bloqué le vecteur d'attaque et est en cours de restauration du système en utilisant les bases de données de sauvegarde. Les détails sur l'identité du groupe de rançongiciel, le type de malware, la demande de rançon ou l'exfiltration réelle des données n'ont pas été confirmés.",
+        "description": "",
+        "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성 - 데일리시큐",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-09",
         "victim": "4WD Supacentre",
         "domain": "4wdsupacentre.com.au",
