@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-09",
+        "victim": "Hargreaves Lansdown",
+        "domain": "hl.co.uk",
+        "country": "GBR",
+        "summary": "La plateforme d'investissement britannique Hargreaves Lansdown a signalé avoir été victime d'une cyberattaque, par laquelle des données personnelles de millions d'investisseurs particuliers auraient pu être compromises. Les informations potentiellement divulguées incluent le nom, la date de naissance et le numéro d'assurance nationale. L'entreprise a indiqué que l'incident était maîtrisé et résolu, et qu'elle a pris des mesures de protection supplémentaires après enquête avec des partenaires de cybersécurité.",
+        "description": "",
+        "title": "Hargreaves Lansdown遭网络攻击——City A.M.",
+        "url": "https://ua.news/cn/dovkolo-svitu/u-britaniyi-investitsiina-platforma-hargreaves-lansdown-zaznala-kiberataki-city-a-m",
+        "added": "2026-12-10"
+    },
+    {
+        "date": "2026-12-09",
         "victim": "Abacus Research",
         "domain": "abacus.ch",
         "country": "CHE",
