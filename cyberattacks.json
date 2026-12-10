@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Holiday Entertainment Co., Ltd.",
+        "domain": "holiday.com.tw",
+        "country": "TWN",
+        "summary": "Une maintenance de routine a révélé l’intrusion de hackers dans certains systèmes internes de Holiday Entertainment, entraînant l’isolement/déconnexion des serveurs concernés et le lancement d’analyses avec des consultants en cybersécurité. À ce stade, les magasins, réservations et caisses fonctionneraient normalement, tandis que certains systèmes internes sont temporairement suspendus ; aucune fuite de données personnelles des membres ni de fichiers confidentiels essentiels n’a été identifiée, et l’impact financier est jugé nul.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=2&spoke_time=173619&spoke_date=20261209&co_id=9943",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Jumpoline Co., Ltd.",
         "domain": "jumpoline.com",
