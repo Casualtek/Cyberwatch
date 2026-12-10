@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-09",
+        "victim": "4WD Supacentre",
+        "domain": "4wdsupacentre.com.au",
+        "country": "AUS",
+        "summary": "Le détaillant australien de camping et de 4WD, 4WD Supacentre, a dû fermer temporairement ses opérations en ligne suite à un incident de cybersécurité. L'accès non autorisé aux données clients a été découvert, et des informations telles que des noms, prénoms, adresses postales, adresses e-mail, numéros de téléphone et des informations de carte de crédit (totalement ou partiellement) ont été volées entre le 30 novembre et le 9 décembre. Les clients concernés ont été contactés par e-mail et SMS. L'entreprise s'engage à informer les régulateurs australiens compétents et conseille aux clients de rester vigilants, de contacter rapidement leur institution financière et de changer leurs mots de passe.",
+        "description": "",
+        "title": "Popular camping, 4WD brand hit by cyber attack as credit card details stolen",
+        "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html",
+        "added": "2026-12-10"
+    },
+    {
+        "date": "2026-12-09",
         "victim": "Imodirect",
         "domain": "imodirect.com",
         "country": "FRA",
