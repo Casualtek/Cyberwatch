@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "Addveo",
+        "domain": "addveo.com",
+        "country": "FRA",
+        "summary": "L'hébergeur français Addveo a confirmé une intrusion informatique et une tentative d'extorsion. L'accès non autorisé a eu lieu entre le 28 novembre et le 1er décembre 2026, en utilisant un accès préexistant. Les données potentiellement compromises incluent des adresses e-mail, des pseudonymes, des noms et prénoms, ainsi que des mots de passe sous forme protégée. L'entreprise a refusé les exigences de rançon et a informé la CNIL. Addveo recommande à ses clients de changer leurs mots de passe et de se méfier des tentatives d'hameçonnage.",
+        "description": "",
+        "title": "Addveo piraté : les données de ses clients menacées",
+        "url": "https://frenchbreaches.com/alertes/addveo-cyberattaque-fuite-donnees-clients-rancon-mxgg8jakblo80mwx58r",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Holiday Entertainment Co., Ltd.",
         "domain": "holiday.com.tw",
