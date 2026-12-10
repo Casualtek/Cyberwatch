@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-18",
+        "victim": "Yazio",
+        "domain": "yazio.com",
+        "country": "DEU",
+        "summary": "L'application de nutrition populaire Yazio a été victime d'une cyberattaque en novembre. L'incident a été découvert le 18 novembre. Les attaquants ont exigé une rançon de 25 000 euros, ce que Yazio a refusé. Bien que les attaquants n'aient pas modifié ni supprimé de données, ils ont pu accéder à de nombreuses informations personnelles des utilisateurs, incluant noms, dates de naissance, adresses e-mail, informations d'abonnement/facturation, ainsi que des données de profil (taille, poids, objectifs nutritionnels). Les données concernées incluent également des photos/vidéos de repas, des données de support et des données techniques. Environ 26,5 millions d'utilisateurs mondiaux sont touchés, dont environ 1,9 million en Allemagne. Yazio a informé ses utilisateurs le 2 décembre, soit environ deux semaines après l'attaque. L'autorité de protection des données de Thuringe enquête sur les mesures de sécurité de l'entreprise.",
+        "description": "",
+        "title": "Yazio: Neue Details zum Cyberangriff",
+        "url": "https://www.businessinsider.de/wirtschaft/cyberangriff-auf-yazio-wie-der-angriff-intern-ablief/g6yzxv6/",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-01",
         "victim": "Addveo",
         "domain": "addveo.com",
