@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "Maerki Baumann",
+        "domain": "maerki-baumann.ch",
+        "country": "CHE",
+        "summary": "La banque privée zurichoise Maerki Baumann a été victime d'une cyberattaque ciblant un prestataire de services informatiques externe. Des données archivées de la banque ont été volées, incluant des informations sur les clients et les employés, ainsi que des numéros IBAN. La banque assure que les comptes clients n'ont pas été compromis et que les systèmes informatiques centraux n'ont pas été affectés. Les clients sont invités à faire preuve d'une vigilance accrue face aux tentatives d'usurpation d'identité. La banque a immédiatement informé la police et la FINMA.",
+        "description": "",
+        "title": "Cyberangriff auf Privatbank Maerki Baumann",
+        "url": "https://www.inside-it.ch/cyberangriff-auf-privatbank-maerki-baumann-20261201",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Computerschule Bern",
         "domain": "csbe.ch",
