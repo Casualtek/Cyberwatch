@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "McPherson's",
+        "domain": "mcpher.com.au",
+        "country": "AUS",
+        "summary": "McPherson’s Limited a annoncé à la Bourse australienne avoir subi un incident de cybersécurité impliquant un accès non autorisé à ses systèmes informatiques, détecté le 9 décembre 2026. L’incident a empêché l’entreprise d’honorer les commandes introduites depuis cette date ; elle a activé son plan de réponse, mobilisé des spécialistes externes, puis déclaré avoir contenu l’incident et œuvrer à la restauration des systèmes.",
+        "description": "",
+        "title": "",
+        "url": "https://asx.api.cmfyapp.com/asx-research/1.0/file/2924-03173201-2A1716335&v=undefined",
+        "added": "2026-12-10"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Upper Arlington Schools",
         "domain": "uaschools.org",
