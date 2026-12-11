@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-10",
+        "victim": "U.S. Cyber Command",
+        "domain": "cybercom.mil",
+        "country": "USA",
+        "summary": "Le U.S. Cyber Command a été récemment piraté par un adversaire étranger, selon deux personnes familières avec l'incident. Les pirates ont accédé à deux réseaux du U.S. Cyber Command et ont tenté de cibler des plateformes logicielles utilisées par le Pentagone. Il s'agit du dernier en date d'une série de violations de données dans des agences fédérales américaines au cours des dernières semaines.",
+        "description": "",
+        "title": "New cyber incidents targeted Defense Department systems, sources say",
+        "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+        "added": "2026-12-11"
+    },
+    {
+        "date": "2026-12-10",
         "victim": "Ministère de l'Intérieur de la République tchèque",
         "domain": "mvcr.cz",
         "country": "CZE",
