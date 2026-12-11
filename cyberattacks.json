@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-10",
+        "victim": "Ministère de l'Intérieur de la République tchèque",
+        "domain": "mvcr.cz",
+        "country": "CZE",
+        "summary": "Le Ministère de l'Intérieur de la République tchèque a annoncé jeudi soir que ses sites web avaient été la cible d'une cyberattaque. En réponse à la menace, le ministère a temporairement déconnecté ses systèmes et restreint l'accès à ses services. Les sites web de la Police de la République tchèque et du Service de secours et de lutte contre les incendies de la République tchèque sont également indisponibles. Le ministère n'a pas encore indiqué quand les sites seront de nouveau en ligne.",
+        "description": "",
+        "title": "Cyberattack cripples websites of Interior Ministry, police and fire service. Ministry disconnects its systems",
+        "url": "https://www.aktu.news/kyberneticky-utok-ochromil-weby-ministerstva-vnitra-policie-i-hasicu-resort-odpojil-sve-systemy",
+        "added": "2026-12-11"
+    },
+    {
+        "date": "2026-12-10",
         "victim": "Simpliciti",
         "domain": "simpliciti.fr",
         "country": "FRA",
