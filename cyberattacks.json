@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Advance Pharmacies",
+        "domain": "advancepharmacies.gr",
+        "country": "GRC",
+        "summary": "Un important mouvement de cyberattaques a ciblé des pharmacies dans diverses régions de Grèce, entraînant de graves perturbations de leur fonctionnement. Au moins dix pharmacies ont été compromises par des pirates qui ont violé leurs systèmes d'information, chiffré des fichiers et exigé une rançon pour restaurer l'accès. Les conséquences immédiates incluent l'incapacité des pharmaciens à servir correctement les clients et la mise hors service de services numériques essentiels. Les attaquants se sont identifiés comme utilisant le ransomware LURK et ont exigé un paiement via trois adresses e-mail. Bien que certaines pharmacies aient pu restaurer leurs données grâce à des sauvegardes, la situation soulève des préoccupations concernant l'exposition potentielle de données personnelles sensibles des patients.",
+        "description": "",
+        "title": "Νέα κυβερνοεπίθεση στην Ελλάδα – Χάκερς «χτυπούν» φαρμακεία και ζητούν λύτρα",
+        "url": "https://www.flash.gr/nea-kyvernoepithesi-stin-ellada-chakers-chtypoun-farmakeia-kai-zitoun-lytra-1664819",
+        "added": "2026-12-11"
+    },
+    {
         "date": "2026-12-05",
         "victim": "HashiCorp",
         "domain": "hashicorp.com",
