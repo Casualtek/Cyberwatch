@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Icahn School of Medicine at Mount Sinai",
+        "domain": "icahn.mssm.edu",
+        "country": "USA",
+        "summary": "L'Icahn School of Medicine at Mount Sinai a mis hors ligne une application REDCap après avoir découvert un accès non autorisé aux données stockées dans cet outil de collecte de données de recherche. L'école, qui a appris vers le 30 novembre que des fichiers pouvaient avoir été copiés, a fait appel à des enquêteurs externes et renforcé ses mesures de sécurité, sans préciser comment l'intrus a obtenu l'accès ni quand l'application sera de nouveau disponible. Les dossiers médicaux électroniques Epic et le portail MyChart n'ont pas été affectés. L'école notifie les personnes dont les informations pourraient avoir été exposées et propose une surveillance du crédit et une protection de l'identité gratuites ; les fichiers pourraient contenir des noms, des numéros de sécurité sociale, des données démographiques, des détails de diagnostics ou de traitements, ou des informations d'assurance. L'Université de Rochester a également mis hors ligne un serveur REDCap le 23 novembre, sans preuve publique de lien entre les deux incidents.",
+        "description": "",
+        "title": "New York’s Icahn School of Medicine takes research tool offline after cyber intrusion",
+        "url": "https://dysruptionhub.com/icahn-school-of-medicine-redcap-outage-new-york/",
+        "added": "2026-12-11"
+    },
+    {
         "date": "2026-12-10",
         "victim": "U.S. Cyber Command",
         "domain": "cybercom.mil",
