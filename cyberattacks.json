@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-05",
+        "victim": "HashiCorp",
+        "domain": "hashicorp.com",
+        "country": "USA",
+        "summary": "HashiCorp, une société sous IBM, a révélé une activité suspecte sur son système d'intégration continue (CI) le 5 décembre 2026. Une enquête menée par Aikido Security a montré que deux comptes GitHub automatisés ont été exploités pour cibler 12 dépôts. Il existe un risque que des informations d'identification utilisées pour la signature et la distribution de logiciels, telles que des clés de publication et des jetons de registre, aient été compromises. HashiCorp recommande aux utilisateurs de suspendre temporairement les mises à jour automatiques et de fixer les versions des fournisseurs Terraform. L'incident représente un risque de chaîne d'approvisionnement car des artefacts malveillants pourraient être distribués avec des signatures valides.",
+        "description": "",
+        "title": "IBM傘下のHashiCorpにサイバー攻撃、TerraformやVaultの署名・配布用認証情報が流出の恐れ 公式が自動アップデートの一時停止を推奨|セキュリティニュースのセキュリティ対策Lab",
+        "url": "https://rocket-boys.co.jp/security-measures-lab/hashicorp-ci-supply-chain-attack-202612/",
+        "added": "2026-12-11"
+    },
+    {
         "date": "2026-11-18",
         "victim": "Yazio",
         "domain": "yazio.com",
