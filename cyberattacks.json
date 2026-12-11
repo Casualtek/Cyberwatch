@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-10",
+        "victim": "Simpliciti",
+        "domain": "simpliciti.fr",
+        "country": "FRA",
+        "summary": "Le réseau de transport à la demande L’va Mobilité, desservant Vienne Condrieu Agglomération, a suspendu ses services suite à une cyberattaque affectant le logiciel de réservation de son fournisseur, l'éditeur français Simpliciti. L'incident, découvert le 10 décembre 2026, a entraîné l'interruption des navettes L’va et L’va PMR à compter du 11 décembre. Bien que Simpliciti n'ait pas confirmé être directement victime, plusieurs de ses plateformes de réservation sont inaccessibles, soulevant des inquiétudes quant à l'étendue de l'incident et à la sécurité des données personnelles des usagers.",
+        "description": "",
+        "title": "Cyberattaque de Simpliciti : les plateformes de transports à l’arrêt en France",
+        "url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/",
+        "added": "2026-12-11"
+    },
+    {
+        "date": "2026-12-10",
         "victim": "Advance Pharmacies",
         "domain": "advancepharmacies.gr",
         "country": "GRC",
