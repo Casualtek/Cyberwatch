@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Organización Nacional de Trasplantes (ONT)",
+        "domain": "ont.es",
+        "country": "ESP",
+        "summary": "L'Organisation Nationale de Transplantation (ONT) a subi une cyberattaque ce vendredi. Bien qu'aucune revendication n'ait été faite, l'ONT a dû interrompre le service d'accès à distance à ses systèmes d'information. Le circuit de don et de transplantation d'organes reste actif mais ralenti, utilisant un système de secours et des communications téléphoniques pour le croisement des données. Le Centre Cryptologique National (CCN) enquête sur l'incident.",
+        "description": "",
+        "title": "La Organización Nacional de Trasplantes sufre un ciberataque: «Hemos tenido que interrumpir el servicio»",
+        "url": "https://www.eldebate.com/sociedad/20261211/organizacion-nacional-trasplantes-sufre-ciberataquehemos-tenido-interrumpir-servicio_490828.html",
+        "added": "2026-12-12"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Travis Perkins",
         "domain": "travisperkinsplc.co.uk",
