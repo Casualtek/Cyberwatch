@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "eDOC Innovations",
+        "domain": "edoclogic.com",
+        "country": "USA",
+        "summary": "eDOC Innovations a confirmé avoir subi un accès non autorisé à ses systèmes, ce qui a perturbé les services de dépôt de chèques à distance, de documents et de signature électronique pour les coopératives de crédit. L'entreprise, basée à Middlebury, Vermont, a mis hors ligne son logiciel. Bien que des services aient été restaurés, notamment les rapports archivés, les dépôts de chèques mobiles et le coffre-fort de documents sont restés hors ligne au moment de l'article. eDOC a engagé des enquêteurs externes et n'a pas encore précisé comment l'intrus a accédé aux systèmes ou quelles informations ont pu être obtenues.",
+        "description": "",
+        "title": "eDOC Innovations cyber incident disrupts credit union check deposits",
+        "url": "https://dysruptionhub.com/edoc-innovations-cyber-incident-credit-union-services/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-06",
         "victim": "LADWP",
         "domain": "LADWP.com",
