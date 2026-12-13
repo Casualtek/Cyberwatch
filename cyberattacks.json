@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "RSUD Giri Asih",
+        "domain": "balitribune.co.id",
+        "country": "IDN",
+        "summary": "Le système informatique de l'hôpital RSUD Giri Asih, situé à Badung, a été victime d'une cyberattaque présumée ou d'un rançongiciel le vendredi 11 décembre 2026. L'incident a temporairement perturbé le système, mais tous les services internes ont depuis repris un fonctionnement normal. L'attaque aurait exploité une faille de sécurité dans Internet Information Services (IIS), permettant un accès sans authentification, et aurait potentiellement contourné le pare-feu et l'antivirus. Le chef du service de santé de Badung a confirmé la perturbation, notant que des incidents similaires ont été signalés dans d'autres hôpitaux indonésiens. L'hôpital a temporairement restreint l'accès depuis l'extérieur du réseau interne par mesure de sécurité.",
+        "description": "",
+        "title": "RSUD Giri Asih Diduga Diserang Ransomware, Dinkes Badung Pastikan Sistem Kembali Normal",
+        "url": "https://balitribune.co.id/content/rsud-giri-asih-diduga-diserang-ransomware-dinkes-badung-pastikan-sistem-kembali-normal",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-04",
         "victim": "HM Hospitales",
         "domain": "hmhospitales.com",
