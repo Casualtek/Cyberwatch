@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "Orange Moldova",
+        "domain": "orange.md",
+        "country": "MDA",
+        "summary": "L'opérateur de télécommunications Orange Moldova a détecté et bloqué une cyberattaque qui aurait pu permettre un accès non autorisé aux données d'environ 12 000 clients. L'attaque, survenue le 7 décembre, aurait utilisé des technologies avancées d'intelligence artificielle. Orange Moldova n'a pas identifié de cas d'exfiltration de données, précisant que les mots de passe, les données bancaires et l'historique des appels n'ont pas été compromis. Les clients concernés ont été notifiés et l'incident fait l'objet d'une enquête.",
+        "description": "",
+        "title": "Orange Moldova, ținta unui atac cibernetic. Datele a circa 12 000 de clienți, vizate de hackeri - ipn.md",
+        "url": "https://ipn.md/orange-moldova-tinta-unui-atac-cibernetic-datele-a-circa-12-000-de-clienti-vizate-de-hackeri/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-12",
         "victim": "Nazara Technologies / Paper Boat Apps (Kiddopia)",
         "domain": "nazara.com",
