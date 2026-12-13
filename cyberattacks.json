@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-07",
+        "victim": "Apolux",
+        "domain": "apolux.de",
+        "country": "DEU",
+        "summary": "Par ailleurs, l'apothicaire en ligne néerlandais Apolux.de a subi une cyberattaque le 7 novembre 2026, entraînant l'exfiltration de données provenant de prescriptions papier scannées, incluant nom, adresse, date de naissance, informations d'assurance et détails sur les médicaments. Cependant, les mots de passe des comptes clients, les données de paiement et les données des ordonnances électroniques n'ont pas été compromises.",
+        "description": "",
+        "title": "Sicherheitsvorfälle: Klinikum Chemnitz und Online-Apotheke Apolux.de",
+        "url": "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-11-24",
         "victim": "Prudential Financial",
         "domain": "prudential.com",
