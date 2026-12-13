@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Ministère de la Protection de l'Environnement",
+        "domain": "gov.il",
+        "country": "ISR",
+        "summary": "Le Ministère de la Protection de l'Environnement a signalé un soupçon de tentative de cyberattaque contre ses systèmes. Par mesure de précaution, le serveur lié au réseau de surveillance de la qualité de l'air en Israël a été isolé. Cette action entraînera des perturbations temporaires dans la diffusion des données de qualité de l'air provenant des stations de surveillance environnementale. Les autorités travaillent avec l'unité de cybersécurité gouvernementale pour gérer l'incident, qui est actuellement contenu. Les citoyens sont invités à consulter les sites des associations de villes locales pour obtenir des données de qualité de l'air alternatives.",
+        "description": "",
+        "title": "חשד למתקפת סייבר בישראל: זה השירות שעלול להשתבש",
+        "url": "https://www.ice.co.il/local-news/news/article/1141105",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "UK Atomic Energy Authority",
         "domain": "ukaea.org",
