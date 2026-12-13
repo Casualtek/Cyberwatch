@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-09-21",
+        "victim": "Deloitte LLP",
+        "domain": "deloitte.com",
+        "country": "USA",
+        "summary": "Deloitte LLP a été victime d'une cyberattaque en septembre, permettant à des attaquants d'accéder aux dossiers de paie américains de l'entreprise, incluant des informations personnelles de certains employés. L'incident, survenu le 21 septembre, a été confirmé par la direction à ses employés en novembre. L'entreprise a pris des mesures immédiates pour contenir l'incident et n'a pas détecté de publication publique des données.",
+        "description": "",
+        "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Organización Nacional de Trasplantes (ONT)",
         "domain": "ont.es",
