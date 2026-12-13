@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "HM Hospitales",
+        "domain": "hmhospitales.com",
+        "country": "ESP",
+        "summary": "HM Hospitales a été victime d'une fuite de données personnelles et de santé de ses patients, dont les informations ont été publiées sans autorisation sur Internet. Les données compromises incluent des informations d'identification (nom, prénom, DNI, numéro de patient), des données de santé issues du dossier médical, ainsi que des coordonnées (téléphone, email, adresse postale). L'incident a été découvert le 4 décembre 2026. HM Hospitales a informé l'Agence Espagnole de Protection des Données, l'Institut National de Cybersécurité et les forces de l'ordre. L'établissement recommande aux patients de faire preuve d'une extrême prudence face aux tentatives de fraude ou aux communications suspectes.",
+        "description": "",
+        "title": "HM Hospitales sufre un incidente de ciberseguridad y pide a sus pacientes \"extremar las precauciones\"",
+        "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20261212/hm-hospitales-sufre-incidente-ciberseguridad-pide-pacientes-extremar-precauciones/1003744492329_0.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Ministère de la Santé de la République de Moldavie",
         "domain": "ms.gov.md",
