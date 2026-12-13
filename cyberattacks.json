@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Gironde Numérique",
+        "domain": "girondenumerique.fr",
+        "country": "FRA",
+        "summary": "La commune du Barp subit des interruptions de services suite à une intrusion informatique chez son prestataire numérique, Gironde Numérique. L'intrusion a été détectée le vendredi 4 décembre et a entraîné la suspension temporaire de plusieurs services numériques, messageries et outils de transfert de fichiers ou de signature électronique. La municipalité n'a pas encore confirmé le vol de données personnelles des habitants et appelle à la vigilance.",
+        "description": "",
+        "title": "Cyberattaque visant Gironde Numérique : les services municipaux du Barp impactés",
+        "url": "https://www.ladepechedubassin.fr/gironde/le-barp/cyberattaque-visant-gironde-numerique-les-services-municipaux-du-barp-impactes-31846109.php",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Gouvernement de Tasmanie",
         "domain": "tas.gov.au",
