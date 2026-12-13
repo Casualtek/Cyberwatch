@@ -7510,6 +7510,18 @@
         ]
     },
     {
+        "victim": "AAMIL Group",
+        "domain": "aamil.com",
+        "country": "CH",
+        "timeline": [
+            {
+                "date": "2026-12-02",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "AA Munro Insurance",
         "domain": "aamunro.com",
         "country": "CA",
