@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Ministère de la Santé de la République de Moldavie",
+        "domain": "ms.gov.md",
+        "country": "MDA",
+        "summary": "Le Ministère de la Santé de la République de Moldavie a signalé un incident de cybersécurité qui a temporairement affecté l'accès à la plateforme électronique \"Asistența Medicală Spitalicească\" (SIA AMS). L'incident, détecté le 10 décembre 2026, a impliqué un accès non autorisé au système de gestion des hospitalisations et des dossiers médicaux. Les hôpitaux fonctionnent actuellement en mode papier pour assurer la continuité des soins. Les évaluations préliminaires n'indiquent pas que les données des patients aient été copiées, modifiées ou supprimées. Le Ministère a également mis en garde contre les tentatives de fraude et a recommandé aux prestataires de santé de renforcer leur sécurité informatique.",
+        "description": "",
+        "title": "Platforma electronică a spitalelor, afectată de un atac cibernetic. Ce trebuie să știe pacienții?",
+        "url": "https://tvrmoldova.md/article/0e8c37acd61828a2/platforma-electronica-a-spitalelor-afectata-de-un-atac-cibernetic-ce-trebuie-sa-stie-pacientii.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-03",
         "victim": "RESE (Syndicat Eau 17)",
         "domain": "rese.fr",
