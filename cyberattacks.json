@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "Université de Primorskem",
+        "domain": "upr.si",
+        "country": "SVN",
+        "summary": "L'Université de Primorskem a été victime d'un incident de cybersécurité impliquant le vol d'identifiants (noms d'utilisateur et mots de passe) depuis son environnement LDAP. Les attaquants ont obtenu ces informations au cours de la dernière semaine. Bien que les systèmes aient été provisoirement mis hors ligne pour contenir l'incident, des analyses préliminaires suggèrent que d'autres données personnelles pourraient avoir été compromises. L'université a alerté la police et le centre national de réponse à la cybersécurité (SI-CERT). Les services informatiques sont en cours de sécurisation et de restauration. Les étudiants et le personnel sont invités à changer immédiatement les mots de passe identiques utilisés sur d'autres services, car le risque de propagation est élevé. Les attaquants n'ont pas encore fait de demandes de rançon.",
+        "description": "",
+        "title": "Hekerji napadli Univerzo na Primorskem: Ukradli uporabniška imena in gesla, ogroženi bi lahko bili tudi osebni podatki - Telegraf",
+        "url": "https://telegraf.si/hekerji-napadli-univerzo-na-primorskem-ukradli-uporabniska-imena-in-gesla-ogrozeni-bi-lahko-bili-tudi-osebni-podatki/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-11-18",
         "victim": "Vestiaire Collective",
         "domain": "vestiairecollective.com",
