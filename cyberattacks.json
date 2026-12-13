@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-12",
+        "victim": "Nazara Technologies / Paper Boat Apps (Kiddopia)",
+        "domain": "nazara.com",
+        "country": "IND",
+        "summary": "Une faille de sécurité dans le cloud chez Paper Boat Apps, filiale de Nazara Technologies et opérant la plateforme d'apprentissage pour enfants Kiddopia, a exposé les pratiques de gestion des données clients de l'entreprise. L'incident a potentiellement révélé des informations sur les clients et les contacts commerciaux, y compris des détails limités de cartes de paiement, des informations bancaires et des documents d'identité dans quelques cas. Nazara a contenu l'accès non autorisé, mais le nombre de personnes affectées reste inconnu. Les autorités indiennes (CERT-In), britanniques (ICO) et irlandaises (DPC) ont été notifiées. L'enquête forensique est menée avec l'aide d'Ernst & Young (EY).",
+        "description": "",
+        "title": "Nazara Technologies Cyber Incident: EY Investigates Potential Exposure Of Kiddopia Customer Data",
+        "url": "https://sahyadristartups.com/news/nazara-technologies-cyber-incident-kiddopia-data/",
+        "added": "2026-12-13"
+    },
+    {
+        "date": "2026-12-12",
         "victim": "CGI",
         "domain": "cgi.com",
         "country": "USA",
