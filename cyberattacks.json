@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Worthington City Schools",
+        "domain": "worthington.k12.oh.us",
+        "country": "USA",
+        "summary": "Les écoles de Worthington City, situées dans le centre de l'Ohio, ont perdu l'accès à Internet après avoir détecté une activité suspecte sur leur réseau jeudi. Le district enquêtait sur la possibilité d'une cyberattaque. Les employés ont eu un accès limité aux e-mails, et les familles ont été informées que l'école primaire Liberty reprendrait les cours comme prévu la semaine suivante. Le district dessert environ 10 700 élèves dans le comté de Franklin septentrional. Un incident similaire avait affecté les écoles d'Upper Arlington plus tôt dans la semaine, mais aucune cause commune n'a été identifiée.",
+        "description": "",
+        "title": "Suspected cyber incident disrupts Worthington City Schools’ internet in Ohio",
+        "url": "https://dysruptionhub.com/worthington-city-schools-ohio-network-disruption/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-12",
         "victim": "Klinikum Chemnitz",
         "domain": "klinikum-chemnitz.de",
