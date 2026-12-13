@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "Kontist",
+        "domain": "kontist.de",
+        "country": "DEU",
+        "summary": "Le prestataire de services financiers Kontist a subi une cyberattaque qui a permis à des inconnus d'accéder aux comptes et aux données de ses clients. L'incident a été détecté le 3 décembre. Les attaquants ont tenté d'initier des virements, mais ces tentatives ont échoué, et aucun dommage financier n'a été constaté à ce jour. Le trafic de paiement reste limité. Les données potentiellement compromises incluent des informations personnelles (noms, dates de naissance, adresses, numéros de téléphone, adresses e-mail, numéros d'identification fiscale), des hachages de mots de passe, des soldes de compte, des IBANs et des historiques de transactions. Kontist a réinitialisé tous les mots de passe clients et mis fin à toutes les sessions actives. L'entreprise a informé la BaFin et l'autorité de protection des données compétente.",
+        "description": "",
+        "title": "Cyberangriff auf Kontist: Unbekannte erlangen Zugriff auf Kundenkonten",
+        "url": "https://www.heise.de/news/Cyberangriff-auf-Kontist-Unbekannte-erlangen-Zugriff-auf-Kundenkonten-11555756.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Fnatic",
         "domain": "fnatic.com",
