@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Bedag (pour le compte du Canton de Berne)",
+        "domain": "bedag.ch",
+        "country": "CHE",
+        "summary": "L'entreprise informatique Bedag, propriété du canton de Berne, a enregistré une cyberattaque ciblant les systèmes de l'administration cantonale. Les spécialistes ont sécurisé les applications spécialisées affectées, mais la plupart des services pour le public ont continué sans restriction. Aucune demande de rançon n'a été reçue. Les systèmes touchés incluent ceux des administrations de la pêche et de la chasse, de l'hydrométrie et du programme d'exécution judiciaire GINA. L'entreprise a fait appel à des experts externes et a signalé l'incident à l'Office fédéral de la cybersécurité. Il n'y a pas de preuves confirmées d'accès aux données personnelles, mais l'entreprise ne peut pas exclure une fuite de données.",
+        "description": "",
+        "title": "Cyberangriff auf IT-Firma des Kantons Bern",
+        "url": "https://baernerbaer.ch/news/schweiz/berner-bedag-informatik-opfer-eines-cyberangriffs-67214517",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-12",
         "victim": "Fabricant ukrainien de drones «Bars»",
         "domain": "bars-drones.nodomain",
