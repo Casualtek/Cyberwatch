@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Gouvernement de Porto Rico",
+        "domain": "pr.gov",
+        "country": "PRI",
+        "summary": "L'agence de technologie de Porto Rico a isolé les serveurs gouvernementaux suite à une tentative de cyberattaque impliquant 14 agences. L'attaque, détectée mercredi, exploitait une vulnérabilité dans les applications fonctionnant sur le serveur web Internet Information Services de Microsoft. Bien que le programme nutritionnel WIC soit revenu en ligne jeudi, les serveurs sont restés isolés en attendant la vérification des correctifs. Les enquêteurs ont retracé le trafic vers des serveurs aux Pays-Bas, mais l'origine réelle n'est pas confirmée. Une revue préliminaire n'a révélé aucune preuve de copie, suppression ou divulgation d'informations des résidents.",
+        "description": "",
+        "title": "Puerto Rico isolates government servers after cyberattack attempt",
+        "url": "https://dysruptionhub.com/puerto-rico-government-servers-cyberattack-attempt/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-11-07",
         "victim": "Apolux",
         "domain": "apolux.de",
