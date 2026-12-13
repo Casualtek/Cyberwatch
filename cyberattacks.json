@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Trinity College Dublin",
+        "domain": "tcd.ie",
+        "country": "IRL",
+        "summary": "Le Trinity College de Dublin a été touché par un incident de cybersécurité durant le week-end précédant le 13 décembre 2026, perturbant l'accès à certains systèmes pour les étudiants. L'université a contenu l'attaque en mettant certains services hors ligne et travaille actuellement à rétablir l'accès de manière contrôlée. L'établissement a précisé qu'il n'y avait aucune preuve de compromission de données et que le calendrier des examens serait maintenu.",
+        "description": "",
+        "title": "Sorry, you have been blocked",
+        "url": "https://www.independent.ie/business/trinity-college-dublin-hit-by-cyber-attack/a/166075355.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-07",
         "victim": "Université de Primorskem",
         "domain": "upr.si",
