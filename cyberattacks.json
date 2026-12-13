@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "RESE (Syndicat Eau 17)",
+        "domain": "rese.fr",
+        "country": "FRA",
+        "summary": "La RESE, régie publique du syndicat Eau 17, le principal distributeur d'eau potable de Charente-Maritime, a été victime d'une cyberattaque par rançongiciel Booba. L'incident, dont les premières perturbations ont été notées le 3 décembre 2026, a entraîné l'arrêt de l'ensemble de ses systèmes d'information et la confirmation d'une extraction de données personnelles. Bien que l'approvisionnement en eau potable soit maintenu, la régie doit reconstruire son environnement informatique. L'ANSSI et la CNIL ont été informées. Les usagers sont mis en garde contre les tentatives d'hameçonnage.",
+        "description": "",
+        "title": "Le principal distributeur d’eau potable de Charente-Maritime piraté",
+        "url": "https://www.cyberattaque.org/rese-distributeur-eau-potable-de-charente-maritime-cyberattaque/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Gironde Numérique",
         "domain": "girondenumerique.fr",
