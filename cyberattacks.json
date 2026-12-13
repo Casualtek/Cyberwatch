@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Suntory Holdings",
+        "domain": "suntory.co.jp",
+        "country": "JPN",
+        "summary": "Suntory Holdings a annoncé avoir subi une cyberattaque sur ses systèmes de distribution le 10 décembre. Suite à cet incident, les opérations d'expédition d'alcool et de boissons non alcoolisées ont été interrompues le 11 décembre. Les opérations ont repris le 12 décembre en utilisant un système de secours. Suntory n'a fourni aucun détail sur la nature de l'attaque.",
+        "description": "",
+        "title": "サントリーにサイバー攻撃 出荷停止 きょう再開 | 沖縄タイムス＋プラス",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1986905",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Generali",
         "domain": "generali.hu",
