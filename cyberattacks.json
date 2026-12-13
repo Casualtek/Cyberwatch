@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-11",
+        "victim": "Fnatic",
+        "domain": "fnatic.com",
+        "country": "GBR",
+        "summary": "L'organisation d'esports britannique Fnatic a confirmé avoir été victime d'une cyberattaque sophistiquée assistée par IA. Plus de 305 000 utilisateurs ont vu leurs données compromises, incluant des noms d'utilisateur, des adresses e-mail et des mots de passe hachés. Le groupe de cybercriminels The Cabal a revendiqué l'attaque et publié l'archive de données. Les informations volées couvrent la période de 2021 à décembre 2026. Il est également possible que des communications internes (Slack et Discord) ainsi que des données sur les systèmes d'authentification aient été compromises, bien qu'aucune confirmation concernant des informations bancaires n'ait été faite.",
+        "description": "",
+        "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+        "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+        "added": "2026-12-13"
+    },
+    {
+        "date": "2026-12-11",
         "victim": "Huntington Bancshares Inc",
         "domain": "huntington.com",
         "country": "USA",
