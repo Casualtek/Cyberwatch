@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "LADWP",
+        "domain": "LADWP.com",
+        "country": "USA",
+        "summary": "Le Département de l'Eau et de l'Énergie de Los Angeles (LADWP) a dû désactiver son système My Account suite à une tentative d'activité malveillante détectée le 6 décembre. Une plateforme de paiement temporaire a été mise en place pour permettre aux clients de régler leurs factures. LADWP assure qu'il n'y a actuellement aucune preuve d'accès non autorisé aux informations des clients et que les données de compte et de carte de crédit restent protégées. L'entreprise travaille à rétablir l'accès complet au système My Account.",
+        "description": "",
+        "title": "LADWP habilita un portal temporal en línea tras un intento de ciberataque",
+        "url": "https://www.telemundo52.com/noticias/local/ladwp-habilita-un-portal-temporal-en-linea-tras-un-intento-de-ciberataque/2927168/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Ministère de la Protection de l'Environnement",
         "domain": "gov.il",
