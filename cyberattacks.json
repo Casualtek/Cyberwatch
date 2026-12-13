@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Jennings County School Corporation",
+        "domain": "jcsc.org",
+        "country": "USA",
+        "summary": "La Corporation Scolaire du Comté de Jennings, située dans le sud-est de l'Indiana, a dû annuler deux jours de cours (les 7 et 8 décembre) suite à une cyberattaque. Cette attaque a perturbé les systèmes de contrôle des bâtiments (chauffage et éclairage), les téléphones et l'accès à Internet dans les salles de classe. L'incident a été découvert la nuit du 6 décembre. Les systèmes de chauffage, d'éclairage et Internet ont été rétablis le 10 décembre. Le district n'a signalé aucune perte d'informations critiques, y compris les dossiers de paie.",
+        "description": "",
+        "title": "Cyberattack closes Indiana’s Jennings County schools for two days",
+        "url": "https://dysruptionhub.com/jennings-county-school-corporation-indiana-cyberattack/?utm_source=rss",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-07",
         "victim": "Granicus",
         "domain": "granicus.com",
