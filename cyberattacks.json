@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "UK Atomic Energy Authority",
+        "domain": "ukaea.org",
+        "country": "GBR",
+        "summary": "L'Autorité britannique de l'énergie atomique (UK Atomic Energy Authority) a été touchée par un incident de cybersécurité qui a débuté mercredi. Par mesure de précaution, l'autorité a dû interrompre l'accès à certains de ses services Microsoft. Le personnel ne peut toujours pas accéder à des services tels que Microsoft Teams et l'email.",
+        "description": "",
+        "title": "UK Atomic Energy Authority hit by cyber incident, FT reports",
+        "url": "https://www.tbsnews.net/world/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-1631121",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "biznes.gov.pl",
         "domain": "biznes.gov.pl",
