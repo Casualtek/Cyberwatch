@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-10-27",
+        "victim": "Avant",
+        "domain": "avant.com",
+        "country": "USA",
+        "summary": "La société de technologie financière américaine Avant a révélé qu'un piratage ciblant l'un de ses fournisseurs tiers a exposé les numéros de sécurité sociale et les données de compte d'environ 11 millions de clients. Les enquêteurs ont découvert que les pirates ont accédé au réseau interne d'Avant à partir du 8 avril en utilisant des identifiants volés auprès d'un fournisseur externe, bien que l'incident n'ait été découvert que le 27 octobre. Le groupe de rançongiciels N0n a publié les données volées le 2 décembre, affirmant qu'Avant refusait de payer la rançon. Les données compromises incluent des noms, des numéros de sécurité sociale, des numéros d'identification gouvernementaux, et des informations sur les comptes bancaires et de crédit.",
+        "description": "",
+        "title": "اختراق بيانات شركة Avant يكشف المعلومات المالية لنحو 11 مليون شخص في هجوم ابتزاز",
+        "url": "https://ceoeconomy.com/ar/article/avant-data-breach-exposes-financial-data-of-nearly-11-million-people-i",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Kontist",
         "domain": "kontist.de",
