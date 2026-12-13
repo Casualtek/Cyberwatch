@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-10",
+        "victim": "Administration régionale du Tyrol du Sud",
+        "domain": "tirol.gv.at",
+        "country": "AUT",
+        "summary": "Plusieurs services informatiques importants dans le Tyrol du Sud ont été la cible d'une cyberattaque automatisée. Les entités affectées incluent l'administration régionale, le service de santé du Tyrol du Sud et l'Université libre de Bolzano. Les sites web et services concernés ont été mis hors ligne pour des raisons de sécurité. Les premières indications de l'attaque, qui semble impliquer une composante Microsoft utilisée dans la région, ont été détectées il y a 36 heures. Les systèmes sont actuellement en cours d'examen et de réparation, mais la durée des perturbations reste inconnue. Un incident antérieur en été 2025 a également touché l'agence de protection de la population.",
+        "description": "",
+        "title": "KI-Cyberangriff auch auf Südtiroler IT-Dienste",
+        "url": "https://www.rainews.it/tgr/tagesschau/articoli/2026/12/cyberangriff-auf-sudtiroler-it-dienste-0df2d5c0-fea5-40ac-a805-add050a286b4.html",
+        "added": "2026-12-13"
+    },
+    {
+        "date": "2026-12-10",
         "victim": "Prodepa (Empresa de Tecnologia da Informação e Comunicação do Estado do Pará)",
         "domain": "prodepa.pa.gov.br",
         "country": "BRA",
