@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "e-liberty",
+        "domain": "eliberty.fr",
+        "country": "AUT",
+        "summary": "Le fournisseur de services informatiques basé à Salzbourg, e-liberty, a été victime d'une cyberattaque exposant les données de clients de près de 200 entreprises, principalement des stations de ski et des établissements de loisirs. Les attaquants ont ciblé un système de sauvegarde et copié une partie des données personnelles des clients professionnels. Les opérateurs régionaux affectés incluent Bad Kleinkirchheim, Goldeck et Katschberg. Bien que les données des clients des webshops ne semblent pas avoir été directement compromises (documents, données de paiement et mots de passe non affectés), e-liberty a signalé l'incident aux autorités compétentes.",
+        "description": "",
+        "title": "Cyber Attack on Some Salzburg Ski Companies - PlanetSKI",
+        "url": "https://planetski.eu/2026/12/12/cyber-attack-on-some-salzburg-ski-companies/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "APEXX",
         "domain": "apexx.global",
