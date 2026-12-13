@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Service Fil Blanc (Keolis Tours)",
+        "domain": "filblanc.fr",
+        "country": "FRA",
+        "summary": "Le service de transport Fil Blanc, géré par Keolis Tours dans l'agglomération tourangelle, est totalement suspendu depuis le début du week-end. Cette paralysie fait suite à une cyberattaque subie par l'éditeur du logiciel de réservation et de planification de l'entreprise, l'attaque ayant été détectée le jeudi 10 décembre.",
+        "description": "",
+        "title": "Info Tours | Tours : une cyberattaque bloque le service de transport des personnes à mobilité réduite",
+        "url": "https://info-tours.fr/tours/2026/12/12/tours-une-cyberattaque-bloque-le-service-de-transport-des-personnes-a-mobilite-reduite/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Bedag (pour le compte du Canton de Berne)",
         "domain": "bedag.ch",
