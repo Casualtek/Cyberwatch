@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-18",
+        "victim": "Vestiaire Collective",
+        "domain": "vestiairecollective.com",
+        "country": "FRA",
+        "summary": "La plateforme de revente de luxe Vestiaire Collective a informé ses membres d'un incident de sécurité impliquant un sous-ensemble limité de coordonnées. L'incident a été détecté le 18 novembre, lorsqu'une équipe de sécurité a identifié un accès non autorisé à un environnement de test technique isolé contenant une partie de la liste de contacts clients. Les informations compromises incluent le prénom, le nom, l'adresse e-mail et le nom d'utilisateur. La plateforme a assuré que les mots de passe, les détails de paiement, bancaires, l'historique des commandes ou les coordonnées n'ont pas été compromis. Vestiaire Collective a notifié l'autorité de contrôle de la protection des données et déposé une plainte auprès de la police française.",
+        "description": "",
+        "title": "Vestiaire Collective declares cyber-incident",
+        "url": "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Gumtree",
         "domain": "gumtree.com",
