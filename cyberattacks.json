@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Gouvernement de Tasmanie",
+        "domain": "tas.gov.au",
+        "country": "AUS",
+        "summary": "Le gouvernement de Tasmanie a été victime d'une cyberattaque visant un système informatique interne. Les autorités ont confirmé que, malgré la compromission de ce système, aucune donnée personnelle n'a été compromise.",
+        "description": "",
+        "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-12",
         "victim": "e-liberty",
         "domain": "eliberty.fr",
