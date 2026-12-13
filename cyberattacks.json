@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "Fabricant ukrainien de drones «Bars»",
+        "domain": "bars-drones.nodomain",
+        "country": "UKR",
+        "summary": "Le fabricant ukrainien de drones réactifs «Bars», qui a déplacé ses ateliers en Allemagne, a subi une cyberattaque sur son serveur durant sa première semaine d'activité dans ces installations. Parallèlement à l'incident numérique, un individu non identifié a été observé sur le site, effectuant des relevés photographiques et vidéo de la zone et des véhicules. L'entreprise, qui développe ces drones depuis 2023 sans dévoiler sa raison sociale, a des discussions avec le gouvernement allemand concernant la relocalisation de sa production suite à des dommages subis par son usine principale il y a un an.",
+        "description": "",
+        "title": "Кибератака на сервер «Барса» в первую неделю работы в ФРГ",
+        "url": "https://giport.ru/news/world-news/euronews-proizvoditel-dronov-bars-soobshhil-o-kiberatake-v-germanii",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Direction générale du Trésor",
         "domain": "economie.gouv.fr",
