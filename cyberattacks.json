@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "CGI",
+        "domain": "cgi.com",
+        "country": "USA",
+        "summary": "Une cyberattaque visant un sous-traitant logiciel de l'État de l'Illinois a entraîné un retard potentiel de paiement pour jusqu'à 7 500 employés de l'État avant Noël. Le Système de Gestion Comptable de l'État (SAMS) a été mis hors ligne après que le fournisseur tiers CGI ait détecté une activité suspecte. L'attaque, qui a également affecté des services similaires dans d'autres États (Colorado, Arizona, Utah, Wyoming et Michigan), n'a révélé aucune preuve d'accès aux données par l'intrus. La restauration du système a commencé et était prévue pour être achevée le soir même de la publication de l'article.",
+        "description": "",
+        "title": "Cyber attack on Illinois vendor could delays paychecks for 7,500 workers",
+        "url": "https://www.thecentersquare.com/illinois/article_14222203-903f-4652-9ec5-85ddf91b42f7.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Worthington City Schools",
         "domain": "worthington.k12.oh.us",
