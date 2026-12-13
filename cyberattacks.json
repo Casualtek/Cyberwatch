@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-24",
+        "victim": "Prudential Financial",
+        "domain": "prudential.com",
+        "country": "USA",
+        "summary": "Prudential a dû mettre hors ligne ses systèmes suite à un incident de cybersécurité suspect, ce qui a coupé l'accès aux comptes de retraite, d'assurance-vie et d'invalidité. L'incident est devenu public début décembre, après que les clients n'ont pas pu accéder à leurs comptes depuis plus d'une semaine. Prudential a commencé à rétablir l'accès en ligne jeudi, mais certaines fonctions restent limitées. Parallèlement, Principal Financial Group a également subi un incident de cybersécurité affectant l'accès aux comptes de retraite en ligne.",
+        "description": "",
+        "title": "Prudential Financial restores some account access after suspected cyber incident",
+        "url": "https://dysruptionhub.com/prudential-financial-insurance-retirement-account-outage/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Service Fil Blanc (Keolis Tours)",
         "domain": "filblanc.fr",
