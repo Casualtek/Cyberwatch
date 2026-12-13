@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Vimo",
+        "domain": "vimo.com",
+        "country": "USA",
+        "summary": "Les plateformes d'assurance maladie dans neuf États américains sont hors service depuis la nuit du 10 décembre, suite à un incident présumé lié à une cyberattaque ciblant la plateforme technologique partagée. Les États affectés incluent Oregon, Nevada, Illinois, Pennsylvanie, New Jersey, Virginie, Nouveau-Mexique et Géorgie. Vimo, le fournisseur de la plateforme, a temporairement arrêté le système vers 21h00 le 10 décembre et est en cours de restauration. Bien que Vimo affirme qu'aucune donnée client n'a été divulguée, des sources indiquent des signes d'accès non autorisé par des tiers, suggérant une attaque organisée.",
+        "description": "",
+        "title": "9 bang tại Mỹ gián đoạn sàn bảo hiểm y tế, nghi bị tấn công mạng",
+        "url": "https://www.digitaltoday.co.kr/vn/view/138476/us-health-insurance-marketplaces-in-9-states-down-suspected-cyberattack",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Ultramar Ferry",
         "domain": "ultramarferry.com",
