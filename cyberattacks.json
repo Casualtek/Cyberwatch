@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-11",
+        "victim": "APEXX",
+        "domain": "apexx.global",
+        "country": "GBR",
+        "summary": "Les données personnelles d'environ 500 000 passagers de Ryanair ont été compromises suite à une cyberattaque ciblant un prestataire de services de paiement, APEXX. L'attaque, qui s'est déroulée uniquement dans les systèmes d'APEXX, a permis l'accès aux noms, coordonnées et numéros de référence de réservation des clients. Ryanair a assuré qu'aucune donnée bancaire n'a été dérobée et a informé les autorités compétentes ainsi que les passagers concernés.",
+        "description": "",
+        "title": "Noms, coordonnées, références de réservation : les données de 500.000 passagers de Ryanair dérobées",
+        "url": "https://www.rtl.be/actu/monde/europe/noms-coordonnees-references-de-reservation-les-donnees-de-500000-passagers-de/2026-12-11/article/809654",
+        "added": "2026-12-13"
+    },
+    {
+        "date": "2026-12-11",
         "victim": "eDOC Innovations",
         "domain": "edoclogic.com",
         "country": "USA",
