@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Système de stationnement de Prague",
+        "domain": "parking.praha.eu",
+        "country": "CZE",
+        "summary": "À Prague, en République Tchèque, le fonctionnement des zones de stationnement payantes a été temporairement interrompu suite à une cyberattaque. Les conducteurs ne peuvent actuellement pas régler leur stationnement, que ce soit via les applications mobiles ou les parcomètres. Les demandes de permis de stationnement à long terme et l'accès à la zone utilisateur pour les véhicules à faibles émissions sont également inopérants. Les conducteurs ne seront pas pénalisés pour stationnement non payé ou absence de permis pendant cette panne de système.",
+        "description": "",
+        "title": "Kibernetski napad v Pragi ustavil plačljive parkirne cone",
+        "url": "https://tv3m.si/article/kibernetski-napad-v-pragi-ustavil-placljive-parkirne-cone",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Vimo",
         "domain": "vimo.com",
