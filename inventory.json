@@ -297639,6 +297639,18 @@
         ]
     },
     {
+        "victim": "Sck Contractors",
+        "domain": "sckcontractors.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-30",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "SCM GROUP",
         "domain": "scmgroup.com",
         "country": "IT",
