@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "Klinikum Chemnitz",
+        "domain": "klinikum-chemnitz.de",
+        "country": "DEU",
+        "summary": "Deux incidents de cybersécurité ont été rapportés. Au Klinikum Chemnitz, un cyberattaquant a accédé aux systèmes informatiques via un serveur de laboratoire, mais l'intrusion a été détectée et stoppée rapidement. Les analyses sont en cours, et la remise en service complète des systèmes de laboratoire est prévue pour la semaine suivante. Aucune fuite de données patient n'a été confirmée.",
+        "description": "",
+        "title": "Sicherheitsvorfälle: Klinikum Chemnitz und Online-Apotheke Apolux.de",
+        "url": "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Gouvernement de Porto Rico",
         "domain": "pr.gov",
