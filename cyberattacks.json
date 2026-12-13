@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Ministère du Travail et de la Santé",
+        "domain": "travail-emploi.gouv.fr",
+        "country": "FRA",
+        "summary": "Le ministère du Travail et de la Santé a été victime d'une cyberattaque détectée le dimanche 6 décembre. L'incident a affecté une plateforme d'hébergement utilisée par certaines applications des ministères. Le cabinet de la ministre de la Santé a assuré que les services essentiels restent opérationnels et qu'aucune revendication de vol de données n'a été faite à ce stade. Des investigations sont en cours avec l'appui de l'Anssi pour caractériser les données concernées et les actions de l'attaquant.",
+        "description": "",
+        "title": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
+        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Système de stationnement de Prague",
         "domain": "parking.praha.eu",
