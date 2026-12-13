@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Direction générale du Trésor",
+        "domain": "economie.gouv.fr",
+        "country": "FRA",
+        "summary": "La Direction générale du Trésor a annoncé avoir été victime d'une cyberattaque. Un acteur malveillant aurait exploité une faille critique dans un applicatif Microsoft entre la nuit du 9 et du 10 décembre pour accéder à son système d'information. Des services ont été mis hors ligne préventivement pour permettre les investigations. L'administration se dit mobilisée pour rétablir les services. Cet incident fait suite au piratage du fisc survenu fin juin et fin juillet, qui avait touché au moins 678 000 personnes.",
+        "description": "",
+        "title": "\"Un acteur malveillant a exploité une récente faille critique\": la direction générale du Trésor touchée par une cyberattaque",
+        "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-11",
         "victim": "RSUD Giri Asih",
         "domain": "balitribune.co.id",
