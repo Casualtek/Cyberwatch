@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-11",
+        "victim": "Gumtree",
+        "domain": "gumtree.com",
+        "country": "GBR",
+        "summary": "Gumtree, une plateforme de petites annonces du Royaume-Uni, a confirmé avoir subi un accès non autorisé à une partie de ses systèmes. Un tiers a pu copier des noms, des adresses e-mail, des numéros de téléphone et des mots de passe d'utilisateurs. Gumtree a assuré que les systèmes compromis ne contenaient aucune donnée financière, carte ou compte bancaire. La plateforme a recommandé aux utilisateurs concernés de changer leurs mots de passe et de se méfier des messages suspects. L'incident a été notifié au régulateur britannique ICO. Par ailleurs, l'article mentionne une campagne de phishing active ciblant les utilisateurs d'Instagram, où des e-mails frauduleux se faisant passer pour Meta demandent de vérifier l'âge pour voler des identifiants.",
+        "description": "",
+        "title": "Gumtree confirma ciberataque: copiaron correos, teléfonos y contraseñas de usuarios",
+        "url": "https://www.infobae.com/tecno/2026/12/11/gumtree-confirma-ciberataque-copiaron-correos-telefonos-y-contrasenas-de-usuarios/",
+        "added": "2026-12-13"
+    },
+    {
+        "date": "2026-12-11",
         "victim": "Alamogordo",
         "domain": "alamogordo.nm.us",
         "country": "USA",
