@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Generali",
+        "domain": "generali.hu",
+        "country": "HUN",
+        "summary": "Le groupe d'assurance Generali a temporairement interrompu certains de ses systèmes internes et sites web suite à une tentative d'accès non autorisé. L'entreprise assure que les données des clients n'ont pas été divulguées. Generali met en garde ses clients contre les tentatives d'escroquerie utilisant son nom, par e-mail, téléphone, SMS ou messages en ligne, et rappelle que l'entreprise ne demande jamais de données bancaires sensibles par ces canaux.",
+        "description": "",
+        "title": "Kibertámadás miatt állhatott le Magyarország egyik legnagyobb biztosítója",
+        "url": "https://10perc.hu/hir/belfold/2026/12/11/kibertamadas-miatt-allhatott-le-magyarorszag-egyik-legnagyobb-biztositoja",
+        "added": "2026-12-13"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Administration régionale du Tyrol du Sud",
         "domain": "tirol.gv.at",
