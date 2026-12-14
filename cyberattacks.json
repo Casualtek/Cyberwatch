@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Jeju City Gas",
+        "domain": "jejucitygas.com",
+        "country": "KOR",
+        "summary": "Des traces d'accès présumés par rançongiciel ont été détectées sur le serveur de Jeju City Gas. L'entreprise enquête actuellement pour déterminer si des informations clients ont réellement été divulguées. L'accès illégal au système a été découvert par le prestataire de services le 10, et l'incident a été signalé à KISA et à la Commission de protection des informations personnelles. Les clients ont été informés de la possibilité que des données telles que le nom, la date de naissance, le sexe, les coordonnées, l'adresse, le numéro de compteur, ainsi que les numéros de compte bancaire, aient pu être compromises, bien qu'aucune fuite réelle n'ait été confirmée à ce stade.",
+        "description": "",
+        "title": "제주도시가스 ‘랜섬웨어’ 추정 접근 확인 - 제주매일",
+        "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407735",
+        "added": "2026-12-14"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Atlas Copco",
         "domain": "atlascopcogroup.com",
