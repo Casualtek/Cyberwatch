@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "BonIF Co., Ltd.",
+        "domain": "bonworld.co.kr",
+        "country": "KOR",
+        "summary": "Le groupe de restauration rapide coréen Bonaf (opérant des marques comme Bonjuk et Bondosirak) a été victime d'une cyberattaque par rançongiciel externe. L'incident a été confirmé le 14 décembre, suite à une attaque survenue vers 23h00 le 12 décembre. Pour contenir les dégâts, le groupe a isolé ses serveurs et signalé l'incident aux autorités. Cette attaque perturbe actuellement le fonctionnement de certains magasins, notamment l'utilisation des bornes de commande (kiosque) et des systèmes de point de vente (POS).",
+        "description": "",
+        "title": "‘본죽’ 운영사 본그룹, 랜섬웨어 공격…일부 매장 주문 차질",
+        "url": "http://heraldk.com/article/2026121321520286767",
+        "added": "2026-12-14"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Ablerex Electronics",
         "domain": "ablerex.com.tw",
