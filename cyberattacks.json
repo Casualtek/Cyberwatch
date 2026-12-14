@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Online Pharm",
+        "domain": "online-pharm.co.kr",
+        "country": "KOR",
+        "summary": "Online Üharm, une filiale de distribution de produits pharmaceutiques du groupe Hanmi, a confirmé une fuite de données personnelles de ses clients suite à une cyberattaque externe. L'incident a été détecté le 14 décembre 2026, mais la compromission a eu lieu vers 3h00 le 10 décembre 2026, lorsque des accès non autorisés ont permis l'exfiltration de documents contenant des informations personnelles. Les données potentiellement compromises incluent le nom, le numéro de téléphone, l'adresse e-mail pour facturation, la date de naissance, le sexe et l'adresse de l'entreprise. Online Pharm a bloqué l'IP de l'attaquant, signalé l'incident aux autorités et renforcé la sécurité. L'entreprise met en garde les clients contre les tentatives de phishing ou de smishing usurpant son identité.",
+        "description": "",
+        "title": "온라인팜, 외부 사이버 공격으로 고객 개인정보 유출 - 팜뉴스",
+        "url": "https://www.pharmnews.com/news/articleView.html?idxno=308925",
+        "added": "2026-12-14"
+    },
+    {
         "date": "2026-12-06",
         "victim": "Trinity College Dublin",
         "domain": "tcd.ie",
