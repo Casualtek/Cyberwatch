@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Incheon International Airport Security",
+        "domain": "airportsc.kr",
+        "country": "KOR",
+        "summary": "Le serveur ERP externalisé de la Sécurité de l'Aéroport International d'Incheon, une filiale de l'Aéroport International d'Incheon Corporation, a été infecté par un rançongiciel le 10 décembre. Bien qu'aucune infection n'ait été détectée sur le serveur de base de données (DB) contenant les informations personnelles, la possibilité d'une exposition de données n'a pas été écartée, car le serveur d'application (AP) ciblé est lié au serveur DB. Les informations potentiellement compromises incluent les noms, numéros d'identification des employés, numéros d'enregistrement, coordonnées, adresses e-mail, ainsi que des données sensibles telles que les dossiers de présence, de paie, les relations familiales, l'éducation et l'expérience professionnelle des employés actuels et anciens. La société a isolé le serveur et enquête en collaboration avec l'opérateur externalisé. Les employés ont été invités à changer leurs mots de passe et à être vigilants face aux tentatives de phishing et de smishing.",
+        "description": "",
+        "title": "Incheon Airport Subsidiary Server Infected with Ransomware, Raising Concerns Over Employee Data Exposure - The Asia Business Daily",
+        "url": "https://www.asiae.co.kr/en/article/2026121521563054760",
+        "added": "2026-12-15"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Athene Holding",
         "domain": "athene.com",
