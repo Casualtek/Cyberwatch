@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-11",
+        "victim": "AJ Bell",
+        "domain": "ajbell.co.uk",
+        "country": "GBR",
+        "summary": "La plateforme d'investissement britannique AJ Bell a révélé qu'un petit nombre de clients ont vu leurs informations personnelles compromises suite à une cyberattaque survenue le vendredi. Bien que les actifs et investissements des clients soient sécurisés, l'entreprise a dû mettre temporairement hors ligne certains services en ligne. AJ Bell est en train de contacter les clients concernés et travaille avec les autorités compétentes. L'incident pourrait concerner les clients utilisant la plateforme pour leurs retraites, leurs comptes d'épargne individuels (ISA) et autres investissements. Les clients sont avertis de la possibilité d'escroqueries basées sur les informations compromises.",
+        "description": "",
+        "title": "ISA customers warning as AJ Bell hit by cyber attack - AOL",
+        "url": "https://www.aol.co.uk/articles/isa-customers-warning-aj-bell-115800000.html",
+        "added": "2026-12-15"
+    },
+    {
+        "date": "2026-12-11",
         "victim": "New Look",
         "domain": "newlook.com",
         "country": "GBR",
