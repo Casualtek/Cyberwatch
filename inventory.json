@@ -29506,6 +29506,18 @@
         ]
     },
     {
+        "victim": "Aripack",
+        "domain": "aripack.com",
+        "country": "AR",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Mid-South Health Systems",
         "domain": "arisahealth.org",
         "country": "US",
@@ -32129,6 +32141,18 @@
             {
                 "date": "2023-05-03",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "ASLAN TEKSTİL ve KONFEKSİYON San.ve Tic. A.Ş.",
+        "domain": "aslantekstil.com.tr",
+        "country": "TR",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Doommageddon"
             }
         ]
     },
@@ -37262,6 +37286,11 @@
         "domain": "avir.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "play"
+            },
             {
                 "date": "2026-10-28",
                 "type": "assessed",
@@ -43444,6 +43473,18 @@
                 "date": "2023-04-21",
                 "type": "claimed",
                 "group": "alphv"
+            }
+        ]
+    },
+    {
+        "victim": "BCH",
+        "domain": "bchfamily.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -60005,6 +60046,18 @@
         ]
     },
     {
+        "victim": "cadorath.com",
+        "domain": "cadorath.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "Cadre Holdings, Inc.",
         "domain": "cadreholdings.com",
         "country": "US",
@@ -68339,8 +68392,13 @@
     {
         "victim": "centratamagroup.com",
         "domain": "centratamagroup.com",
-        "country": "ID",
+        "country": "BR",
         "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "lockbit5"
+            },
             {
                 "date": "2026-10-26",
                 "type": "assessed",
@@ -73804,6 +73862,18 @@
                 "date": "2025-07-23",
                 "type": "claimed",
                 "group": "shinyhunters"
+            }
+        ]
+    },
+    {
+        "victim": "ciscocems.com",
+        "domain": "ciscocems.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
             }
         ]
     },
@@ -99775,10 +99845,15 @@
         ]
     },
     {
-        "victim": "DIAN",
+        "victim": "Dian",
         "domain": "dian.gov.co",
         "country": "CO",
         "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
+            },
             {
                 "date": "2026-03-07",
                 "type": "discovered",
@@ -111476,6 +111551,18 @@
         ]
     },
     {
+        "victim": "ehrenwall.de",
+        "domain": "ehrenwall.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
+            }
+        ]
+    },
+    {
         "victim": "ehsd.org",
         "domain": "ehsd.org",
         "country": "US",
@@ -112215,6 +112302,29 @@
                 "date": "2024-10-20",
                 "type": "claimed",
                 "group": "arcusmedia"
+            }
+        ]
+    },
+    {
+        "victim": "El Cajon, CA",
+        "domain": "elcajon.gov",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "rhysida"
+            },
+            {
+                "date": "2026-11-25",
+                "type": "discovered",
+                "summary": "La ville d'El Cajon a subi une brèche de sécurité informatique qui a potentiellement exposé des informations sensibles, incluant des données de santé, des informations financières et l'identité d'agents de police en couverture. Le gestionnaire de la ville, Graham Mitchell, a confirmé cet incident de sécurité réseau le 27 septembre. Un ensemble de données de près de huit téraoctets, comprenant des fiches W-2 des employés, des enregistrements d'appels 911 et des listes d'agents en couverture, a été retrouvé sur un site de fuite de rançongiciel. Le groupe de rançongiciel Rhysida a revendiqué le vol. Les experts en cybersécurité soulignent que les municipalités sont des cibles privilégiées en raison de la quantité de données qu'elles stockent.",
+                "title": "Suspected cyberattack targets City of El Cajon",
+                "url": "https://www.nbcsandiego.com/news/local/suspected-cyberattack-targets-city-el-cajon/4105754/"
+            },
+            {
+                "date": "2026-09-27",
+                "type": "reported"
             }
         ]
     },
@@ -117961,6 +118071,18 @@
                 "date": "2025-11-09",
                 "type": "assessed",
                 "group": "lockbit5"
+            }
+        ]
+    },
+    {
+        "victim": "Erowa",
+        "domain": "erowa.com",
+        "country": "CH",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -124515,6 +124637,18 @@
         ]
     },
     {
+        "victim": "fbc.ca",
+        "domain": "fbc.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "First Baptist Church of Belleview",
         "domain": "fbcbelleview.org",
         "country": "US",
@@ -124523,6 +124657,18 @@
                 "date": "2026-08-06",
                 "type": "claimed",
                 "group": "Orova"
+            }
+        ]
+    },
+    {
+        "victim": "Food Bank of Central Louisiana",
+        "domain": "fbcenla.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Dark Project"
             }
         ]
     },
@@ -135203,6 +135349,11 @@
         "timeline": [
             {
                 "date": "2026-09-01",
+                "type": "claimed",
+                "group": "safepay"
+            },
+            {
+                "date": "2026-09-01",
                 "type": "assessed",
                 "group": "safepay"
             }
@@ -138439,6 +138590,18 @@
                 "date": "2026-09-14",
                 "type": "claimed",
                 "group": "unsafe"
+            }
+        ]
+    },
+    {
+        "victim": "Geetees",
+        "domain": "geetees.co.uk",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -143987,6 +144150,11 @@
                 "date": "2024-11-21",
                 "type": "claimed",
                 "group": "incransom"
+            },
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Aoqin"
             }
         ]
     },
@@ -151730,6 +151898,18 @@
         ]
     },
     {
+        "victim": "gWorks",
+        "domain": "gworks.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "pear"
+            }
+        ]
+    },
+    {
         "victim": "GWP Engineering Limited",
         "domain": "gwpengineering.com",
         "country": "HK",
@@ -153037,6 +153217,18 @@
                 "date": "2026-08-26",
                 "type": "claimed",
                 "group": "AiLock"
+            }
+        ]
+    },
+    {
+        "victim": "hamiltonhealthcenter.com",
+        "domain": "hamiltonhealthcenter.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
             }
         ]
     },
@@ -158982,6 +159174,18 @@
         ]
     },
     {
+        "victim": "hhjcpa.com",
+        "domain": "hhjcpa.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "Hum & Jacoby",
         "domain": "hhjcpas.com",
         "country": "US",
@@ -160243,6 +160447,18 @@
                 "date": "2026-02-23",
                 "type": "claimed",
                 "group": "cipherforce"
+            }
+        ]
+    },
+    {
+        "victim": "Hirschinjurylaw",
+        "domain": "hirschinjurylaw.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -162274,6 +162490,18 @@
                 "date": "2025-07-18",
                 "type": "claimed",
                 "group": "dragonforce"
+            }
+        ]
+    },
+    {
+        "victim": "Homestead Creamery",
+        "domain": "homesteadcreameryinc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Dark Project"
             }
         ]
     },
@@ -168234,6 +168462,18 @@
         ]
     },
     {
+        "victim": "Kde",
+        "domain": "icn.ma",
+        "country": "MA",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
+            }
+        ]
+    },
+    {
         "victim": "icnavais.com",
         "domain": "icnavais.com",
         "country": "PT",
@@ -169792,6 +170032,18 @@
                 "date": "2026-05-29",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "IHG Hotels & Resorts (Estate)",
+        "domain": "ihg.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "BYOD"
             }
         ]
     },
@@ -174896,6 +175148,18 @@
                 "date": "2026-03-06",
                 "type": "claimed",
                 "group": "pear"
+            }
+        ]
+    },
+    {
+        "victim": "Interativa Plasticos (Interplast)",
+        "domain": "interativaplasticos.com.br",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -182249,6 +182513,18 @@
         ]
     },
     {
+        "victim": "jhz-bernardshof.de",
+        "domain": "jhz-bernardshof.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
+            }
+        ]
+    },
+    {
         "victim": "jichasa.com",
         "domain": "jichasa.com",
         "country": "MX",
@@ -182982,6 +183258,18 @@
                 "date": "2025-01-10",
                 "type": "assessed",
                 "group": "lockbit5"
+            }
+        ]
+    },
+    {
+        "victim": "Jobmongers",
+        "domain": "jobmongers.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -184112,6 +184400,18 @@
         ]
     },
     {
+        "victim": "Jatl",
+        "domain": "jpmgroup.co.in",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
+            }
+        ]
+    },
+    {
         "victim": "JP Research",
         "domain": "jpresearch.com",
         "country": "US",
@@ -184748,6 +185048,18 @@
                 "date": "2024-05-02",
                 "type": "claimed",
                 "group": "raworld"
+            }
+        ]
+    },
+    {
+        "victim": "Juge, Napolitano, Ruli, Putfark & Pittman",
+        "domain": "jugefirm.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "rhysida"
             }
         ]
     },
@@ -192969,6 +193281,18 @@
         ]
     },
     {
+        "victim": "Kontron North America",
+        "domain": "kontron.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Global Secret Group"
+            }
+        ]
+    },
+    {
         "victim": "Kooijman Vianen (kooijmanvianen.nl)",
         "domain": "kooijmanvianen.nl",
         "country": "NL",
@@ -193964,6 +194288,18 @@
                 "date": "2023-07-06",
                 "type": "claimed",
                 "group": "alphv"
+            }
+        ]
+    },
+    {
+        "victim": "Krishnan",
+        "domain": "krishnanco.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -219288,6 +219624,18 @@
         ]
     },
     {
+        "victim": "megastarfinancial.com",
+        "domain": "megastarfinancial.com",
+        "country": "",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "megasurf.co.za",
         "domain": "megasurf.co.za",
         "country": "ZA",
@@ -226050,6 +226398,11 @@
         "country": "CA",
         "timeline": [
             {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "play"
+            },
+            {
                 "date": "2026-10-28",
                 "type": "assessed",
                 "group": "play"
@@ -227326,6 +227679,18 @@
                 "date": "2023-08-21",
                 "type": "claimed",
                 "group": "snatch"
+            }
+        ]
+    },
+    {
+        "victim": "On",
+        "domain": "moda-hair-salon.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -231443,6 +231808,18 @@
         ]
     },
     {
+        "victim": "Msn",
+        "domain": "msn.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
+            }
+        ]
+    },
+    {
         "victim": "Massey, Stotser & Nichols",
         "domain": "msnattorneys.com",
         "country": "US",
@@ -234165,6 +234542,18 @@
                 "date": "2025-11-03",
                 "type": "claimed",
                 "group": "alphalocker"
+            }
+        ]
+    },
+    {
+        "victim": "myronl.com",
+        "domain": "myronl.com",
+        "country": "",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
             }
         ]
     },
@@ -246924,6 +247313,18 @@
         ]
     },
     {
+        "victim": "Nextron Technology",
+        "domain": "nxelectronics.com",
+        "country": "HK",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Aoqin"
+            }
+        ]
+    },
+    {
         "victim": "North Yarmouth Academy",
         "domain": "nya.org",
         "country": "US",
@@ -255881,6 +256282,18 @@
         ]
     },
     {
+        "victim": "Palm Vascular Centers",
+        "domain": "palmvascular.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "pear"
+            }
+        ]
+    },
+    {
         "victim": "Palo",
         "domain": "palo.us",
         "country": "US",
@@ -257086,6 +257499,18 @@
                 "date": "2026-08-25",
                 "type": "claimed",
                 "group": "chaos"
+            }
+        ]
+    },
+    {
+        "victim": "parkell.com",
+        "domain": "parkell.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
             }
         ]
     },
@@ -262123,6 +262548,18 @@
                 "date": "2025-06-10",
                 "type": "claimed",
                 "group": "nightspire"
+            }
+        ]
+    },
+    {
+        "victim": "Petroshahd(Enap Sipetrol International - Egypt Branch)",
+        "domain": "petroshahd.com",
+        "country": "CL",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Aoqin"
             }
         ]
     },
@@ -269592,6 +270029,18 @@
         ]
     },
     {
+        "victim": "prairieridge.net",
+        "domain": "prairieridge.net",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "prais.ro",
         "domain": "prais.ro",
         "country": "RO",
@@ -273369,7 +273818,7 @@
         ]
     },
     {
-        "victim": "Zig Inge Group",
+        "victim": "prospecthillcamberwell.com.au",
         "domain": "prospecthillcamberwell.com.au",
         "country": "AU",
         "timeline": [
@@ -273377,6 +273826,11 @@
                 "date": "2026-09-24",
                 "type": "claimed",
                 "group": "qilin"
+            },
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
             }
         ]
     },
@@ -290304,6 +290758,18 @@
         ]
     },
     {
+        "victim": "ruscopackaging.com",
+        "domain": "ruscopackaging.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
+            }
+        ]
+    },
+    {
         "victim": "rushenergyservices.com",
         "domain": "rushenergyservices.com",
         "country": "US",
@@ -305590,6 +306056,18 @@
         ]
     },
     {
+        "victim": "sigsauer.com",
+        "domain": "sigsauer.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Scarlettgroup"
+            }
+        ]
+    },
+    {
         "victim": "siinqeebank.com",
         "domain": "siinqeebank.com",
         "country": "ET",
@@ -305777,6 +306255,18 @@
                 "date": "2026-09-14",
                 "type": "assessed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "SILIKO d.o.o.",
+        "domain": "siliko.si",
+        "country": "SI",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Aoqin"
             }
         ]
     },
@@ -306291,6 +306781,18 @@
                 "date": "2026-08-03",
                 "type": "claimed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "Simplehuman",
+        "domain": "simplehuman.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Dark Project"
             }
         ]
     },
@@ -313585,6 +314087,18 @@
         ]
     },
     {
+        "victim": "spearcenter.com",
+        "domain": "spearcenter.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "SpearFin Ltd",
         "domain": "spearfin.net",
         "country": "MU",
@@ -314740,6 +315254,18 @@
                 "date": "2024-08-31",
                 "type": "claimed",
                 "group": "rhysida"
+            }
+        ]
+    },
+    {
+        "victim": "sportschule-steinbach.de",
+        "domain": "sportschule-steinbach.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
             }
         ]
     },
@@ -316739,6 +317265,11 @@
         "domain": "standardsand.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "play"
+            },
             {
                 "date": "2026-10-19",
                 "type": "assessed",
@@ -320228,6 +320759,18 @@
                 "date": "2025-12-15",
                 "type": "claimed",
                 "group": "nova"
+            }
+        ]
+    },
+    {
+        "victim": "StrucSure Home Warranty",
+        "domain": "strucsure.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "play"
             }
         ]
     },
@@ -332083,6 +332626,18 @@
         ]
     },
     {
+        "victim": "TFG London",
+        "domain": "tfglondon.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-10-10",
+                "type": "claimed",
+                "group": "ransomhouse"
+            }
+        ]
+    },
+    {
         "victim": "Transport for London (TfL)",
         "domain": "tfl.gov.uk",
         "country": "GB",
@@ -333032,12 +333587,17 @@
         ]
     },
     {
-        "victim": "Thecourierguy",
+        "victim": "The Courier Guy",
         "domain": "thecourierguy.co.za",
         "country": "ZA",
         "timeline": [
             {
                 "date": "2026-08-16",
+                "type": "claimed",
+                "group": "medusalocker"
+            },
+            {
+                "date": "2026-11-04",
                 "type": "claimed",
                 "group": "medusalocker"
             }
@@ -336618,6 +337178,18 @@
                 "date": "2025-07-16",
                 "type": "claimed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "titres-services.net",
+        "domain": "titres-services.net",
+        "country": "BE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
             }
         ]
     },
@@ -342183,6 +342755,18 @@
         ]
     },
     {
+        "victim": "tritonclaims.com",
+        "domain": "tritonclaims.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "BrainCipher"
+            }
+        ]
+    },
+    {
         "victim": "Triton Sourcing",
         "domain": "tritonsourcing.co.nz",
         "country": "NZ",
@@ -346875,6 +347459,18 @@
         ]
     },
     {
+        "victim": "Ulaval",
+        "domain": "ulaval.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
+            }
+        ]
+    },
+    {
         "victim": "Université Libre de Bruxelles",
         "domain": "ulb.be",
         "country": "BE",
@@ -348098,6 +348694,18 @@
                 "date": "2025-02-11",
                 "type": "assessed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Unilever",
+        "domain": "unilever.co.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Whitearmor"
             }
         ]
     },
@@ -352121,6 +352729,18 @@
                 "date": "2025-05-05",
                 "type": "claimed",
                 "group": "BrainCipher"
+            }
+        ]
+    },
+    {
+        "victim": "valemany.com",
+        "domain": "valemany.com",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "safepay"
             }
         ]
     },
@@ -356682,6 +357302,18 @@
                 "date": "2026-07-25",
                 "type": "claimed",
                 "group": "Deadlock"
+            }
+        ]
+    },
+    {
+        "victim": "Vinitgloves",
+        "domain": "vinitgloves.com",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
