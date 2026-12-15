@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Trend Micro",
+        "domain": "trendmicro.com",
+        "country": "JPN",
+        "summary": "Trend Micro a annoncé une fuite de données concernant une partie de ses clients suite à une cyberattaque mondiale exploitant la vulnérabilité Microsoft IIS nommée « NemesIIS ». L'attaque a commencé peu après la publication de la vulnérabilité le 8 décembre. Bien que l'entreprise ait identifié et sécurisé plus de 50 000 actifs, une fuite a eu lieu sur un serveur IIS affecté. Les informations compromises concernent le portail partenaire et incluent le nom, le nom de l'entreprise, l'adresse e-mail, le nom d'utilisateur et le mot de passe de connexion au portail partenaire. Tous les mots de passe affectés ont été réinitialisés. Les clients concernés ont été contactés individuellement, et l'entreprise assure qu'il n'y a pas eu d'impact sur ses produits ou services.",
+        "description": "",
+        "title": "【重要】お客さま情報の漏洩に関するお知らせ | トレンドマイクロ",
+        "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+        "added": "2026-12-15"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Incheon International Airport Security",
         "domain": "airportsc.kr",
