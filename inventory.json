@@ -165226,6 +165226,18 @@
         ]
     },
     {
+        "victim": "Hubbard Supply",
+        "domain": "hubbardsupply.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-20",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "HUBBELL.COM",
         "domain": "hubbell.com",
         "country": "",
@@ -273881,6 +273893,17 @@
             {
                 "date": "2024-02-05",
                 "type": "reported"
+            },
+            {
+                "date": "2026-12-13",
+                "type": "discovered",
+                "summary": "Prudential a dû mettre hors ligne ses systèmes suite à un incident de cybersécurité suspect, ce qui a coupé l'accès aux comptes de retraite, d'assurance-vie et d'invalidité. L'incident est devenu public début décembre, après que les clients n'ont pas pu accéder à leurs comptes depuis plus d'une semaine. Prudential a commencé à rétablir l'accès en ligne jeudi, mais certaines fonctions restent limitées. Parallèlement, Principal Financial Group a également subi un incident de cybersécurité affectant l'accès aux comptes de retraite en ligne.",
+                "title": "Prudential Financial restores some account access after suspected cyber incident",
+                "url": "https://dysruptionhub.com/prudential-financial-insurance-retirement-account-outage/"
+            },
+            {
+                "date": "2026-11-24",
+                "type": "reported"
             }
         ]
     },
@@ -327109,6 +327132,17 @@
                 "date": "2023-03-24",
                 "type": "claimed",
                 "group": "clop"
+            },
+            {
+                "date": "2026-12-13",
+                "type": "discovered",
+                "summary": "Le gouvernement de Tasmanie a été victime d'une cyberattaque visant un système informatique interne. Les autorités ont confirmé que, malgré la compromission de ce système, aucune donnée personnelle n'a été compromise.",
+                "title": "'Personal data not compromised' in Tasmanian government cyber attack",
+                "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+            },
+            {
+                "date": "2026-12-11",
+                "type": "reported"
             }
         ]
     },
