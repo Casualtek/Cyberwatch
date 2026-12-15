@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Athene Holding",
+        "domain": "athene.com",
+        "country": "USA",
+        "summary": "Athene Holding a détecté une activité non autorisée sur certains de ses systèmes informatiques le 9 décembre 2026 et a activé son plan de réponse aux incidents. La société a mis certains systèmes hors ligne par précaution et estime que l'accès non autorisé est contenu. Bien que l'enquête soit en cours et qu'Athene anticipe un accès non autorisé aux informations personnelles concernant un nombre important d'individus, l'entreprise affirme que ses opérations se poursuivent normalement et qu'aucune perte de fonds n'a été identifiée.",
+        "description": "",
+        "title": "Athene Holding Reports Cyber Incident, Says Operations Continue",
+        "url": "https://www.tradingview.com/news/tradingview:9a6eb51fe5e3c:0-athene-holding-reports-cyber-incident-says-operations-continue/",
+        "added": "2026-12-15"
+    },
+    {
         "date": "2026-12-11",
         "victim": "AJ Bell",
         "domain": "ajbell.co.uk",
