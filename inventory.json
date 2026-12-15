@@ -1922,6 +1922,18 @@
         ]
     },
     {
+        "victim": "SevenPlus",
+        "domain": "7plus.co.jp",
+        "country": "JP",
+        "timeline": [
+            {
+                "date": "2026-10-01",
+                "type": "claimed",
+                "group": "beast"
+            }
+        ]
+    },
+    {
         "victim": "7x7oralsurgery.com",
         "domain": "7x7oralsurgery.com",
         "country": "",
@@ -16541,6 +16553,18 @@
         ]
     },
     {
+        "victim": "Airdrie Christian Academy",
+        "domain": "airdriechristian.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "airdriephysio.com",
         "domain": "airdriephysio.com",
         "country": "GB",
@@ -26214,7 +26238,7 @@
         ]
     },
     {
-        "victim": "Antwerp House Dentistry",
+        "victim": "Antwerp House Dental",
         "domain": "antwerphousedentistry.co.uk",
         "country": "GB",
         "timeline": [
@@ -26222,6 +26246,11 @@
                 "date": "2026-10-29",
                 "type": "claimed",
                 "group": "Shiba"
+            },
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -31693,6 +31722,18 @@
                 "date": "2026-05-18",
                 "type": "claimed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "Academy of the Sacred Heart",
+        "domain": "ashrosary.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -57181,6 +57222,18 @@
         ]
     },
     {
+        "victim": "Barking Shopfronts",
+        "domain": "bsfgroup.co.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "BSG",
         "domain": "bsg.com.au",
         "country": "AU",
@@ -60965,6 +61018,18 @@
                 "date": "2024-04-08",
                 "type": "claimed",
                 "group": "8base"
+            }
+        ]
+    },
+    {
+        "victim": "Calvary Christian College",
+        "domain": "calvary.qld.edu.au",
+        "country": "AU",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -79130,7 +79195,7 @@
         ]
     },
     {
-        "victim": "coemi.com.br",
+        "victim": "Coemi Imóveis",
         "domain": "coemi.com.br",
         "country": "BR",
         "timeline": [
@@ -79138,6 +79203,11 @@
                 "date": "2026-06-19",
                 "type": "claimed",
                 "group": "krybit"
+            },
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -84079,6 +84149,29 @@
             },
             {
                 "date": "2026-05-22",
+                "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "The Container Store",
+        "domain": "containerstore.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "N0n"
+            },
+            {
+                "date": "2026-11-23",
+                "type": "discovered",
+                "summary": "Le site web et les systèmes de The Container Store ont été la cible d'une cyberattaque le week-end du 14 au 15 novembre 2026. L'entreprise a suspendu temporairement les commandes en ligne et a restauré ses systèmes. Elle affirme que les données financières des clients n'ont pas été compromises, car The Container Store ne stocke pas ces informations.",
+                "title": "The Container Store back online after cyber attack - Home Furnishings News",
+                "url": "https://www.hfndigital.com/industry-news/the-container-store-back-online-after-cyber-attack/"
+            },
+            {
+                "date": "2026-11-14",
                 "type": "reported"
             }
         ]
@@ -91584,6 +91677,18 @@
         ]
     },
     {
+        "victim": "Custom Bakehouse",
+        "domain": "custombakehouse.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "Dark Project"
+            }
+        ]
+    },
+    {
         "victim": "Custom Concrete",
         "domain": "customconcrete.com",
         "country": "US",
@@ -91721,6 +91826,18 @@
                 "date": "2024-07-12",
                 "type": "assessed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Customs Support",
+        "domain": "customssupport.com",
+        "country": "NL",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -97117,6 +97234,18 @@
         ]
     },
     {
+        "victim": "Delta Dental of Missouri",
+        "domain": "deltadentalmo.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "N0n"
+            }
+        ]
+    },
+    {
         "victim": "Delta Dental of Washington",
         "domain": "deltadentalwa.com",
         "country": "US",
@@ -102212,6 +102341,18 @@
             {
                 "date": "2023-10-09",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "David L Wade & Associates",
+        "domain": "dlwcpa.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -120225,6 +120366,18 @@
         ]
     },
     {
+        "victim": "European Motorcars",
+        "domain": "european-motorcars.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "European Design",
         "domain": "europeandesign.ca",
         "country": "CA",
@@ -128700,6 +128853,18 @@
                 "date": "2025-10-10",
                 "type": "claimed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "Five Star Plating",
+        "domain": "fivestarplating.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -149331,6 +149496,18 @@
         ]
     },
     {
+        "victim": "Grupo Lorrio",
+        "domain": "grupolorrio.es",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Grupo MARSAN",
         "domain": "grupomarsan.com",
         "country": "MX",
@@ -155073,6 +155250,18 @@
         ]
     },
     {
+        "victim": "Hausarztpraxis Ries",
+        "domain": "hausarzt-praxis-ries.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Hauschild Installationen",
         "domain": "hauschild.com",
         "country": "AT",
@@ -159764,6 +159953,18 @@
         ]
     },
     {
+        "victim": "HighTec",
+        "domain": "hightec.ch",
+        "country": "CH",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Hightech Signs",
         "domain": "hightech-signs.com",
         "country": "US",
@@ -163371,6 +163572,18 @@
                 "date": "2023-03-21",
                 "type": "claimed",
                 "group": "abyss"
+            }
+        ]
+    },
+    {
+        "victim": "Bridgestone HosePower, LLC",
+        "domain": "hosepower.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "pear"
             }
         ]
     },
@@ -174114,6 +174327,18 @@
                 "date": "2026-05-11",
                 "type": "assessed",
                 "group": "threeam"
+            }
+        ]
+    },
+    {
+        "victim": "Insurance Audit Services",
+        "domain": "insaudit.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -185930,6 +186155,18 @@
         ]
     },
     {
+        "victim": "KABS Pharmaceutical Services",
+        "domain": "kabs.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Kadac Australia",
         "domain": "kadac.com.au",
         "country": "AU",
@@ -196017,6 +196254,18 @@
         ]
     },
     {
+        "victim": "Labatec",
+        "domain": "labatecpharma.com",
+        "country": "CH",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "labayenylaborde.com",
         "domain": "labayenylaborde.com",
         "country": "US",
@@ -203658,6 +203907,18 @@
         ]
     },
     {
+        "victim": "Lighting Direct",
+        "domain": "lightingdirect.co.nz",
+        "country": "NZ",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Light Speed Design",
         "domain": "lightspeeddesign.com",
         "country": "US",
@@ -205664,6 +205925,18 @@
         "timeline": [
             {
                 "date": "2026-08-21",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
+        "victim": "Logsytech Group",
+        "domain": "logsytech.fr",
+        "country": "FR",
+        "timeline": [
+            {
+                "date": "2026-11-05",
                 "type": "claimed",
                 "group": "thegentlemen"
             }
@@ -212411,6 +212684,18 @@
         ]
     },
     {
+        "victim": "MAPFRE Brasil 2026",
+        "domain": "mapfre.com.br",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "Destello"
+            }
+        ]
+    },
+    {
         "victim": "Mapping Solutions",
         "domain": "mappingsolutions.com",
         "country": "",
@@ -216639,12 +216924,17 @@
     {
         "victim": "McEwan Fraser Legal",
         "domain": "mcewanfraserlegal.co.uk",
-        "country": "UK",
+        "country": "GB",
         "timeline": [
             {
                 "date": "2023-03-09",
                 "type": "claimed",
                 "group": "alphv"
+            },
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -219697,6 +219987,18 @@
                 "date": "2026-07-10",
                 "type": "claimed",
                 "group": "ransomhouse"
+            }
+        ]
+    },
+    {
+        "victim": "MegChem",
+        "domain": "megchem.com",
+        "country": "ZA",
+        "timeline": [
+            {
+                "date": "2026-04-04",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -226600,6 +226902,18 @@
         ]
     },
     {
+        "victim": "Mitsubishi Motors Ukraine",
+        "domain": "mitsubishi-motors.com.ua",
+        "country": "UA",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "Mitutoyo",
         "domain": "mitutoyo.ch",
         "country": "CH",
@@ -226849,6 +227163,18 @@
                 "date": "2026-04-05",
                 "type": "claimed",
                 "group": "nova"
+            }
+        ]
+    },
+    {
+        "victim": "MKG Kirchrode",
+        "domain": "mkg-kirchrode.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -237899,6 +238225,18 @@
                 "date": "2024-03-11",
                 "type": "claimed",
                 "group": "abyss"
+            }
+        ]
+    },
+    {
+        "victim": "Neighborhood House Association",
+        "domain": "neighborhoodhouse.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -250718,6 +251056,11 @@
                 "group": "daixin"
             },
             {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "Redact"
+            },
+            {
                 "date": "2024-04-03",
                 "type": "discovered",
                 "summary": "Les systèmes informatiques d'Omni Hotels & Resorts ont subi une panne à l'échelle nationale depuis vendredi, affectant les réservations, les serrures de portes des chambres d'hôtel et les systèmes de point de vente (POS). L'entreprise travaille à la restauration des systèmes hors ligne, mais n'a pas encore communiqué sur la cause de l'incident, bien que la nature et l'étendue des perturbations suggèrent qu'il pourrait s'agir d'une cyberattaque.",
@@ -255752,6 +256095,18 @@
                 "date": "2024-02-10",
                 "type": "claimed",
                 "group": "incransom"
+            }
+        ]
+    },
+    {
+        "victim": "Pages Asociados",
+        "domain": "pages.com.ve",
+        "country": "VE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -280923,6 +281278,18 @@
         ]
     },
     {
+        "victim": "RedBlink Technologies",
+        "domain": "redblink.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "REDBOXVOICE.COM",
         "domain": "redboxvoice.com",
         "country": "",
@@ -295775,7 +296142,7 @@
         ]
     },
     {
-        "victim": "saude.mt.gov.br",
+        "victim": "Secretaria de Estado de Saúde",
         "domain": "saude.mt.gov.br",
         "country": "BR",
         "timeline": [
@@ -295783,6 +296150,11 @@
                 "date": "2026-06-20",
                 "type": "claimed",
                 "group": "lockbit5"
+            },
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             },
             {
                 "date": "2026-11-10",
@@ -302836,6 +303208,18 @@
         ]
     },
     {
+        "victim": "Smith, Gambrell & Russell, LLP",
+        "domain": "sgrlaw.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "SilentRansomGroup"
+            }
+        ]
+    },
+    {
         "victim": "Sgs Gmbh",
         "domain": "sgs-gmbh.com",
         "country": "DE",
@@ -307681,6 +308065,18 @@
         ]
     },
     {
+        "victim": "Sistel",
+        "domain": "sistel.com.br",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "Aoqin"
+            }
+        ]
+    },
+    {
         "victim": "Sistemas Visuales 360",
         "domain": "sistemasvisuales360.com.mx",
         "country": "MX",
@@ -312125,6 +312521,18 @@
         ]
     },
     {
+        "victim": "Solutis Tecnologias",
+        "domain": "solutis.com.br",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
+            }
+        ]
+    },
+    {
         "victim": "solveindustrial.com",
         "domain": "solveindustrial.com",
         "country": "",
@@ -312948,6 +313356,18 @@
                 "date": "2025-05-05",
                 "type": "claimed",
                 "group": "BrainCipher"
+            }
+        ]
+    },
+    {
+        "victim": "Source Energy Services",
+        "domain": "sourceenergyservices.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -326019,6 +326439,18 @@
                 "date": "2025-08-26",
                 "type": "claimed",
                 "group": "cephalus"
+            }
+        ]
+    },
+    {
+        "victim": "System Plus",
+        "domain": "system-plus.ro",
+        "country": "RO",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -340938,6 +341370,18 @@
                 "date": "2026-10-05",
                 "type": "claimed",
                 "group": "lamashtu"
+            }
+        ]
+    },
+    {
+        "victim": "TransLogWest",
+        "domain": "translogwest.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "thegentlemen"
             }
         ]
     },
@@ -364227,6 +364671,18 @@
         ]
     },
     {
+        "victim": "Westboro Partners",
+        "domain": "westboro.ie",
+        "country": "IE",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "akira"
+            }
+        ]
+    },
+    {
         "victim": "Westbridge Institute of Technology, Inc.",
         "domain": "westbridge.edu.ph",
         "country": "PH",
@@ -374375,6 +374831,18 @@
                 "date": "2026-08-10",
                 "type": "claimed",
                 "group": "thegentlemen"
+            }
+        ]
+    },
+    {
+        "victim": "ZipAI",
+        "domain": "zipai.vn",
+        "country": "VN",
+        "timeline": [
+            {
+                "date": "2026-11-05",
+                "type": "claimed",
+                "group": "Vexy Ransomware"
             }
         ]
     },
