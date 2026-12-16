@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Swica",
+        "domain": "swica.ch",
+        "country": "CHE",
+        "summary": "La caisse maladie Swica a été victime d'une cyberattaque exploitant une faille de sécurité chez un fournisseur de services externe. Les pirates ont accédé à des informations internes non sensibles concernant des employés et des documents internes peu confidentiels. Swica a confirmé que les données des assurés et les systèmes centraux de l'entreprise n'ont pas été affectés. Les vulnérabilités chez les fournisseurs externes ont été corrigées et les enquêtes se poursuivent.",
+        "description": "",
+        "title": "Swica colpita da un attacco informatico",
+        "url": "https://www.tio.ch/svizzera/economia/1968533/assicurati-attacco-swica-dati-informazioni",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Neukirchener Erziehungsverein",
         "domain": "neukirchener.de",
