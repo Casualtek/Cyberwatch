@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-05",
+        "victim": "Comisión Nacional de Regulación del Transporte (CNRT)",
+        "domain": "cnrt.gob.ar",
+        "country": "ARG",
+        "summary": "La Commission nationale de régulation des transports (CNRT) a confirmé avoir été victime d'une cyberattaque qui a entraîné la suspension de son site web. Cet incident a compliqué la gestion des billets pour les personnes en situation de handicap, entraînant de longues files d'attente dans les gares routières de Córdoba. Le service devrait être rétabli dans les 48 à 72 prochaines heures. En attendant, des solutions alternatives ont été mises en place : contact par téléphone ou accueil en personne dans les bureaux de la CNRT à Retiro et à Córdoba.",
+        "description": "",
+        "title": "La CNRT sufrió un ciberataque que complicó la entrega de pasajes a personas con discapacidad",
+        "url": "https://www.cadena3.com/noticia/juntos/la-cnrt-sufrio-un-ciberataque-que-complico-la-entrega-de-pasajes-a-personas-con-discapacidad_622155",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Silver Creek School Corporation",
         "domain": "scsc.school",
