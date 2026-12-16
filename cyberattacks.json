@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Spokane Colleges",
+        "domain": "spokane.edu",
+        "country": "USA",
+        "summary": "Les collèges de Spokane, situés dans l'est de Washington, ont subi une perturbation de leurs sites web et de leurs services téléphoniques suite à un incident de sécurité réseau survenu le dernier jour du trimestre d'automne. En raison de cette panne, les enseignants ont été instruits d'imprimer les relevés de notes depuis la plateforme Canvas. L'incident a affecté les deux établissements, Spokane Community College et Spokane Falls Community College, et le district n'a pas précisé la cause, la durée de la perturbation, ni si des données d'étudiants ou d'employés ont été compromises.",
+        "description": "",
+        "title": "Cyber incident disrupts websites and phones at Spokane Colleges in Washington",
+        "url": "https://dysruptionhub.com/spokane-colleges-washington-cyber-incident/?utm_source=rss",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-11-18",
         "victim": "MetLife",
         "domain": "metlife.com",
