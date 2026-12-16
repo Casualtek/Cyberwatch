@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Peakwork",
+        "domain": "peakwork.com",
+        "country": "DEU",
+        "summary": "L'interruption du système de voyage Sabre Vacations est due à un incident de sécurité informatique chez Peakwork, prestataire de services IT pour Sabre. Des accès non autorisés ont été obtenus sur une plateforme gérée par Peakwork, affectant les données d'un cercle limité de partenaires B2B, y compris potentiellement leurs données clients et de réservation. Il n'y a pas d'indication d'accès aux données de paiement ou de passeport. Peakwork a immédiatement bloqué les systèmes, informé les partenaires concernés et déposé une plainte auprès des autorités.",
+        "description": "",
+        "title": "Cyberangriff bei Peakwork legt Sabre Vacations lahm | Reise vor9",
+        "url": "https://www.reisevor9.de/marketing-digitales/cyberangriff-bei-peakwork-legt-sabre-vacations-lahm",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Ville d'Omaha",
         "domain": "cityofomaha.org",
