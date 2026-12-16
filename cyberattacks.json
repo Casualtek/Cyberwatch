@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "Barnes & Noble Press",
+        "domain": "bn.com",
+        "country": "USA",
+        "summary": "Barnes & Noble Press a mis son site d'auto-édition hors ligne suite à un incident de cybersécurité chez un partenaire. Les auteurs n'ont pas pu télécharger de livres, modifier des projets ou consulter les rapports de vente. Bien que les ventes et l'impression des livres existants puissent se poursuivre, les informations de compte et de paiement des auteurs n'auraient pas été compromises. Un autre incident, lié à une faille chez Yotpo, a exposé des informations de contact et de commande pour les clients de B&N. Les systèmes de Barnes & Noble Press n'ont pas précisé la cause de la compromission.",
+        "description": "",
+        "title": "Barnes & Noble Press takes publishing site offline after cyber incident at partner",
+        "url": "https://dysruptionhub.com/barnes-noble-press-author-portal-cyber-incident/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Maritime Safety Queensland",
         "domain": "msq.qld.gov.au",
