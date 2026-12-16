@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "Bothwell Regional Health Center",
+        "domain": "brhc.org",
+        "country": "USA",
+        "summary": "Le Bothwell Regional Health Center, situé à Sedalia, Missouri, a mis hors ligne ses systèmes, y compris le portail patient MyBothwellHealth, pour enquêter sur une possible menace de cybersécurité. L'incident a entraîné une interruption de l'accès aux résultats de tests et aux dossiers médicaux en ligne. L'hôpital a conseillé aux patients de maintenir leurs rendez-vous et de contacter le 911 en cas d'urgence. Il n'a pas précisé si des données de patients ont été compromises ni quand les systèmes seront rétablis.",
+        "description": "",
+        "title": "Suspected cyber incident disrupts Bothwell patient portal in Missouri",
+        "url": "https://dysruptionhub.com/bothwell-missouri-patient-portal-suspected-cyber-incident/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Swiss Golf",
         "domain": "swissgolf.ch",
