@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "Albury Wodonga Health",
+        "domain": "awh.org.au",
+        "country": "AUS",
+        "summary": "Albury Wodonga Health a confirmé que les données de son personnel ont été compromises par des pirates informatiques, incluant noms, adresses et numéros de prestataire. Cependant, l'établissement n'a pas encore précisé si des informations de patients ont été exposées. Les analystes forensiques travaillent sur l'étendue de la violation, et plus d'informations sont attendues la semaine suivante. L'établissement a communiqué sur cet incident via son site web.",
+        "description": "",
+        "title": "Hospital chief confirms data breached in cyber hack as new building revealed",
+        "url": "https://www.bordermail.com.au/story/9409290/albury-wodonga-health-confirms-staff-data-breach-in-cyber-attack/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-14",
         "victim": "eClass",
         "domain": "eclass.com.hk",
