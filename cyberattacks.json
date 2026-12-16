@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "Nuek",
+        "domain": "nuek.com",
+        "country": "ESP",
+        "summary": "Nuek, la société technologique de paiements de Minsait (filiale d'Indra), a enregistré un incident de cybersécurité affectant la disponibilité de son service pour certains clients. Suite à la découverte de l'incident, des protocoles de sécurité ont été activés, entraînant une interruption préventive du service. Les analyses préliminaires n'ont révélé aucune preuve d'accès non autorisé ni d'extraction d'informations sensibles, bien que l'enquête soit toujours en cours. Les équipes travaillent à la récupération progressive des services, dont certains ont déjà été rétablis.",
+        "description": "",
+        "title": "Nuek (Minsait) sufre un ciberataque en su plataforma de pagos que afecta a \"varios\" de sus clientes",
+        "url": "https://www.europapress.es/economia/noticia-nuek-minsait-sufre-ciberataque-plataforma-pagos-afecta-varios-clientes-20261215112654.html",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Swica",
         "domain": "swica.ch",
