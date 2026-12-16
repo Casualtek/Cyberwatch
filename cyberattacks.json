@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Panion & BF Biotech Inc.",
+        "domain": "pbf.com.tw",
+        "country": "TWN",
+        "summary": "la société Panion & BF Biotech Inc. a découvert qu'une cyberattaque avait rendu certains de ses systèmes et fichiers indisponibles. L'entreprise a immédiatement isolé son réseau et fait appel à des experts externes pour mener l'enquête et sécuriser l'environnement avant de restaurer progressivement les services. Bien que les systèmes d'exploitation principaux soient toujours fonctionnels, la société enquête actuellement pour déterminer si des documents internes ou des données personnelles ont été compromis.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=172043&spoke_date=20261214&co_id=1760",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Media, Entertainment and Arts Alliance (MEAA)",
         "domain": "meaa.org",
