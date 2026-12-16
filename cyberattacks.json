@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-06",
+        "victim": "Changi Airport Group (CAG)",
+        "domain": "changiairport.com",
+        "country": "SGP",
+        "summary": "Le Groupe de l'Aéroport de Changi (CAG) enquête sur une cyberattaque qui a entraîné la fuite des données de passeport d'environ 1,7 million de passagers. L'incident, découvert le 6 décembre, concernait un accès non autorisé à un environnement de calcul basé sur le cloud hébergeant des systèmes de support, sans affecter les systèmes critiques de l'aéroport. Les données extraites incluent des informations de passeport liées aux réservations de vols, mais aucune information de carte de crédit ou bancaire n'a été compromise. Le CAG a pris des mesures pour contenir la situation et a informé les autorités. Les agences gouvernementales de Singapour, telles que l'Autorité de l'aviation civile et la Commission de protection des données personnelles, ont pris connaissance de l'incident.",
+        "description": "",
+        "title": "樟宜机场集团遭网络攻击，170万乘客护照数据泄露",
+        "url": "https://www.straitstimes.com/zh-hans/singapore/changi-airport-group-probing-cyberattack-passport-info-of-1-7m-passengers-exposed",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-13",
         "victim": "FLOA",
         "domain": "floa.com",
