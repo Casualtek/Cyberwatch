@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-18",
+        "victim": "MetLife",
+        "domain": "metlife.com",
+        "country": "USA",
+        "summary": "MetLife a confirmé que des cybercriminels ont volé des données de clients particuliers aux États-Unis lors d'une cyberattaque survenue le 18 novembre. Les informations exposées concernent le portail de bénéfices de groupe utilisé par les clients américains pour gérer leurs assurances santé et dentaires. L'entreprise a déclaré que cet incident n'a pas affecté sa capacité à fournir des prestations, mais n'a pas précisé la nature des données compromises ni le nombre de personnes à notifier.",
+        "description": "",
+        "title": "MetLife confirma vazamento em ataque cibernético",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/metlife-confirma-vazamento-em-ataque-cibernetico",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Fenaco",
         "domain": "fenaco-gof.ch",
