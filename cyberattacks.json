@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "Media, Entertainment and Arts Alliance (MEAA)",
+        "domain": "meaa.org",
+        "country": "AUS",
+        "summary": "L'Alliance des médias, du divertissement et des arts (MEAA), syndicat australien, a été informée qu'une partie de ses données, hébergées par un tiers, a été compromise via une vulnérabilité connue de Microsoft. L'incident est lié à une faille de code d'exécution à distance non authentifiée (CVE-2026-142748), potentiellement NemesIIS. Bien que le système de base de données des membres et les portails de paiement ne semblent pas avoir été impactés, des détails de membres ont été compromis. Le MEAA a pris des mesures immédiates pour contenir l'incident et conseille à ses membres de se méfier des communications suspectes.",
+        "description": "",
+        "title": "Exclusive: MEAA confirms cyber incident impacting technology provider, ‘some member details’ affected",
+        "url": "https://www.cyberdaily.au/security/14601-exclusive-meaa-confirms-cyber-incident-impacting-technology-provider-some-member-details-impacted",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-16",
         "victim": "Gouvernement de NSW",
         "domain": "nsw.gov.au",
