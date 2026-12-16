@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-12",
+        "victim": "Cegedim",
+        "domain": "cegedim.com",
+        "country": "FRA",
+        "summary": "Cegedim a confirmé avoir subi une cyberattaque ciblant un outil d'assistance informatique basé sur Ivanti, entraînant une exfiltration de données. L'incident a été détecté le samedi 12 décembre et le système a été isolé. Le groupe de pirates, ScarlettGroup, revendique l'attaque et annonce l'exfiltration de 84 Go de données contenant potentiellement des dossiers de patients, des coordonnées de professionnels de santé, des factures et des RIB. Les pirates menacent de publier ces fichiers à partir du 18 décembre. Cegedim assure que ses logiciels métiers ne sont pas affectés, mais ne précise pas le nombre de clients ou le volume exact des données.",
+        "description": "",
+        "title": "Cyberattaque chez Cegedim : ce que le groupe a confirmé",
+        "url": "https://business-times.fr/cyberattaque-cegedim-outil-assistance-ivanti-donnees/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Globecast (filiale d'Orange)",
         "domain": "globecast.com",
