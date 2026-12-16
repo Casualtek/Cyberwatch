@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-04",
+        "victim": "Port Nelson",
+        "domain": "portnelson.co.nz",
+        "country": "NZL",
+        "summary": "Le Port Nelson a détecté une tentative d'accès non autorisé à ses systèmes vendredi dernier et a réussi à la bloquer. Par mesure de précaution, certains services en ligne, tels que les pages sur les conditions portuaires et les horaires de navigation, ont été temporairement suspendus pendant que des vérifications de sécurité sont en cours. Le PDG du port a confirmé que, bien qu'il ait été sous attaque depuis vendredi, aucune intrusion n'a eu lieu et que les opérations portuaires se poursuivent normalement.",
+        "description": "",
+        "title": "Port Nelson suspends some online services after cyber attack",
+        "url": "https://www.thepress.co.nz/nz-news/361135288/port-nelson-suspends-some-online-services-after-cyber-attack",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Sainsbury's",
         "domain": "sainsburys.co.uk",
