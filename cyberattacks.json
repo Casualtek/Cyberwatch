@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "FLOA",
+        "domain": "floa.com",
+        "country": "FRA",
+        "summary": "FLOA, spécialiste du paiement fractionné et filiale du groupe BNP Paribas, a confirmé un vol de données personnelles affectant certains de ses clients. Un tiers malveillant a accédé à des informations nominatives et a extrait les coordonnées bancaires (numéros IBAN) de ces clients. FLOA a identifié l'origine de l'incident et pris des mesures de sécurité, mais le nombre de clients concernés n'a pas été communiqué. Les données compromises incluent les noms, prénoms et IBAN, mais pas les identifiants de connexion, mots de passe ou numéros de cartes bancaires. Bien qu'aucune utilisation frauduleuse n'ait été détectée à ce stade, les données volées présentent un risque d'exploitation pour des tentatives de prélèvements frauduleux, d'usurpation d'identité ou d'escroqueries au faux conseiller bancaire. Cet incident s'inscrit dans une série de cyberattaques récentes touchant des acteurs du secteur financier français.",
+        "description": "",
+        "title": "FLOA Bank : les IBAN de clients de la filiale de BNP Paribas dérobés lors d’une cyberattaque",
+        "url": "https://www.cyberattaque.org/floa-bank-les-iban-de-clients-de-la-filiale-de-bnp-paribas-derobes-lors-dune-cyberattaque/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-12",
         "victim": "Bothwell Regional Health Center",
         "domain": "brhc.org",
