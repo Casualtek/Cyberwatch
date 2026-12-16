@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "PT Biznet Gio Nusantara",
+        "domain": "biznetgio.com",
+        "country": "IDN",
+        "summary": "PT Biznet Gio Nusantara a subi une cyberattaque par ransomware le 14 décembre 2026, entraînant une panne majeure de ses infrastructures, y compris les services Biznet Gio Cloud. Les activités suspectes ont été détectées le lundi 14 décembre à 06h45 WIB sur un nœud de stockage objet. L'incident a affecté les services GIO Enterprise Cloud (GEC) et d'autres systèmes. Des mesures d'isolement et de limitation du trafic international ont été prises. Bien que certains services, comme NEO DNS et NEO Object Storage, aient été partiellement rétablis, la récupération complète a été progressive, avec des services clés étant déclarés entièrement rétablis le mardi 15 décembre à 10h55 WIB. L'entreprise a fait appel à la firme de cybersécurité indépendante Cisometric pour une enquête forensique et a mentionné une possible perte de données clients sur les services affectés.",
+        "description": "",
+        "title": "Biznet Gio Cloud Ungkap Gangguan 14 Desember 2026 Diduga Akibat Serangan Ransomware",
+        "url": "https://baliportalnews.com/2026/12/biznet-gio-cloud-ungkap-gangguan-14-desember-2026-diduga-akibat-serangan-ransomware/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-12",
         "victim": "Cegedim",
         "domain": "cegedim.com",
