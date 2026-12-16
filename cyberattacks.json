@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Austin Health (et six autres services de santé de Victoria)",
+        "domain": "health.vic.gov.au",
+        "country": "AUS",
+        "summary": "Six services de santé de Victoria ont été victimes d'une cyberattaque utilisant l'ingénierie sociale. Les pirates ont accédé aux systèmes d'Austin Health en se faisant passer pour du personnel informatique et en convainquant des employés de leur fournir un accès. Cette technique, alertée par l'Australian Signals Directorate (ASD) une semaine auparavant, implique l'usurpation d'identité via des plateformes de messagerie, des appels téléphoniques ou des outils de vidéoconférence. Austin Health a confirmé l'incident lundi, mais n'a pas signalé de perturbation des services. D'autres établissements, tels qu'Albury Wodonga Health et Latrobe Community Health, ont été touchés. Le ministère de la Santé travaille avec les autorités pour enquêter sur ces incidents.",
+        "description": "",
+        "title": "IT impersonators hack the Austin Hospital and key Victorian health services",
+        "url": "https://www.theage.com.au/national/victoria/hackers-impersonating-it-staff-breach-victorian-health-services-austin-health-20261215-p61mqs.html",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Dosher Memorial Hospital",
         "domain": "dosher.org",
