@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-15",
+        "victim": "Mount Vernon Township High School",
+        "domain": "mvths.org",
+        "country": "USA",
+        "summary": "En raison d'un incident de cybersécurité affectant son réseau, la Mount Vernon Township High School, située à Mount Vernon, Illinois, a basculé sur un mode d'apprentissage à distance pour le 15 décembre. Les élèves utiliseront leurs Chromebooks pour se connecter à Google Classroom à 8h10. Les responsables de l'école n'ont fourni aucun détail supplémentaire sur la nature ou l'étendue de cet incident.",
+        "description": "",
+        "title": "Mount Vernon High School Moves Classes Online After Cyber Incident",
+        "url": "https://www.limapagi.id/en/mount-vernon-school-cyber-incident",
+        "added": "2026-12-16"
+    },
+    {
+        "date": "2026-12-15",
         "victim": "Nuek",
         "domain": "nuek.com",
         "country": "ESP",
