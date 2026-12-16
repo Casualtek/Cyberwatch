@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Maritime Safety Queensland",
+        "domain": "msq.qld.gov.au",
+        "country": "AUS",
+        "summary": "Suite à plusieurs incidents de cybersécurité affectant le gouvernement du Queensland, le Système d'Information Géographique (SIG) de Maritime Safety Queensland a été mis hors ligne par mesure de précaution. L'incident a été signalé le lundi 14 décembre, et le SIG devrait rester inaccessible au moins jusqu'au mercredi 16 décembre. D'autres agences gouvernementales ont également été touchées, notamment par une tentative de hameçonnage au sein du Département de la Justice et un incident chez TAFE Queensland.",
+        "description": "",
+        "title": "Queensland maritime GIS caught up in cyber incident",
+        "url": "https://www.spatialsource.com.au/queensland-gis-system-caught-up-in-cyber-incident/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-05",
         "victim": "Comisión Nacional de Regulación del Transporte (CNRT)",
         "domain": "cnrt.gob.ar",
