@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Dosher Memorial Hospital",
+        "domain": "dosher.org",
+        "country": "USA",
+        "summary": "L'Hôpital Dosher Memorial, situé à Southport, Caroline du Nord, a subi un incident de cybersécurité qui a entraîné la perte d'accès à ses systèmes de messagerie. L'hôpital a mis en œuvre des procédures de fonctionnement en cas d'interruption pour continuer à prendre en charge les patients. L'incident a été découvert le 14 décembre, et l'hôpital travaillait encore le 15 décembre pour déterminer l'étendue des dégâts et restaurer ses systèmes. Il n'a pas précisé si les informations des patients étaient affectées.",
+        "description": "",
+        "title": "Cybersecurity incident disrupts email at Dosher Memorial Hospital in North Carolina",
+        "url": "https://dysruptionhub.com/dosher-memorial-hospital-north-carolina-cybersecurity-incident/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-01",
         "victim": "Albury Wodonga Health",
         "domain": "awh.org.au",
