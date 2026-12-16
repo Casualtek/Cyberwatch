@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "Gouvernement de NSW",
+        "domain": "nsw.gov.au",
+        "country": "AUS",
+        "summary": "Plusieurs incidents de cybersécurité ont frappé des agences gouvernementales en Nouvelle-Galles du Sud (NSW), Australie. Un système utilisé pour former le personnel pénitentiaire et gérer les visites a été piraté, bien qu'aucune donnée d'identification de personnel, de visiteurs ou de victimes n'ait été accédée. Parallèlement, la police de NSW a dû mettre hors ligne plus d'une douzaine de services en ligne sensibles suite à une cyberattaque. Une vulnérabilité dans le logiciel serveur Microsoft, utilisé par un produit Salesforce, a été identifiée comme la cause de certaines brèches.",
+        "description": "",
+        "title": "NSW jail system hacked as key vulnerabilities identified",
+        "url": "https://www.theage.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-11-18",
         "victim": "Allstate",
         "domain": "allstate.com",
