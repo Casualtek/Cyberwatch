@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "eClass",
+        "domain": "eclass.com.hk",
+        "country": "HKG",
+        "summary": "L'application eClass, utilisée par les écoles et les parents à Hong Kong, a subi une suspension complète de son service pendant une journée suite à la détection d'une attaque malveillante. Les écoles ont émis des avis citant des préoccupations de sécurité. L'incident a été découvert le lundi, entraînant une suspension du service le mardi 15 décembre pour permettre des vérifications de sécurité approfondies.",
+        "description": "",
+        "title": "Hong Kong schools hit as eClass app suspends service after cyber attack | China Labour Bulletin Board",
+        "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-schools-hit-as-eClass-app-suspends-service-after-c-06797c",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-04",
         "victim": "Port Nelson",
         "domain": "portnelson.co.nz",
