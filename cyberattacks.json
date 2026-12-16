@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Swiss Golf",
+        "domain": "swissgolf.ch",
+        "country": "CHE",
+        "summary": "Swiss Golf a confirmé un cyberattaque sur sa plateforme MySwissGolf, survenue début décembre. Les données personnelles de près de 15 600 golfeurs ont été volées, incluant les coordonnées de contact ainsi que les informations sur le handicap et le jeu. Cependant, les mots de passe et les données de paiement n'ont pas été compromis. Le club travaille avec des spécialistes informatiques pour gérer l'incident et renforcer la sécurité. Swiss Golf conseille aux utilisateurs de rester vigilants face aux tentatives de phishing, car les fraudeurs peuvent utiliser les informations volées pour paraître plus crédibles.",
+        "description": "",
+        "title": "Cyberangriff auf MySwissGolf: Daten von rund 15.600 Golfern entwendet",
+        "url": "https://www.golfpost.de/cyberangriff-auf-myswissgolf-daten-von-rund-15-600-golfern-entwendet-7777570882/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Plateforme eFJ2 (Gestion de la pêche et de la chasse)",
         "domain": "ti8m.com",
