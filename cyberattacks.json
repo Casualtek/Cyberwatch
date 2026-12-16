@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "Fenaco",
+        "domain": "fenaco-gof.ch",
+        "country": "CHE",
+        "summary": "Les filiales UFA et Melior ont subi des perturbations dans leurs services numériques suite à une cyberattaque ciblant Fenaco. Les clients n'ont pas pu accéder aux applications web, et les boutiques en ligne étaient hors service. Les attaquants auraient pénétré les systèmes informatiques en amont via des applications web accessibles au public, potentiellement en exploitant des vulnérabilités automatisées par des agents d'IA. Les systèmes affectés ont été rapidement isolés pour empêcher une propagation. Les livraisons sont assurées, mais l'impact financier et l'étendue des fuites de données sont en cours d'investigation. Les services en ligne sont en cours de remise en service.",
+        "description": "",
+        "title": "Cyberangriff auf die Fenaco",
+        "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/agrarwirtschaft/cyberangriff-auf-die-fenaco",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Inspection générale de la sécurité sociale (IGSS) du Luxembourg",
         "domain": "igss.gouvernement.lu",
