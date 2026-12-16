@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-18",
+        "victim": "Allstate",
+        "domain": "allstate.com",
+        "country": "USA",
+        "summary": "Allstate a confirmé auprès de la SEC que la panne de ses systèmes aux États-Unis a été causée par des cyberattaques, qu'elle pense avoir été menées avec l'aide de l'intelligence artificielle. Bien que l'entreprise affirme que l'incident n'aura pas d'impact matériel sur sa situation financière, les systèmes ont été mis hors service. Les activités suspectes ont été identifiées le 18 novembre 2026, et la panne est devenue publique juste avant Thanksgiving. L'entreprise propose une aide financière allant jusqu'à 15 000 dollars par agent pour compenser les pertes opérationnelles, mais d'autres acteurs du secteur, comme Athene et MetLife, ont également signalé des incidents de sécurité similaires.",
+        "description": "",
+        "title": "Allstate admite ataque cibernético com IA",
+        "url": "https://www.ativovirtual.com.br/avnews/artigos/allstate-admite-ataque-cibernetico-com-ia",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Austin Health (et six autres services de santé de Victoria)",
         "domain": "health.vic.gov.au",
