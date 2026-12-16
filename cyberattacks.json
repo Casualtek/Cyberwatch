@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-14",
+        "victim": "San Diego Superior Court",
+        "domain": "sdcourt.ca.gov",
+        "country": "USA",
+        "summary": "Le tribunal supérieur de San Diego a subi une perturbation de certains services en ligne, attribuée à une vulnérabilité de serveur web Microsoft nommée NemesIIS. Le personnel informatique a stoppé l'activité et restauré plusieurs serveurs. Le tribunal a précisé que les calendriers judiciaires n'ont pas été affectés, mais a averti que certaines applications pourraient rester hors ligne pendant les réparations. Il n'y a pas eu de confirmation de compromission de données sensibles.",
+        "description": "",
+        "title": "Cyber incident disrupts San Diego Superior Court’s online services",
+        "url": "https://dysruptionhub.com/san-diego-superior-court-california-online-services-cyber-incident/?utm_source=rss",
+        "added": "2026-12-16"
+    },
+    {
+        "date": "2026-12-14",
         "victim": "Spokane Colleges",
         "domain": "spokane.edu",
         "country": "USA",
