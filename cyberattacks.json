@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Silver Creek School Corporation",
+        "domain": "scsc.school",
+        "country": "USA",
+        "summary": "La Silver Creek School Corporation, un district scolaire du sud de l'Indiana, a été victime d'une cyberattaque survenue après minuit le 14 décembre. Suite à cet incident, l'école est passée à l'apprentissage asynchrone pour le 15 décembre. Bien que les systèmes Google Cloud, y compris les informations des élèves et les systèmes téléphoniques, soient intacts, l'attaque a potentiellement infecté tous les appareils Windows du réseau et a affecté l'authentification, y compris les badges d'accès. Les administrateurs ont signalé des progrès significatifs dans la restauration des systèmes, mais certains services restent temporairement indisponibles.",
+        "description": "",
+        "title": "S. Indiana school district goes remote for 2nd day after cyber attack",
+        "url": "https://www.courier-journal.com/story/news/local/indiana/2026/12/15/s-indiana-school-district-moves-online-for-second-day-after-cyber-attack/93243070007/",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-06",
         "victim": "Changi Airport Group (CAG)",
         "domain": "changiairport.com",
