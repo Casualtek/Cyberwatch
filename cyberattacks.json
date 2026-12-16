@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Inspection générale de la sécurité sociale (IGSS) du Luxembourg",
+        "domain": "igss.gouvernement.lu",
+        "country": "LUX",
+        "summary": "Le gouvernement luxembourgeois a été victime d'une intrusion par des pirates informatiques via une vulnérabilité critique dans un logiciel Microsoft, nommée \"NemesIIS\". L'attaque a eu lieu le 9 décembre, exploitant une faille que Microsoft avait corrigée le 8 décembre. Les attaquants ont accédé initialement à un serveur de l'Inspection générale de la sécurité sociale (IGSS) avant de se propager à d'autres serveurs administratifs. Les systèmes affectés ont été isolés et sont en cours d'examen. Les autorités, incluant le renseignement et l'armée, mènent une enquête pour déterminer l'étendue des dégâts et si des données ont été volées.",
+        "description": "",
+        "title": "Hacker-Attacke | Regierung meldet Cyberangriff auf staatliche Systeme nach Microsoft-Patch",
+        "url": "https://www.tageblatt.lu/Nachrichten/Regierung-meldet-Cyberangriff-auf-staatliche-Systeme-nach-Microsoft-Patch-115633.html",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Peakwork",
         "domain": "peakwork.com",
