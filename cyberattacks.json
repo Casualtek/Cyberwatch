@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Ville d'Omaha",
+        "domain": "cityofomaha.org",
+        "country": "USA",
+        "summary": "Un incident de cybersécurité est en cours et affecte les systèmes informatiques de la ville d'Omaha et du comté de Douglas. Les services touchés pourraient nécessiter plusieurs semaines pour être rétablis. Les pannes ont commencé dimanche et affectent les applications informatiques et les services téléphoniques. L'enquête est active et menée en collaboration avec les agences locales et le FBI. Les systèmes de sécurité publique, y compris le 911, restent opérationnels.",
+        "description": "",
+        "title": "Services affected by 'cyber incident' in Omaha, Douglas County could take weeks to restore",
+        "url": "https://www.3newsnow.com/news/local-news/services-affected-by-cyber-incident-in-omaha-douglas-county-could-take-weeks-to-restore",
+        "added": "2026-12-16"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Barnes & Noble Press",
         "domain": "bn.com",
