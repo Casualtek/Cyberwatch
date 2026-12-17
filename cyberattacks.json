@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Terre des hommes (Tdh)",
+        "domain": "tdh.org",
+        "country": "CHE",
+        "summary": "Terre des hommes (Tdh), une organisation d'aide à l'enfance basée à Lausanne, a été victime d'une cyberattaque qui a permis le vol de données personnelles de donateurs. Les pirates ont accédé aux informations via le fournisseur d'un prestataire externe, et non directement aux systèmes de Tdh. Les données compromises incluent le numéro d'identification Tdh, le prénom, le nom et l'adresse postale. Pour environ la moitié des personnes concernées, la date de naissance et le numéro de téléphone fixe ont également été volés, avec des cas plus rares incluant des numéros de téléphone portable et des adresses e-mail. Aucune donnée bancaire, carte de crédit ou mot de passe n'a été affectée. Tdh met en garde contre les tentatives d'hameçonnage (phishing) et recommande aux personnes touchées de rester vigilantes.",
+        "description": "",
+        "title": "Terre des hommes victime d'une cyberattaque: des données de donateurs volées",
+        "url": "https://www.lematin.ch/story/lausanne-terre-des-hommes-a-ete-victime-d-une-cyberattaque-103686236",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-14",
         "victim": "CDS Superstore (The Range, Wilko, Homebase)",
         "domain": "therange.co.uk",
