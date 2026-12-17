@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "CDS Superstore (The Range, Wilko, Homebase)",
+        "domain": "therange.co.uk",
+        "country": "GBR",
+        "summary": "Trois détaillants britanniques, The Range, Wilko et Homebase, tous appartenant à CDS Superstore, ont été victimes d'une cyberattaque. Il est craindre que des informations de paiement de certains clients aient été consultées par un tiers non autorisé. Bien que CDS Superstore affirme que les numéros complets de carte, les codes de sécurité (CVV) ou les coordonnées bancaires n'ont pas été compromis, l'entreprise a pris des mesures pour sécuriser les systèmes et a informé les autorités.",
+        "description": "",
+        "title": "Three huge retailers hit by cyber attack - 'card details may have been accessed'",
+        "url": "https://www.express.co.uk/finance/personalfinance/2274596/the-range-wilko-homebase-cyber-attack",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Transports publics lausannois (TL)",
         "domain": "t-l.ch",
