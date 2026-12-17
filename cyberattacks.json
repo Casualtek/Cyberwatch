@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener (AÄA)",
+        "domain": "apotheken-aerzte.de",
+        "country": "DEU",
+        "summary": "Le centre de facturation pour pharmacies et médecins Dr. Güldener (AÄA) a été victime d'un incident de cybersécurité. Des inconnus ont obtenu un accès non autorisé à l'un de ses systèmes, entraînant une fuite de données personnelles. L'incident a été découvert le 10 décembre. Les données affectées comprennent des informations sur les patients et les facturations telles que le nom, l'adresse, la date de naissance et les détails des prestations facturées, mais aucune donnée bancaire n'a été compromise. Le centre a informé les autorités compétentes et travaille avec des experts externes pour enquêter. Les personnes concernées seront informées individuellement, et il est conseillé aux pharmacies et cabinets médicaux d'être vigilants face aux tentatives de phishing.",
+        "description": "",
+        "title": "Cyberangriff auf Dr. Güldener | APOTHEKE ADHOC",
+        "url": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/cyberangriff-auf-dr-gueldener/",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-16",
         "victim": "Axpo",
         "domain": "axpo.com",
