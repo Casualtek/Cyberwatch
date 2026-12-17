@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Universidade da Madeira (UMa)",
+        "domain": "uma.pt",
+        "country": "PRT",
+        "summary": "L'Université de Madeira (UMa) a été victime d'une cyberattaque récente qui a entraîné l'extraction et la divulgation de données personnelles de sa communauté académique. L'université a activé son plan de réponse aux incidents, pris des mesures de confinement et informé les autorités compétentes. Elle met en garde les utilisateurs contre les tentatives de fraude par email, SMS ou téléphone, et recommande de changer les mots de passe institutionnels. L'accès aux plateformes académiques et administratives est temporairement limité.",
+        "description": "",
+        "title": "Universidade da Madeira alvo de ataque informático",
+        "url": "https://sapo.pt/artigo/universidade-da-madeira-alvo-de-ataque-informatico-6b22702dcbea75d6edad83f1",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Banco BAI Europa",
         "domain": "bancobaieuropa.pt",
