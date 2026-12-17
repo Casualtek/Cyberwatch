@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Crédit Agricole (via l'application Linxo)",
+        "domain": "linxo.com",
+        "country": "FRA",
+        "summary": "Les données d'environ 400 000 utilisateurs de l'application Linxo, dont la maison-mère est le Crédit Agricole, ont été dérobées lors d'une cyberattaque survenue le 14 décembre 2026. Les informations compromises incluent les noms, prénoms, adresses e-mail, numéros IBAN, soldes bancaires et relevés de transactions. Cette fuite est jugée particulièrement préoccupante car elle expose la situation financière et les habitudes de consommation des utilisateurs, augmentant le risque d'arnaques, notamment par hameçonnage ciblé se faisant passer pour un conseiller bancaire.",
+        "description": "",
+        "title": "IBAN, mails ou encore dépenses : une cyberattaque a frappé une filiale du Crédit Agricole, 400 000 personnes volées",
+        "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener (AÄA)",
         "domain": "apotheken-aerzte.de",
