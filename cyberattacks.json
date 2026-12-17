@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Banco BAI Europa",
+        "domain": "bancobaieuropa.pt",
+        "country": "PRT",
+        "summary": "Le Banco BAI Europa, une institution financière angolaise basée au Portugal, a suspendu ses canaux numériques suite à une cyberattaque survenue durant le week-end. Le banquier a activé ses protocoles de sécurité et travaille avec les autorités compétentes pour restaurer les services. L'institution assure que les clients n'ont subi aucun préjudice, mais recommande de changer leurs mots de passe une fois les services rétablis. La taille et l'origine de l'attaque n'ont pas été divulguées.",
+        "description": "",
+        "title": "BAI EUROPA ALVO DE ATAQUE INFORMÁTICO",
+        "url": "https://24horas.pt/noticia/bai-europa-alvo-de-ataque-informatico",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Titlisbahnen",
         "domain": "titlis.ch",
