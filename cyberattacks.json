@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-05",
+        "victim": "Vienna Life Towarzystwo Ubezpieczeń na Życie S.A.",
+        "domain": "viennalife.pl",
+        "country": "POL",
+        "summary": "Vienna Life Towarzystwo Ubezpieczeń na Życie S.A. a annoncé qu'une cyberattaque a potentiellement exposé les données personnelles de certains clients polonais. L'incident a été détecté le 5 décembre et l'attaque confirmée trois jours plus tard. Les informations compromises peuvent inclure des noms, des numéros PESEL, des dates de naissance, des numéros d'identification, des numéros de téléphone et des adresses e-mail. L'entreprise a isolé les systèmes affectés et a notifié les autorités polonaises. Les clients sont invités à prendre des mesures de protection, notamment le gel de leur numéro PESEL et la vigilance accrue face aux tentatives de fraude.",
+        "description": "",
+        "title": "Vienna Lifeへのサイバー攻撃、ポーランド顧客のデータが不正な手に渡った可能性 — BigGo ファイナンス",
+        "url": "https://finance.biggo.jp/news/e9fc5a97-e236-438f-b1c6-4011f8ce55c1",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Aena",
         "domain": "aena.es",
