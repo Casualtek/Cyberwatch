@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Matrix42 GmbH",
+        "domain": "matrix42.com",
+        "country": "DEU",
+        "summary": "La société Matrix42, un fournisseur de services informatiques basé à Francfort-sur-le-Main, a confirmé avoir subi une cyberattaque sur certains de ses systèmes informatiques internes le dimanche 13 décembre 2026. L'attaque a été repoussée le jour même, et des enquêtes forensiques sont en cours avec l'aide d'experts externes. Bien qu'il n'y ait actuellement aucune indication que les données des clients aient été compromises, il a été établi qu'une partie de la communication par e-mail entre Matrix42 et un sous-groupe de ses clients a pu être compromise. Matrix42 recommande préventivement à ses clients de changer tous leurs mots de passe et de mettre à jour régulièrement les clés d'accès liées à leur environnement Matrix42.",
+        "description": "",
+        "title": "Cyberangriff auf IT-Dienstleister Matrix 42 (Dez. 2026)",
+        "url": "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Alliance Airlines",
         "domain": "allianceairlines.com.au",
