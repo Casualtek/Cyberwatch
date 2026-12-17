@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "Transports publics lausannois (TL)",
+        "domain": "t-l.ch",
+        "country": "CHE",
+        "summary": "Les Transports publics lausannois (TL) ont été victimes d'une cyberattaque qui a ciblé plusieurs serveurs. Cette attaque a entraîné des perturbations sur les écrans d'information, le site internet et la vente de billets. Bien que les bus et les trains circulent normalement, les outils de communication du Lausanne-Echallens-Bercher (LEB) sont hors service. Les TL ont déployé du personnel supplémentaire aux arrêts principaux pour pallier les dysfonctionnements.",
+        "description": "",
+        "title": "Une cyberattaque frappe les transports lausannois",
+        "url": "https://www.blick.ch/fr/suisse/romande/lausanne-une-panne-informatique-perturbe-les-tl/tsfvj1j",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Universidade da Madeira (UMa)",
         "domain": "uma.pt",
