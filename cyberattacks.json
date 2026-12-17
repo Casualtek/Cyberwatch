@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-17",
+        "victim": "Orlen",
+        "domain": "orlen.pl",
+        "country": "POL",
+        "summary": "Le géant polonais de l'énergie Orlen a été frappé par une cyberattaque majeure, entraînant la fermeture temporaire de certains systèmes informatiques et perturbant le commerce du gaz, notamment à la raffinerie de Płock. L'attaque a également menacé le fonctionnement des paiements par carte dans ses stations-service, mobilisant une cellule de crise gouvernementale pour contrer l'offensive. L'entreprise et les autorités polonaises soupçonnent fortement que l'attaque provienne de « l'est », pointant du doigt des hackers russes dans un contexte de tensions géopolitiques.",
+        "description": "",
+        "title": "Polish energy giant Orlen hit by major cyberattack ‘from the east’",
+        "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
+        "added": "2026-12-17"
+    },
+    {
+        "date": "2026-12-17",
         "victim": "Province de l'Alberta",
         "domain": "alberta.ca",
         "country": "CAN",
