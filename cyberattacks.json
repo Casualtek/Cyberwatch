@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-17",
+        "victim": "TAURON Sprzedaż",
+        "domain": "tauron.pl",
+        "country": "POL",
+        "summary": "TAURON Sprzedaż a été informé d'un possible accès non autorisé aux données traitées dans ses systèmes informatiques, ce qui pourrait inclure des données personnelles d'une grande partie de leur clientèle. L'entreprise mène une analyse technique approfondie pour déterminer l'étendue exacte de l'incident. Des mesures de sécurité supplémentaires ont été mises en place et l'incident a été signalé au CSIRT national et au Bureau de la Protection des Données Personnelles. Les clients sont invités à prendre des précautions, notamment en étant vigilants face aux communications suspectes et en ne partageant aucune information sensible.",
+        "description": "",
+        "title": "Informacja | TAURON",
+        "url": "https://www.tauron.pl/info",
+        "added": "2026-12-17"
+    },
+    {
+        "date": "2026-12-17",
         "victim": "Orlen",
         "domain": "orlen.pl",
         "country": "POL",
