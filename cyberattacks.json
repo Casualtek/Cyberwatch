@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-14",
+        "victim": "CineStar Cinema",
+        "domain": "cinestarmultiplex.in",
+        "country": "IND",
+        "summary": "Le cinéma CineStar, situé à Vidhyadhar Nagar, Jaipur, a subi une cyberattaque par rançongiciel (ransomware) lundi matin. Les pirates ont verrouillé le serveur principal et le système de fonctionnement du cinéma, et ont également supprimé les fichiers de projection de films ainsi que les données de réservation. Une rançon en cryptomonnaie a été exigée pour déverrouiller le système et récupérer les données. Cet incident a entraîné l'annulation de tous les 8 spectacles sur deux écrans pour la journée.",
+        "description": "",
+        "title": "जयपुर में साइबर हमला; सिनेमाघर का सर्वर हैक: हैकरों ने बुकिंग-स्क्रीनिंग का डाटा डिलीट किया, रिकवरी के बदले क्रिप्टो करेंसी में फिरौती मांगी - Jaipur News",
+        "url": "https://www.bhaskar.com/g/local/rajasthan/jaipur/news/cyber-attack-in-jaipur-cinema-server-hacked-dbp-139990251.html",
+        "added": "2026-12-17"
+    },
+    {
+        "date": "2026-12-14",
         "victim": "Panion & BF Biotech Inc.",
         "domain": "pbf.com.tw",
         "country": "TWN",
