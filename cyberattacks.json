@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-29",
+        "victim": "Mercor",
+        "domain": "mercor.com",
+        "country": "USA",
+        "summary": "Anthropic a suspendu sa collaboration avec la startup de données Mercor suite à une cyberattaque qui a touché cette dernière. La startup fournit des données utilisées pour entraîner les modèles d'IA d'Anthropic. Anthropic n'a pas encore confirmé de preuves que ses modèles ou données clients aient été affectés.",
+        "description": "",
+        "title": "Anthropic suspende colaboração com startup de dados de IA Mercor após ataque cibernético, diz Forbes",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S04J:0/",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Gesbac",
         "domain": "gesbac.fr",
