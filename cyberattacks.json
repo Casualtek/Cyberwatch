@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-15",
+        "victim": "Ville de Sanuki",
+        "domain": "sanuki.kagawa.jp",
+        "country": "JPN",
+        "summary": "La ville de Sanuki, préfecture de Kagawa, a annoncé des soupçons d'infection par un rançongiciel. Un opérateur, lors d'une maintenance système, a remarqué un changement de nom de fichiers sur le serveur dans la soirée du 15. Les informations de prévention des catastrophes sont actuellement hors service, et les autorités enquêtent sur l'étendue de l'infection et la possibilité d'une fuite de données.",
+        "description": "",
+        "title": "ランサムウェア感染の疑い 防災情報システムなど停止 情報漏えいの有無を確認中 香川・さぬき市 (2026年12月17日掲載) - ライブドアニュース",
+        "url": "https://news.livedoor.com/topics/detail/33083465/",
+        "added": "2026-12-17"
+    },
+    {
+        "date": "2026-12-15",
         "victim": "Asnières-sur-Seine",
         "domain": "asnieressurseine.fr",
         "country": "FRA",
