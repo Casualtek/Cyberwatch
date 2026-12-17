@@ -20874,6 +20874,17 @@
                 "date": "2026-07-26",
                 "type": "claimed",
                 "group": "ExfilSquad"
+            },
+            {
+                "date": "2026-12-16",
+                "type": "discovered",
+                "summary": "Allstate a confirmé auprès de la SEC que la panne de ses systèmes aux États-Unis a été causée par des cyberattaques, qu'elle pense avoir été menées avec l'aide de l'intelligence artificielle. Bien que l'entreprise affirme que l'incident n'aura pas d'impact matériel sur sa situation financière, les systèmes ont été mis hors service. Les activités suspectes ont été identifiées le 18 novembre 2026, et la panne est devenue publique juste avant Thanksgiving. L'entreprise propose une aide financière allant jusqu'à 15 000 dollars par agent pour compenser les pertes opérationnelles, mais d'autres acteurs du secteur, comme Athene et MetLife, ont également signalé des incidents de sécurité similaires.",
+                "title": "Allstate admite ataque cibernético com IA",
+                "url": "https://www.ativovirtual.com.br/avnews/artigos/allstate-admite-ataque-cibernetico-com-ia"
+            },
+            {
+                "date": "2026-11-18",
+                "type": "reported"
             }
         ]
     },
@@ -67556,6 +67567,17 @@
                 "date": "2023-06-16",
                 "type": "claimed",
                 "group": "clop"
+            },
+            {
+                "date": "2026-12-16",
+                "type": "discovered",
+                "summary": "Cegedim a confirmé avoir subi une cyberattaque ciblant un outil d'assistance informatique basé sur Ivanti, entraînant une exfiltration de données. L'incident a été détecté le samedi 12 décembre et le système a été isolé. Le groupe de pirates, ScarlettGroup, revendique l'attaque et annonce l'exfiltration de 84 Go de données contenant potentiellement des dossiers de patients, des coordonnées de professionnels de santé, des factures et des RIB. Les pirates menacent de publier ces fichiers à partir du 18 décembre. Cegedim assure que ses logiciels métiers ne sont pas affectés, mais ne précise pas le nombre de clients ou le volume exact des données.",
+                "title": "Cyberattaque chez Cegedim : ce que le groupe a confirmé",
+                "url": "https://business-times.fr/cyberattaque-cegedim-outil-assistance-ivanti-donnees/"
+            },
+            {
+                "date": "2026-12-12",
+                "type": "reported"
             }
         ]
     },
@@ -222318,6 +222340,17 @@
                 "date": "2024-12-30",
                 "type": "claimed",
                 "group": "ransomhub"
+            },
+            {
+                "date": "2026-12-16",
+                "type": "discovered",
+                "summary": "MetLife a confirmé que des cybercriminels ont volé des données de clients particuliers aux États-Unis lors d'une cyberattaque survenue le 18 novembre. Les informations exposées concernent le portail de bénéfices de groupe utilisé par les clients américains pour gérer leurs assurances santé et dentaires. L'entreprise a déclaré que cet incident n'a pas affecté sa capacité à fournir des prestations, mais n'a pas précisé la nature des données compromises ni le nombre de personnes à notifier.",
+                "title": "MetLife confirma vazamento em ataque cibernético",
+                "url": "https://www.ativovirtual.com.br/avnews/artigos/metlife-confirma-vazamento-em-ataque-cibernetico"
+            },
+            {
+                "date": "2026-11-18",
+                "type": "reported"
             }
         ]
     },
@@ -246650,6 +246683,17 @@
                 "date": "2026-06-15",
                 "type": "claimed",
                 "group": "nova"
+            },
+            {
+                "date": "2026-12-16",
+                "type": "discovered",
+                "summary": "Plusieurs incidents de cybersécurité ont frappé des agences gouvernementales en Nouvelle-Galles du Sud (NSW), Australie. Un système utilisé pour former le personnel pénitentiaire et gérer les visites a été piraté, bien qu'aucune donnée d'identification de personnel, de visiteurs ou de victimes n'ait été accédée. Parallèlement, la police de NSW a dû mettre hors ligne plus d'une douzaine de services en ligne sensibles suite à une cyberattaque. Une vulnérabilité dans le logiciel serveur Microsoft, utilisé par un produit Salesforce, a été identifiée comme la cause de certaines brèches.",
+                "title": "NSW jail system hacked as key vulnerabilities identified",
+                "url": "https://www.theage.com.au/national/nsw/nsw-police-shut-down-sex-assault-firearm-portals-amid-cyberattacks-20261216-p61mv5.html"
+            },
+            {
+                "date": "2026-12-16",
+                "type": "reported"
             }
         ]
     },
@@ -297956,6 +298000,18 @@
                 "date": "2026-02-16",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "schmieding.com",
+        "domain": "schmieding.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-02",
+                "type": "assessed",
+                "group": "safepay"
             }
         ]
     },
