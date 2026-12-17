@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Gesbac",
+        "domain": "gesbac.fr",
+        "country": "FRA",
+        "summary": "Le prestataire Gesbac, qui héberge le logiciel de gestion de la collecte des déchets pour Dieppe-Maritime (Seine-Maritime), a été victime d'une cyberattaque les 10 et 11 décembre 2026. Bien qu'aucune extraction de données personnelles n'ait été confirmée par Gesbac, il est possible que des informations telles que nom, prénom, adresse postale, numéro de téléphone, adresse électronique et données de collecte aient été consultées ou copiées. Dieppe-Maritime a saisi la CNIL et recommande aux usagers de se méfier des tentatives de hameçonnage.",
+        "description": "",
+        "title": "Dieppe-Maritime : après une cyberattaque, des données d’usagers exposées",
+        "url": "https://actu.fr/normandie/dieppe_76217/dieppe-maritime-apres-une-cyberattaque-des-donnees-dusagers-exposees_65192394.html",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-11-23",
         "victim": "TIS Co., Ltd.",
         "domain": "techinspirit.co.kr",
