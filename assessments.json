@@ -1,5 +1,12 @@
 [
   {
+    "victim": "schmieding.com",
+    "domain": "schmieding.com",
+    "country": "US",
+    "date": "2026-12-02",
+    "group": "safepay"
+  },
+  {
     "victim": "Hubbard Supply",
     "domain": "hubbardsupply.com",
     "country": "US",
@@ -268,7 +275,7 @@
   {
     "victim": "centratamagroup.com",
     "domain": "centratamagroup.com",
-    "country": "ID",
+    "country": "BR",
     "date": "2026-10-26",
     "group": "lockbit5"
   },
@@ -3871,7 +3878,7 @@
     "group": "lockbit5"
   },
   {
-    "victim": "saude.mt.gov.br",
+    "victim": "Secretaria de Estado de Saúde",
     "domain": "saude.mt.gov.br",
     "country": "BR",
     "date": "2026-03-19",
