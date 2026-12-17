@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Wonju Comprehensive Welfare Center for People with Disabilities",
+        "domain": "wjrehab.or.kr",
+        "country": "KOR",
+        "summary": "Le Centre de Bien-être Complet de Wonju pour les Personnes Handicapées a signalé avoir été infecté par un rançongiciel (ransomware) sur son serveur le 13 décembre. Le centre est actuellement en train de restaurer ses systèmes informatiques et d'évaluer les dégâts. Bien qu'aucune fuite de données personnelles n'ait été confirmée à ce jour, la possibilité d'une telle fuite n'est pas écartée.",
+        "description": "",
+        "title": "Wonju disability center hit by ransomware",
+        "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029173",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-11-29",
         "victim": "Mercor",
         "domain": "mercor.com",
