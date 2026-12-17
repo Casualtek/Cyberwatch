@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "PSG Financial Services",
+        "domain": "psg.co.za",
+        "country": "ZAF",
+        "summary": "La société d'investissement PSG a mis son site web hors ligne pour enquêter sur un incident de cybersécurité. L'entreprise a indiqué avoir détecté une activité inhabituelle et prévoit que la fermeture durera environ 48 heures. Cet incident survient peu de temps après une cyberattaque majeure contre EasyEquities et après que Pick n Pay ait également suspendu son application et son site web suite à une activité suspecte.",
+        "description": "",
+        "title": "PSG latest to report cyber attack",
+        "url": "https://www.enca.com/business/psg-latest-report-cyber-attack",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-11",
         "victim": "Terre des hommes (Tdh)",
         "domain": "tdh.org",
