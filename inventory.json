@@ -10688,6 +10688,18 @@
         ]
     },
     {
+        "victim": "Acondistec",
+        "domain": "acondistec.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-06",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "Acorn",
         "domain": "acornpropertygroup.co.uk",
         "country": "UK",
@@ -22904,6 +22916,18 @@
                 "date": "2023-11-08",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Amber Management Ltd",
+        "domain": "amberman.co.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -36151,6 +36175,18 @@
         ]
     },
     {
+        "victim": "Autohaus Arnold",
+        "domain": "autohaus-arnold.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "payload"
+            }
+        ]
+    },
+    {
         "victim": "Autohaus Ebert GmbH",
         "domain": "autohaus-ebert.de",
         "country": "",
@@ -38036,6 +38072,18 @@
                 "date": "2026-09-11",
                 "type": "claimed",
                 "group": "rhysida"
+            }
+        ]
+    },
+    {
+        "victim": "AXE - EXPERTS",
+        "domain": "axe-experts.com",
+        "country": "FR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -45658,6 +45706,18 @@
         ]
     },
     {
+        "victim": "Benesch Law",
+        "domain": "beneschlaw.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "SilentRansomGroup"
+            }
+        ]
+    },
+    {
         "victim": "Benetton Group",
         "domain": "benettongroup.com",
         "country": "IT",
@@ -53045,6 +53105,18 @@
         ]
     },
     {
+        "victim": "BOSH Engineering Private Limited",
+        "domain": "bosh.sg",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "boslogistics.eu",
         "domain": "boslogistics.eu",
         "country": "NL",
@@ -54377,6 +54449,18 @@
                 "date": "2025-03-27",
                 "type": "claimed",
                 "group": "ransomhub"
+            }
+        ]
+    },
+    {
+        "victim": "Brauco",
+        "domain": "brauco.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "payload"
             }
         ]
     },
@@ -59298,6 +59382,18 @@
             {
                 "date": "2025-04-11",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "by.zivor.co.il",
+        "domain": "by.zivor.co.il",
+        "country": "IL",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "safepay"
             }
         ]
     },
@@ -72657,6 +72753,18 @@
                 "date": "2024-08-17",
                 "type": "assessed",
                 "group": "cicada3301"
+            }
+        ]
+    },
+    {
+        "victim": "Christie Digital Systems",
+        "domain": "christiedigital.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
             }
         ]
     },
@@ -92942,6 +93050,18 @@
         ]
     },
     {
+        "victim": "Daeah E&C",
+        "domain": "daeahenc.co.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
+            }
+        ]
+    },
+    {
         "victim": "Design-Aire Engineering, INC",
         "domain": "daengineering.com",
         "country": "US",
@@ -92962,6 +93082,18 @@
                 "date": "2024-07-02",
                 "type": "claimed",
                 "group": "ransomhub"
+            }
+        ]
+    },
+    {
+        "victim": "DAEWON Chemical",
+        "domain": "daewon21.co.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
             }
         ]
     },
@@ -115277,6 +115409,18 @@
         ]
     },
     {
+        "victim": "Hyundai E&C",
+        "domain": "en.hdec.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
+            }
+        ]
+    },
+    {
         "victim": "HyVision System. Inc",
         "domain": "en.hyvision.co.kr",
         "country": "KR",
@@ -136856,6 +137000,18 @@
         ]
     },
     {
+        "victim": "Gandol Doors",
+        "domain": "gandol.com",
+        "country": "TR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "Greene Acres Nursing Home",
         "domain": "ganh.org",
         "country": "US",
@@ -140559,6 +140715,18 @@
                 "date": "2026-06-03",
                 "type": "claimed",
                 "group": "spacebears"
+            }
+        ]
+    },
+    {
+        "victim": "Gestimed",
+        "domain": "gestimed.net",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "nightspire"
             }
         ]
     },
@@ -159892,6 +160060,18 @@
         ]
     },
     {
+        "victim": "Higginbotham",
+        "domain": "higginbotham.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "N0n"
+            }
+        ]
+    },
+    {
         "victim": "Higham Lane School",
         "domain": "highamlaneschool.co.uk",
         "country": "GB",
@@ -171342,6 +171522,18 @@
         ]
     },
     {
+        "victim": "IMD Group",
+        "domain": "imdgroup.it",
+        "country": "IT",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "nightspire"
+            }
+        ]
+    },
+    {
         "victim": "Imedexsa",
         "domain": "imedexsa.es",
         "country": "ES",
@@ -173428,6 +173620,18 @@
                 "date": "2025-06-12",
                 "type": "claimed",
                 "group": "apos"
+            }
+        ]
+    },
+    {
+        "victim": "Infutor Data Solutions",
+        "domain": "infutor.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "N0n"
             }
         ]
     },
@@ -183148,6 +183352,18 @@
         ]
     },
     {
+        "victim": "J. J. Louro Pereira",
+        "domain": "jjlouro.pt",
+        "country": "PT",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "J&J Network Engineering",
         "domain": "jjnetwork.com.hk",
         "country": "HK",
@@ -186510,6 +186726,18 @@
                 "date": "2024-08-23",
                 "type": "assessed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "Kahler Automation",
+        "domain": "kahlerautomation.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "anubis"
             }
         ]
     },
@@ -197979,6 +198207,18 @@
             {
                 "date": "2024-10-29",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Lampenwelt GmbH",
+        "domain": "lampenwelt.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "N0n"
             }
         ]
     },
@@ -210416,6 +210656,18 @@
         ]
     },
     {
+        "victim": "maersk",
+        "domain": "maersk.com",
+        "country": "DK",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "Whitearmor"
+            }
+        ]
+    },
+    {
         "victim": "MAFATE BUSINESS ENTERPRISE",
         "domain": "mafate.co.za",
         "country": "ZA",
@@ -220598,6 +220850,18 @@
         ]
     },
     {
+        "victim": "Meller Group",
+        "domain": "mellergroup.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "nightspire"
+            }
+        ]
+    },
+    {
         "victim": "melody.com.tr",
         "domain": "melody.com.tr",
         "country": "TR",
@@ -221204,6 +221468,17 @@
                 "date": "2026-05-31",
                 "type": "claimed",
                 "group": "lapsus$"
+            },
+            {
+                "date": "2026-12-17",
+                "type": "discovered",
+                "summary": "Anthropic a suspendu sa collaboration avec la startup de données Mercor suite à une cyberattaque qui a touché cette dernière. La startup fournit des données utilisées pour entraîner les modèles d'IA d'Anthropic. Anthropic n'a pas encore confirmé de preuves que ses modèles ou données clients aient été affectés.",
+                "title": "Anthropic suspende colaboração com startup de dados de IA Mercor após ataque cibernético, diz Forbes",
+                "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S04J:0/"
+            },
+            {
+                "date": "2026-11-29",
+                "type": "reported"
             }
         ]
     },
@@ -248254,6 +248529,18 @@
         ]
     },
     {
+        "victim": "Oak Green School",
+        "domain": "oakgreen.bucks.sch.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "oakgrovetech",
         "domain": "oakgrovetech.com",
         "country": "US",
@@ -261203,6 +261490,18 @@
             {
                 "date": "2023-03-18",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Pekin Insurance",
+        "domain": "pekininsurance.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
             }
         ]
     },
@@ -289861,6 +290160,18 @@
         ]
     },
     {
+        "victim": "Roxfarma",
+        "domain": "roxfarma.com",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
+            }
+        ]
+    },
+    {
         "victim": "Roxiticus Golf Club",
         "domain": "roxiticus.com",
         "country": "US",
@@ -298352,6 +298663,18 @@
                 "date": "2026-08-01",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "Schroers Ingenieure",
+        "domain": "schroers-ingenieure.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "payload"
             }
         ]
     },
@@ -307493,6 +307816,18 @@
                 "date": "2026-10-08",
                 "type": "claimed",
                 "group": "Eclipse"
+            }
+        ]
+    },
+    {
+        "victim": "Simply UK",
+        "domain": "simplyuk.co",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -318192,9 +318527,9 @@
         ]
     },
     {
-        "victim": "Staples",
+        "victim": "Staples, Inc. / SBD Inc.",
         "domain": "staples.com",
-        "country": "",
+        "country": "US",
         "timeline": [
             {
                 "date": "2023-12-09",
@@ -318205,6 +318540,11 @@
                 "date": "2026-03-11",
                 "type": "claimed",
                 "group": "coinbasecartel"
+            },
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "N0n"
             },
             {
                 "date": "2023-11-27",
@@ -320615,6 +320955,18 @@
                 "date": "2024-02-28",
                 "type": "claimed",
                 "group": "medusa"
+            }
+        ]
+    },
+    {
+        "victim": "Otto Stops",
+        "domain": "stops.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "payload"
             }
         ]
     },
@@ -338041,6 +338393,29 @@
         ]
     },
     {
+        "victim": "Tribunal de Justica do Estado de Minas Gerais",
+        "domain": "tjmg.jus.br",
+        "country": "BR",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "rhysida"
+            },
+            {
+                "date": "2026-11-16",
+                "type": "discovered",
+                "summary": "Le Tribunal de Justiça de Minas Gerais (TJMG) a confirmé une fuite de données suite à un incident de cybersécurité identifié récemment. Bien que des fichiers aient été divulgués, le TJMG assure que l'intégrité de ses systèmes judiciaires et administratifs est préservée. Les personnes potentiellement affectées sont contactées individuellement pour recevoir des conseils de sécurité. Le tribunal a également informé l'ANPD et les autorités policières pour permettre l'enquête.",
+                "title": "TJMG: Vazamento de dados após ataque cibernético é investigado | G1",
+                "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/15/tjmg-apura-vazamento-de-arquivos-apos-ataque-cibernetico.ghtml"
+            },
+            {
+                "date": "2026-11-15",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "Tulare Western High School",
         "domain": "tjuhsd.org",
         "country": "US",
@@ -342484,6 +342859,18 @@
                 "date": "2026-06-08",
                 "type": "claimed",
                 "group": "thegentlemen"
+            }
+        ]
+    },
+    {
+        "victim": "Treuhand & Immobilien Abt AG",
+        "domain": "treuhand-immobilien-abt.ch",
+        "country": "CH",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "rhysida"
             }
         ]
     },
@@ -352008,6 +352395,18 @@
                 "date": "2024-10-11",
                 "type": "claimed",
                 "group": "hunters"
+            }
+        ]
+    },
+    {
+        "victim": "Proterial America, Ltd.",
+        "domain": "us.proterial.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
             }
         ]
     },
@@ -369865,7 +370264,7 @@
         ]
     },
     {
-        "victim": "WOOSHIN SAFETY SYSTEMS CO LTD",
+        "victim": "Wooshin Systems",
         "domain": "wooshinsys.co.kr",
         "country": "KR",
         "timeline": [
@@ -369873,6 +370272,11 @@
                 "date": "2026-10-03",
                 "type": "claimed",
                 "group": "thegentlemen"
+            },
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "metaencryptor"
             }
         ]
     },
@@ -371812,6 +372216,18 @@
                 "date": "2026-11-06",
                 "type": "claimed",
                 "group": "genesis"
+            }
+        ]
+    },
+    {
+        "victim": "XK net SA de CV",
+        "domain": "xknet.mx",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
