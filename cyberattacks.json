@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Aena",
+        "domain": "aena.es",
+        "country": "ESP",
+        "summary": "Aena, gestionnaire de 46 aéroports en Espagne, a détecté une faille de sécurité dans ses données le lundi 14 décembre, suite à un accès non autorisé par un agent externe, entraînant une fuite d'informations stockées dans des référentiels documentaires. Bien que les opérations des terminaux aériens en Espagne n'aient pas été affectées, l'entreprise a notifié l'incident aux autorités compétentes (dont la Police Nationale et l'AEPD) et a activé des mesures de confinement. Les enquêtes sont en cours pour déterminer l'étendue exacte de la violation et les données compromises.",
+        "description": "",
+        "title": "Red de aeropuertos de España emitió alerta tras sufrir ciberataque: gestor se pronunció y confirmó que hubo 'filtración de información'; esto se sabe",
+        "url": "https://www.eltiempo.com/mundo/europa/red-de-aeropuertos-de-espana-emitio-alerta-tras-sufrir-ciberataque-gestor-se-pronuncio-y-confirmo-que-hubo-filtracion-de-informacion-esto-se-sabe-3609863",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Wonju Comprehensive Welfare Center for People with Disabilities",
         "domain": "wjrehab.or.kr",
