@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-23",
+        "victim": "TIS Co., Ltd.",
+        "domain": "techinspirit.co.kr",
+        "country": "KOR",
+        "summary": "La filiale de Pamtek, TIS Co., Ltd., a été victime d'une cyberattaque par rançongiciel sur son serveur de système d'exploitation, soulevant la possibilité d'une fuite de données personnelles d'anciens employés. L'attaque a été détectée le 23 novembre, et la société a informé les parties prenantes de cette possibilité de fuite de données le 25 du même mois. Les informations potentiellement compromises incluent le nom, le numéro d'employé, le numéro de sécurité sociale, l'adresse, le numéro de téléphone portable et l'e-mail des anciens employés. Bien qu'aucune fuite réelle n'ait été confirmée à ce jour, TIS a pris des mesures immédiates pour bloquer l'accès des attaquants et renforcer la sécurité, et a signalé l'incident aux autorités compétentes.",
+        "description": "",
+        "title": "팸텍 자회사 티아이에스, 랜섬웨어 공격···과거 임직원 유출 가능성 - 내외경제TV",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029228",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-15",
         "victim": "Ville de Sanuki",
         "domain": "sanuki.kagawa.jp",
