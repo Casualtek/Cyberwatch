@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-11",
+        "victim": "Call Waves Solutions Finland",
+        "domain": "callwaves.fi",
+        "country": "FIN",
+        "summary": "Plusieurs entreprises énergétiques finlandaises (Helen, Oulun Energia, Keravan Energia et PKS Sähkönsiirto) ont été affectées par une violation de données ciblant un sous-traitant de services clients externalisés, Call Waves Solutions Finland. Helen indique que les coordonnées de ses clients pourraient avoir été divulguées, concernant des interactions par téléphone ou e-mail en 2025 et 2026. L'incident a eu lieu le vendredi 11 décembre. Les autres entreprises n'ont pas confirmé de risque pour les données de leurs clients, et VSP, la société mère, a indiqué que les services ont été majoritairement rétablis.",
+        "description": "",
+        "title": "Suomalaisten energiayhtiöiden käyttämä alihankkija joutui tietomurron kohteeksi",
+        "url": "https://yle.fi/a/74-20262697",
+        "added": "2026-12-17"
+    },
+    {
         "date": "2026-12-14",
         "victim": "CineStar Cinema",
         "domain": "cinestarmultiplex.in",
