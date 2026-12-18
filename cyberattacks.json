@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Missoula County Public Schools (MCPS)",
+        "domain": "mcpsmt.org",
+        "country": "USA",
+        "summary": "Les écoles publiques du comté de Missoula (MCPS) gèrent un incident de cybersécurité qui a affecté les systèmes à l'échelle du district depuis le 9 décembre. L'incident a principalement impacté les appareils du personnel enseignant, qui sont temporairement mis hors service. Cependant, l'enseignement en classe se poursuit normalement et aucun équipement étudiant n'a été affecté. Les autorités ont précisé que cet incident est distinct d'une fuite de données survenue en octobre impliquant un logiciel éducatif tiers.",
+        "description": "",
+        "title": "MCPS working to resolve isolated cybersecurity incident",
+        "url": "https://www.kpax.com/news/missoula-county/mcps-working-to-resolve-isolated-cybersecurity-incident?ref=dysruptionhub.com",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-17",
         "victim": "AdminVPS",
         "domain": "AdminVPS.ru",
