@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-17",
+        "victim": "Simpology",
+        "domain": "simpology.com.au",
+        "country": "AUS",
+        "summary": "Simpology a suspendu l'accès à sa plateforme d'origination de prêts suite à la détection d'un accès non autorisé à une partie de ses systèmes. L'incident a été identifié le 17 décembre 2026, et l'enquête est toujours en cours. Simpology affirme n'avoir détecté aucune exfiltration de données. Plusieurs prêteurs importants sont potentiellement affectés par cette suspension, notamment AMP Bank, Athena et Granite Home Loans.",
+        "description": "",
+        "title": "Major loan platform used by brokers taken down in cyber incident",
+        "url": "https://www.mpamag.com/au/news/general/major-loan-platform-used-by-brokers-taken-down-in-cyber-incident/601568",
+        "added": "2026-12-18"
+    },
+    {
+        "date": "2026-12-17",
         "victim": "Feversocial Ltd.",
         "domain": "feversocial.com",
         "country": "HKG",
