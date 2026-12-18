@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "Feversocial Ltd.",
+        "domain": "feversocial.com",
+        "country": "HKG",
+        "summary": "Le 17 décembre 2026, Hotai Motor Co., Ltd. a été informée par son prestataire, Feversocial Ltd., qu'une vulnérabilité sur la plateforme d'un événement marketing avait été exploitée. L'incident a permis l'accès potentiel aux données d'environ 3 117 participants, incluant leurs noms, numéros de téléphone et plaques d'immatriculation. L'entreprise précise qu'aucune adresse ni information de paiement n'a été compromise, et que ses propres systèmes internes n'ont pas été affectés. Le prestataire a corrigé la faille et renforcé sa surveillance, et l'entreprise prévoit d'informer les personnes concernées par SMS.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=175003&spoke_date=20261217&co_id=2207",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Police Suédoise",
         "domain": "polisen.se",
