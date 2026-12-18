@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-03",
+        "victim": "Énergir",
+        "domain": "energir.com",
+        "country": "CAN",
+        "summary": "Énergir, une société de distribution de gaz naturel au Québec, a annoncé avoir été affectée par un incident de cybersécurité survenu début décembre. Environ 100 000 de ses clients ont été impactés par cette cyberattaque.",
+        "description": "",
+        "title": "About 100,000 Énergir customers affected by cyberattack",
+        "url": "https://www.ctvnews.ca/montreal/article/about-100000-energir-customers-affected-by-cyberattack/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-17",
         "victim": "Simpology",
         "domain": "simpology.com.au",
