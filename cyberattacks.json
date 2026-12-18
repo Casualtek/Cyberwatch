@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-18",
+        "victim": "Happe",
+        "domain": "happe.de",
+        "country": "DEU",
+        "summary": "Le groupe d'entreprises Happe, basé à Rheda, a été victime d'une cyberattaque le 18 novembre. Les attaquants ont chiffré les systèmes informatiques centraux et ont tenté d'extorquer de l'argent. L'entreprise est en train de reconstruire son infrastructure informatique avec des mesures de sécurité renforcées. Il reste à déterminer si des données clients ont été exfiltrées, et la police enquête sur l'incident.",
+        "description": "",
+        "title": "Cyberangriff auf Happe in Rheda legt IT-Systeme lahm",
+        "url": "https://www.die-glocke.de/kreis-guetersloh/rheda-wiedenbrueck/artikel/cyberangriff-auf-happe-in-rheda-legt-it-systeme-lahm-1797504489",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-16",
         "victim": "Moraine",
         "domain": "moraine.oh.us",
