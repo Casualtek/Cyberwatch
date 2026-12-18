@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Orange County Fire Authority",
+        "domain": "ocfa.org",
+        "country": "USA",
+        "summary": "L'Autorité des pompiers du comté d'Orange en Californie a dû remplacer son site web suite à une cyberattaque. L'activité suspecte a été détectée le 8 décembre, et l'autorité a confirmé l'incident le 17 décembre. Les services d'urgence, y compris le dispatch 911, n'ont pas été affectés, et aucune information personnelle n'a été compromise. Une enquête est en cours avec le Centre d'évaluation de renseignement du comté d'Orange.",
+        "description": "",
+        "title": "Cyberattack disrupts California’s Orange County Fire Authority website",
+        "url": "https://dysruptionhub.com/orange-county-fire-authority-cyberattack/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Staatsschutz (Services de sécurité nationaux)",
         "domain": "dsn.gv.at",
