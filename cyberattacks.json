@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "Agencia Tributaria (AEAT)",
+        "domain": "agenciatributaria.gob.es",
+        "country": "ESP",
+        "summary": "L'Agence Tributaire espagnole (AEAT) a subi, entre le 4 et le 9 décembre, des « requêtes massives non autorisées » sur son site web. Des attaquants ont utilisé des certificats électroniques volés pour exploiter un système d'aide à la déclaration, leur permettant d'associer des noms et prénoms à des numéros d'identification fiscale (NIF). L'administration précise que les données sensibles, telles que les déclarations fiscales, les comptes bancaires ou les mots de passe, n'ont pas été compromise.",
+        "description": "",
+        "title": "'Hackeo' a la Agencia Tributaria: Hacienda confirma el robo de datos de contribuyentes",
+        "url": "https://www.expansion.com/fiscal/2026/12/17/agencia-tributaria-sufrio-ciberataque-principios-diciembre.html",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-13",
         "victim": "MRI Software (CTM eContracts)",
         "domain": "mrisoftware.com",
