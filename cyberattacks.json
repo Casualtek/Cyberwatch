@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-30",
+        "victim": "Gouvernement de la Nouvelle-Écosse, Nova Scotia Health, IWK",
+        "domain": "novascotia.ca",
+        "country": "CAN",
+        "summary": "Un incident de cybersécurité a affecté 17 007 fichiers gouvernementaux, de Nova Scotia Health et de l'IWK. L'accès aux données a eu lieu le 30 novembre suite à une erreur humaine et une ingénierie sociale, où un employé a cliqué sur un lien envoyé par une personne se faisant passer pour un support informatique. Les autorités ont confirmé que les fichiers gouvernementaux prélevés ne contenaient pas d'informations personnelles, mais des documents opérationnels. Nova Scotia Health affirme que ses systèmes cliniques n'ont pas été compromis. Bien qu'un groupe de ransomware ait prétendu détenir des informations de santé d'un million de patients, cette affirmation n'a pas été vérifiée. L'incident a été contenu, et aucune perturbation de service n'a été signalée.",
+        "description": "",
+        "title": "Province says 17,007 files taken in cyber incident involving Nova Scotia Health",
+        "url": "https://haligonia.ca/province-17007-files-taken-cyber-incident-nova-scotia-health-325488/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-16",
         "victim": "Blue Cross Insurance",
         "domain": "bluecross.com.hk",
