@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-10-15",
+        "victim": "Technische Universiteit Delft",
+        "domain": "tudelft.nl",
+        "country": "NLD",
+        "summary": "La Technische Universiteit Delft a été piratée en octobre. Des données de recherche ont été volées, et il est suspecté que l'attaquant agissait pour le compte d'un État étranger. L'université n'a rendu cette information publique que récemment pour des raisons de sécurité.",
+        "description": "",
+        "title": "Hackers stelen onderzoeksdata TU Delft, vermoedelijk in opdracht van een land",
+        "url": "https://www.stadindex.nl/delft/3647529-hackers-van-ander-land-maakten-onderzoeksgegevens-tu-delft-buit",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-14",
         "victim": "Solidaris Brabant",
         "domain": "solidaris-brabant.be",
