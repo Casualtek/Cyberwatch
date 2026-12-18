@@ -12056,6 +12056,18 @@
         ]
     },
     {
+        "victim": "ADG Blatt",
+        "domain": "adgblatt.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Barracuda"
+            }
+        ]
+    },
+    {
         "victim": "ADH Health Products Inc",
         "domain": "adhhealth.com",
         "country": "",
@@ -14860,6 +14872,17 @@
                 "date": "2025-10-15",
                 "type": "claimed",
                 "group": "qilin"
+            },
+            {
+                "date": "2026-12-18",
+                "type": "discovered",
+                "summary": "L'Agence Tributaire espagnole (AEAT) a subi, entre le 4 et le 9 décembre, des « requêtes massives non autorisées » sur son site web. Des attaquants ont utilisé des certificats électroniques volés pour exploiter un système d'aide à la déclaration, leur permettant d'associer des noms et prénoms à des numéros d'identification fiscale (NIF). L'administration précise que les données sensibles, telles que les déclarations fiscales, les comptes bancaires ou les mots de passe, n'ont pas été compromise.",
+                "title": "'Hackeo' a la Agencia Tributaria: Hacienda confirma el robo de datos de contribuyentes",
+                "url": "https://www.expansion.com/fiscal/2026/12/17/agencia-tributaria-sufrio-ciberataque-principios-diciembre.html"
+            },
+            {
+                "date": "2026-12-09",
+                "type": "reported"
             }
         ]
     },
@@ -52262,6 +52285,18 @@
         ]
     },
     {
+        "victim": "www.bogard.com.mx",
+        "domain": "bogard.com.mx",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "incransom"
+            }
+        ]
+    },
+    {
         "victim": "Bogin, Munns & Munns",
         "domain": "boginmunns.com",
         "country": "US",
@@ -53678,6 +53713,18 @@
                 "date": "2023-12-07",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "bpcm.com",
+        "domain": "bpcm.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -61049,6 +61096,18 @@
                 "date": "2025-03-29",
                 "type": "assessed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "Calmont Wire & Cable",
+        "domain": "calmont.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-06",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -72622,6 +72681,18 @@
         ]
     },
     {
+        "victim": "Chonlatee",
+        "domain": "chonlatee.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Deadlock"
+            }
+        ]
+    },
+    {
         "victim": "Passaic County",
         "domain": "choosenj.com",
         "country": "US",
@@ -76777,6 +76848,18 @@
                 "date": "2026-10-21",
                 "type": "claimed",
                 "group": "BrainCipher"
+            }
+        ]
+    },
+    {
+        "victim": "Clínica La Sagrada Familia (Colombia)",
+        "domain": "clinicasagradafamilia.net",
+        "country": "CO",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Whitearmor"
             }
         ]
     },
@@ -85112,6 +85195,18 @@
                 "date": "2026-01-30",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "Coopebis",
+        "domain": "coopebis.coop",
+        "country": "CR",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Deadlock"
             }
         ]
     },
@@ -127381,6 +127476,18 @@
         ]
     },
     {
+        "victim": "Fidex",
+        "domain": "fidex.com.mx",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Deadlock"
+            }
+        ]
+    },
+    {
         "victim": "Fiduagraria",
         "domain": "fiduagraria.com.co",
         "country": "CO",
@@ -142695,7 +142802,7 @@
         ]
     },
     {
-        "victim": "PART2 Global AirFreight International",
+        "victim": "globalair.com.sg",
         "domain": "globalair.com.sg",
         "country": "SG",
         "timeline": [
@@ -142706,6 +142813,11 @@
             },
             {
                 "date": "2026-10-17",
+                "type": "claimed",
+                "group": "Eclipse"
+            },
+            {
+                "date": "2026-11-08",
                 "type": "claimed",
                 "group": "Eclipse"
             }
@@ -150212,6 +150324,11 @@
         "domain": "grupotelles.com",
         "country": "BR",
         "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "lockbit5"
+            },
             {
                 "date": "2026-11-03",
                 "type": "assessed",
@@ -186597,6 +186714,18 @@
             {
                 "date": "2023-11-06",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Kadick",
+        "domain": "kadickintegrated.com",
+        "country": "NG",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Deadlock"
             }
         ]
     },
@@ -245324,6 +245453,18 @@
         ]
     },
     {
+        "victim": "NoseTea",
+        "domain": "nosetea.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Deadlock"
+            }
+        ]
+    },
+    {
         "victim": "n****e.com",
         "domain": "nosite.com",
         "country": "",
@@ -277038,6 +277179,18 @@
                 "date": "2025-02-19",
                 "type": "assessed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "q-technicians.be",
+        "domain": "q-technicians.be",
+        "country": "BE",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "incransom"
             }
         ]
     },
@@ -318836,6 +318989,11 @@
         "country": "TH",
         "timeline": [
             {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "lockbit5"
+            },
+            {
                 "date": "2026-10-28",
                 "type": "assessed",
                 "group": "lockbit5"
@@ -323571,6 +323729,11 @@
         "domain": "sunclinicallaboratories.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "lockbit5"
+            },
             {
                 "date": "2026-10-31",
                 "type": "assessed",
@@ -343570,12 +343733,17 @@
         ]
     },
     {
-        "victim": "Trinity Custom Homes",
+        "victim": "Trinity Custom Homes - USA",
         "domain": "trinitycustom.com",
         "country": "US",
         "timeline": [
             {
                 "date": "2026-10-24",
+                "type": "claimed",
+                "group": "Deadlock"
+            },
+            {
+                "date": "2026-11-08",
                 "type": "claimed",
                 "group": "Deadlock"
             }
@@ -372957,6 +373125,11 @@
         "domain": "yatra.com",
         "country": "IN",
         "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "lockbit5"
+            },
             {
                 "date": "2026-10-31",
                 "type": "assessed",
