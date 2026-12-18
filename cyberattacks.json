@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Police Suédoise",
+        "domain": "polisen.se",
+        "country": "SWE",
+        "summary": "Un fournisseur de systèmes de la police suédoise a été victime d'une cyberattaque présumée par ransomware. La vulnérabilité a été découverte dans le système gérant le registre national des chasseurs recherchés. Bien qu'il n'y ait pas de preuve actuelle de vol de données, la police a signalé l'incident à l'autorité de protection des données (IMY) par précaution, car des fichiers chiffrés ont été trouvés lors de la correction de la faille.",
+        "description": "",
+        "title": "Misstänkt ransomwareattack hos en av polisens systemleverantörer | Polisen",
+        "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/december/misstankt-ransomwareattack-hos-en-av-polisens-systemleverantorer/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-10-15",
         "victim": "Technische Universiteit Delft",
         "domain": "tudelft.nl",
