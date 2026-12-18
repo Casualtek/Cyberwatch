@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "Aleno (Système de réservation)",
+        "domain": "aleno.me",
+        "country": "CHE",
+        "summary": "Le système de réservation en ligne suisse Aleno a été victime d'une cyberattaque basée sur l'IA, entraînant une fuite de données. Des cybercriminels exploitent ces informations pour envoyer des messages de phishing frauduleux, se faisant passer pour les restaurants partenaires, afin d'inciter les clients à vérifier leur réservation ou à effectuer un paiement via un lien malveillant. Les données compromises incluent des informations de réservation et des adresses e-mail des clients. Aleno a corrigé la faille de sécurité et informé les autorités compétentes. Les restaurants affectés, notamment en Suisse et en Allemagne, ont alerté leurs clients. Les utilisateurs sont fortement conseillés de ne jamais cliquer sur les liens suspects et de vérifier l'authenticité des communications par téléphone.",
+        "description": "",
+        "title": "Gefährliche Phishing-Welle betrifft Gastrobetriebe und ihre Kunden",
+        "url": "https://www.watson.ch/digital/analyse/877245601-gefaehrliche-phishing-welle-betrifft-schweizer-gastrobetriebe-und-kunden",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-01",
         "victim": "Platonus (Système électronique pour établissements d'enseignement supérieur)",
         "domain": "platonus.kz",
