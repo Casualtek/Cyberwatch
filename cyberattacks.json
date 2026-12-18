@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "Air Campania",
+        "domain": "aircampania.it",
+        "country": "ITA",
+        "summary": "Le système informatique d'Air Campania a été compromis par des pirates informatiques, entraînant une perturbation de la gestion interne pendant plusieurs heures. Les employés de bureau ont été affectés, et des perturbations ont également touché les navetteurs, notamment l'annulation de certaines liaisons dans le bassin de Caserta. L'incident s'est produit entre la nuit dernière et les premières heures de ce matin. Bien que l'urgence soit passée, les techniciens travaillent toujours à rétablir la situation et à sécuriser les systèmes contre de futures vulnérabilités.",
+        "description": "",
+        "title": "Gli hacker bucano il sistema informatico dell’Air Campania: gestione interna in tilt per alcune ore",
+        "url": "https://www.ilmattino.it/avellino/hacker_bucano_sistema_informatico_air_campania-9957817.html",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-11-27",
         "victim": "Leon's Furniture Limited",
         "domain": "leons.ca",
