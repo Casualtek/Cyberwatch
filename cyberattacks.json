@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-17",
+        "victim": "Vorwerk Portugal",
+        "domain": "vorwerk.com",
+        "country": "PRT",
+        "summary": "Vorwerk Portugal a confirmé que des données personnelles de clients et d'agents ont été accédées et copiées illicitement suite à un incident de sécurité informatique. L'accès non autorisé concernerait une application informatique locale au Portugal. Les données potentiellement compromises incluent des noms, adresses, adresses e-mail et numéros de téléphone. La société a désactivé l'application affectée et recommande aux clients de se méfier des communications frauduleuses, de ne pas cliquer sur des liens suspects et de changer leurs mots de passe. L'enquête est en cours.",
+        "description": "",
+        "title": "Empresa responsável pela Bimby alvo de ataque informático em Portugal. Dados de clientes divulgados - 24 Notícias",
+        "url": "https://24noticias.sapo.pt/atualidade/artigos/empresa-responsavel-pela-bimby-alvo-de-ataque-informatico-em-portugal-dados-de-clientes-divulgados",
+        "added": "2026-12-18"
+    },
+    {
+        "date": "2026-12-17",
         "victim": "TAURON Sprzedaż",
         "domain": "tauron.pl",
         "country": "POL",
