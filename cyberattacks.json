@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-14",
+        "victim": "Solidaris Brabant",
+        "domain": "solidaris-brabant.be",
+        "country": "BEL",
+        "summary": "Le fonds de santé socialiste Solidaris Brabant a été victime d'une cyberattaque qui a entraîné le vol de certaines données personnelles des membres. L'incident a été détecté au plus tard le 14 décembre, mais l'organisation n'a pas informé ses clients personnellement avant que cela ne soit révélé par une cliente. Les services en ligne, y compris le portail client 'Mijn e-Mut', ont été mis hors ligne. Solidaris Brabant enquête sur l'ampleur de l'attaque et conseille aux membres de rester vigilants face aux tentatives de phishing et de ne jamais partager de mots de passe ou de codes bancaires.",
+        "description": "",
+        "title": "Cyberaanval treft Solidaris Brabant, gegevens gestolen: klanten na drie dagen nog niet persoonlijk verwittigd",
+        "url": "https://www.hln.be/binnenland/solidaris-brabant-getroffen-door-cyberaanval-klanten-na-drie-dagen-nog-niet-persoonlijk-verwittigd~aa8305f5/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-17",
         "victim": "Grifols",
         "domain": "grifols.com",
