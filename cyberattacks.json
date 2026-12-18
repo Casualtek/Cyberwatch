@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-17",
+        "victim": "AdminVPS",
+        "domain": "AdminVPS.ru",
+        "country": "RUS",
+        "summary": "Le fournisseur d'hébergement russe AdminVPS a été victime d'une cyberattaque qui a entraîné la compromission d'un composant interne gérant l'installation et l'ajout de clés SSH. Suite à cette attaque, le port 22 a été temporairement bloqué. Les développeurs ont précisé que seuls un nombre limité de VPS ont été affectés, sans compromission massive. L'intrusion a été réalisée en exploitant une vulnérabilité dans le module du compte client, permettant à l'attaquant de soumettre des requêtes de substitution de clés SSH. AdminVPS a recommandé à ses utilisateurs de vérifier leurs journaux d'automatisation, de changer tous les mots de passe et de remplacer les clés SSH.",
+        "description": "",
+        "title": "Хостинг-провайдер AdminVPS в России стал жертвой кибератаки",
+        "url": "https://togliatti24.ru/technologies/view/hosting-provajder-adminvps-v-rossii-stal-zertvoj-kiberataki",
+        "added": "2026-12-18"
+    },
+    {
+        "date": "2026-12-17",
         "victim": "Vorwerk Portugal",
         "domain": "vorwerk.com",
         "country": "PRT",
