@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "Grifols",
+        "domain": "grifols.com",
+        "country": "ESP",
+        "summary": "Grifols a identifié un incident de cybersécurité. Suite à la détection, des procédures de réponse ont été activées et une enquête est en cours avec l'aide de spécialistes externes. L'évaluation initiale suggère une exposition limitée des données, sans impact sur des informations sensibles. L'entreprise affirme que ses opérations ne sont pas perturbées et collabore avec les autorités compétentes.",
+        "description": "",
+        "title": "Cybersecurity incident",
+        "url": "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Agencia Tributaria (AEAT)",
         "domain": "agenciatributaria.gob.es",
