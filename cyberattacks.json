@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-01",
+        "victim": "Platonus (Système électronique pour établissements d'enseignement supérieur)",
+        "domain": "platonus.kz",
+        "country": "KAZ",
+        "summary": "Le Ministère de la Science et de l'Enseignement Supérieur n'a pas confirmé de fuite de données personnelles de la part de Platonus, un système électronique utilisé par les universités et collèges. Un accès non autorisé a été enregistré le 1er décembre. L'incident a affecté les systèmes de huit établissements sur les 118 utilisateurs. La plateforme a été temporairement déconnectée pour des raisons de sécurité avant d'être rétablie. Les données de réussite des étudiants ont été restaurées à partir de sauvegardes. Le développeur a publié une mise à jour et renforcé les mesures de protection. Une vérification inopinée a été lancée par le Comité de sécurité de l'information le 10 décembre, et la police a précédemment détenu un élève en lien avec des attaques contre des plateformes éducatives.",
+        "description": "",
+        "title": "Platonus после кибератаки: Миннауки не подтверждает утечку данных",
+        "url": "https://airpress.kz/technology/platonus-minnauki-utechka-ne-podtverzhdena/",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-11-15",
         "victim": "Douanes de Finlande",
         "domain": "tulli.fi",
