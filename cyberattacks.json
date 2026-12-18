@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "MRI Software (CTM eContracts)",
+        "domain": "mrisoftware.com",
+        "country": "USA",
+        "summary": "MRI Software a signalé un incident de cybersécurité ayant rendu le service CTM eContracts inaccessible le 17 décembre, perturbant les transactions immobilières dans le Colorado. Les utilisateurs n'ont pas pu accéder ni exporter les documents existants. MRI Software a détecté une activité suspecte lors de l'installation de mises à jour de sécurité Microsoft, a isolé les systèmes affectés et fait appel à des experts en criminalistique. L'entreprise n'a trouvé aucune preuve de rançongiciel ou d'accès aux données clients, mais les enquêtes se poursuivent. D'autres services de MRI, tels qu'Insurent et SecureSign, ont également connu des perturbations.",
+        "description": "",
+        "title": "MRI Software cyber incident disrupts Colorado real estate transactions",
+        "url": "https://dysruptionhub.com/ctm-econtracts-colorado-closing-delays/?utm_source=rss",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-09",
         "victim": "Missoula County Public Schools (MCPS)",
         "domain": "mcpsmt.org",
