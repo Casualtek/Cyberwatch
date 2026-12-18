@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-25",
+        "victim": "AU10TIX",
+        "domain": "au10tix.com",
+        "country": "ISR",
+        "summary": "Booking a été impliquée dans une fuite de données suite à une cyberattaque sur un prestataire de vérification d'identité indépendant, AU10TIX. Des informations contenues dans les documents d'identité des utilisateurs, y compris des images, ont été compromises. Booking assure que ses propres systèmes sont sécurisés et que les clients concernés ont été notifiés. L'incident a été confirmé début décembre.",
+        "description": "",
+        "title": "Booking piraté : les données de vos pièces d'identité entre les mains de hackers ? Le mail qui alerte des clients",
+        "url": "https://www.capital.fr/economie-politique/booking-pirate-les-donnees-de-vos-pieces-d-identite-entre-les-mains-de-hackers-le-mail-qui-alerte-des-clients-1532760",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-03",
         "victim": "Énergir",
         "domain": "energir.com",
