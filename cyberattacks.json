@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-15",
+        "victim": "Douanes de Finlande",
+        "domain": "tulli.fi",
+        "country": "FIN",
+        "summary": "En novembre, les systèmes des douanes de Finlande ont été la cible d'une cyberattaque assistée par IA. L'attaquant a réussi à pénétrer deux banques d'images, téléchargeant des photos et des informations d'utilisateurs.",
+        "description": "",
+        "title": "Tullin kuvapankkeihin tehtiin tekoälyavusteinen tietomurto",
+        "url": "https://yle.fi/uutiset/lyhyesti/74-20262221",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-11-18",
         "victim": "Happe",
         "domain": "happe.de",
