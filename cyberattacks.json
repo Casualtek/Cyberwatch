@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Staatsschutz (Services de sécurité nationaux)",
+        "domain": "dsn.gv.at",
+        "country": "AUT",
+        "summary": "Une cyberattaque ciblant les services de sécurité nationaux (Staatsschutz) semble être plus grave que ce qui était initialement rapporté. L'attaque, qui a exploité des vulnérabilités dans les technologies Microsoft via une méthode générée par IA, a touché une direction importante de l'agence, selon le ministère de l'Intérieur.",
+        "description": "",
+        "title": "Cyberangriff auf den Staatsschutz: Hacker hatten es wohl auf Spionagedaten abgesehen",
+        "url": "https://www.sn.at/panorama/oesterreich/cyberangriff-auf-den-staatsschutz-hacker-hatten-es-wohl-auf-spionagedaten-abgesehen-art-689828",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-16",
         "victim": "Aleno (Système de réservation)",
         "domain": "aleno.me",
