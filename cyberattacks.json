@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "Blue Cross Insurance",
+        "domain": "bluecross.com.hk",
+        "country": "HKG",
+        "summary": "La compagnie d'assurance Blue Cross a subi une cyberattaque, entraînant la suspension de tous ses plateformes et applications électroniques. L'incident a été découvert le mercredi. La compagnie assure qu'aucune donnée client n'a été accédée sans autorisation et travaille actuellement à renforcer ses mesures de sécurité pour rétablir les services dès que la sécurité sera confirmée.",
+        "description": "",
+        "title": "蓝十字保险遭网络攻击 所有电子平台及应用程式暂停服务",
+        "url": "https://news.tvb.com/sc/1212479-%E8%93%9D%E5%8D%81%E5%AD%97%E4%BF%9D%E9%99%A9%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E6%89%80%E6%9C%89%E7%94%B5%E5%AD%90%E5%B9%B3%E5%8F%B0%E5%8F%8A%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BC%8F%E6%9A%82%E5%81%9C%E6%9C%8D%E5%8A%A1",
+        "added": "2026-12-18"
+    },
+    {
         "date": "2026-12-17",
         "victim": "Air Campania",
         "domain": "aircampania.it",
