@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Société d'entrepôt de l'État du Telangana",
+        "domain": "tgswc.telangana.gov.in",
+        "country": "IND",
+        "summary": "La société d'entrepôt de l'État du Telangana a été victime d'une intrusion par des cybercriminels, suspectée d'être une attaque par rançongiciel (ransomware). Suite à une plainte déposée par S.E. Srinivas, le Bureau de cybersécurité du Telangana (TGCSB) a enregistré une affaire. L'attaque a affecté le logiciel ERP utilisé pour la gestion et le suivi des transactions financières. Les systèmes ont montré une erreur de serveur le 14 du mois, et l'accès aux dossiers financiers, aux lecteurs D et E, ainsi qu'à Google Chrome, était impossible. L'analyse des sauvegardes a révélé que les extensions des fichiers avaient été modifiées, et les modifications ont été détectées entre 18h53 et 19h46 le 13, indiquant un chiffrement non autorisé des fichiers par rançongiciel.",
+        "description": "",
+        "title": "రాష్ట్ర గిడ్డంగుల సంస్థ సాఫ్ట్వేర్పై సైబర్ దాడి",
+        "url": "https://www.eenadu.net/telugu-news/crime/general/0399/126230975",
+        "added": "2026-12-19"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Orange County Fire Authority",
         "domain": "ocfa.org",
