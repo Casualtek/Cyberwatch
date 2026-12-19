@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Clinique centrale de Vilnius",
+        "domain": "vmkl.lt",
+        "country": "LTU",
+        "summary": "Quinze incidents de cybersécurité ont été enregistrés en Lituanie en raison d'une vulnérabilité Microsoft. La clinique centrale de Vilnius a été touchée, et il est actuellement en cours d'évaluation l'étendue des données affectées. Le serveur a été immédiatement isolé, et les autorités nationales de cybersécurité, l'inspection de protection des données et la police ont été contactées. La clinique a prévenu les patients de rester vigilants, notamment contre les demandes d'informations bancaires par téléphone. Le Département du patrimoine culturel a subi les plus grands dommages parmi les institutions concernées.",
+        "description": "",
+        "title": "Центральная поликлиника столкнулась с кибератакой: выясняют, каких данных это коснулось",
+        "url": "https://www.delfi.lt/ru/news/lithuania/centralnaya-poliklinika-stolknulas-s-kiberatakoy-vyyasnyayut-kakih-dannyh-eto-kosnulos-120350350",
+        "added": "2026-12-19"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Société d'entrepôt de l'État du Telangana",
         "domain": "tgswc.telangana.gov.in",
