@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "alwaysdata",
+        "domain": "alwaysdata.fr",
+        "country": "FRA",
+        "summary": "L'hébergeur français alwaysdata a confirmé avoir subi une cyberattaque majeure, permettant à un attaquant d'accéder à l'intégralité de ses données d'infrastructure, y compris celles de ses clients. L'attaquant a ciblé et extrait des secrets informatiques tels que des mots de passe, des clés SSH, des clés API et des jetons d'accès. L'intrusion a débuté le 15 décembre et a été neutralisée vers le 16 décembre. L'entreprise demande à tous ses clients de renouveler immédiatement tous leurs identifiants et clés d'accès en raison du risque de compromission des services externes. Les notifications à la CNIL et au CERT-FR sont en cours.",
+        "description": "",
+        "title": "Cyberattaque chez alwaysdata : toutes les données hébergées exposées",
+        "url": "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/",
+        "added": "2026-12-19"
+    },
+    {
         "date": "2026-12-19",
         "victim": "Bank of Maharashtra",
         "domain": "bankofmaharashtra.bank.in",
