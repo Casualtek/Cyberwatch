@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "Karoliniškių poliklinika",
+        "domain": "karpol.lt",
+        "country": "LTU",
+        "summary": "La clinique de Karoliniškiai a subi un incident de cybersécurité suite à l'exploitation d'une vulnérabilité de Microsoft (CVE-2026-142748). Les autorités ont découvert que l'attaquant avait accédé à un serveur en utilisant une faille logicielle, et deux modules malveillants de contrôle à distance ont été détectés. Les systèmes de sécurité de la clinique ont bloqué 185 tentatives d'attaque et supprimé 113 fichiers malveillants. Bien que des perturbations temporaires aient eu lieu, l'incident est considéré comme mineur. Le Centre national de cybersécurité (NKSC) a signalé 15 incidents de cybersécurité en Lituanie, dont neuf dans le secteur public.",
+        "description": "",
+        "title": "Įsilaužta į vienos poliklinikos serverį: siunčia žinią apie pacientų duomenys",
+        "url": "https://www.tv3.lt/naujiena/lietuva/isilauzta-i-vienos-poliklinikos-serveri-siuncia-zinia-apie-pacientu-duomenys-n1578278",
+        "added": "2026-12-19"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Clinique centrale de Vilnius",
         "domain": "vmkl.lt",
