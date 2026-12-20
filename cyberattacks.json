@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "Shelly",
+        "domain": "shelly.cloud",
+        "country": "DEU",
+        "summary": "Le fabricant d'équipement d'automatisation domestique Shelly a subi des accès non autorisés à une partie de son infrastructure informatique hébergeant la Shelly Cloud. Suite à cet incident, les utilisateurs doivent mettre à jour vers la version 4.1.15 et changer leur mot de passe, ce qui nécessitera également de réassocier les intégrations cloud (comme Amazon Alexa ou Google Home) en raison d'un nouveau jeton API. Les attaquants ont accédé à des sauvegardes de la base de données des comptes Shelly Cloud, contenant des adresses e-mail et des adresses IP des appareils. Shelly a bloqué l'accès et révoqué les identifiants compromis. L'entreprise recommande aux utilisateurs de changer leur mot de passe via l'application Shelly et de rester vigilants face aux tentatives de phishing.",
+        "description": "",
+        "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+        "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-19",
         "victim": "Department of Home Affairs",
         "domain": "homeaffairs.gov.au",
