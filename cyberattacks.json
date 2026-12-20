@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "White County Sheriff’s Office",
+        "domain": "whitecountysheriff.org",
+        "country": "USA",
+        "summary": "Le bureau du shérif du comté de White, situé dans le sud-est de l'Illinois, a subi un incident de cybersécurité qui a perturbé les notifications par courriel et les alertes automatiques destinées aux victimes d'infractions concernant le statut de détention des contrevenants et les audiences judiciaires. Les services d'urgence 911 n'ont pas été affectés. Les autorités travaillent à la restauration des services, mais la nature exacte de l'incident n'a pas été divulguée.",
+        "description": "",
+        "title": "Cyber incident disrupts victim alerts, email at White County Sheriff's Office in Illinois",
+        "url": "https://dysruptionhub.com/white-county-illinois-cyber-incident/",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-10",
         "victim": "Ofgem",
         "domain": "ofgem.gov.uk",
