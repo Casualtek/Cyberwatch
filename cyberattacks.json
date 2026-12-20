@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Retro Gamer",
+        "domain": "retro-gamer.de",
+        "country": "DEU",
+        "summary": "Le site web de l'édition allemande de la revue de jeux vidéo classiques, Retro Gamer, a été victime d'une cyberattaque. L'attaquant a pris le contrôle d'un compte administrateur le 18 décembre 2026, a modifié le mot de passe et a établi un accès caché au serveur. Bien que les données complètes de paiement ne semblent pas avoir été volées, certains détails des clients et de leurs transactions pourraient être utilisés pour des fraudes en ligne. L'attaque a été détectée après près de 15 heures et s'est arrêtée le 19 décembre 2026. Les utilisateurs sont fortement invités à changer leurs mots de passe et à être vigilants face aux tentatives de phishing, car la combinaison de données personnelles et de détails de paiement partiels augmente ce risque. L'éditeur prévient que les données de paiement complètes sont gérées par des fournisseurs externes.",
+        "description": "",
+        "title": "Retro Gamer: ciberataque, datos de clientes y phishing",
+        "url": "https://karlobag.eu/es/tecnologia/ciberataque-a-retro-gamer-datos-de-clientes-en-riesgo-y-alerta-por-phishing-y-ca-pi9n6/",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-15",
         "victim": "alwaysdata",
         "domain": "alwaysdata.fr",
