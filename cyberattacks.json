@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-07",
+        "victim": "Parchment",
+        "domain": "parchment.com",
+        "country": "USA",
+        "summary": "Une cyberattaque a affecté Parchment, perturbant le service de commande de relevés de notes et forçant l'arrêt de deux plateformes éducatives pendant un week-end. L'incident a été découvert par Instructure, la société mère, le 7 décembre, suite à la découverte d'une vulnérabilité dans la configuration de connexion unique (single sign-on). Un intrus a exploité cette faiblesse avec des identifiants compromis pour accéder à des données institutionnelles. Parchment a temporairement suspendu l'enregistrement de nouveaux comptes et a mis hors ligne ses plateformes Award et Course Sharing du 11 au 14 décembre pour appliquer des mesures de sécurité. Les services ont été rétablis le 14 décembre. Le district scolaire de Boise a signalé le 13 décembre un accès non autorisé à 85 relevés de notes. Instructure a informé les individus concernés pour leur offrir une surveillance de crédit et une protection d'identité sans frais.",
+        "description": "",
+        "title": "Cyberattack disrupts Parchment transcript ordering and credential services",
+        "url": "https://dysruptionhub.com/parchment-transcript-services-cyberattack/?utm_source=rss",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-08",
         "victim": "Michigan Department of Education",
         "domain": "michigan.gov",
