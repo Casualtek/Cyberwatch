@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-18",
+        "victim": "Skalavenitis",
+        "domain": "sklavenitis.gr",
+        "country": "GRC",
+        "summary": "Le groupe Skalavenitis, une grande chaîne de supermarchés en Grèce, a été victime d'une cyberattaque le vendredi 18 décembre. Les attaquants auraient accédé aux données personnelles d'environ 700 employés, incluant des numéros d'assurance sociale (AMKA) et des numéros d'identification fiscale (AFM). Les services de l'entreprise ont détecté la violation et ont activé les mesures de sécurité. Il a été confirmé que les données des clients n'ont pas été affectées et que les opérations commerciales se poursuivent normalement. L'incident survient dans un contexte de multiples cyberattaques ciblant le secteur de la distribution en Europe.",
+        "description": "",
+        "title": "Κυβερνοεπίθεση στον Σκλαβενίτη – Οι χάκερς απέσπασαν στοιχεία εργαζομένων",
+        "url": "https://slpress.gr/koinonia/kivernoepithesi-ston-sklaveniti-oi-xakers-apespasan-stoixeia-ergazomenon/",
+        "added": "2026-12-20"
+    },
+    {
+        "date": "2026-12-18",
         "victim": "Retro Gamer",
         "domain": "retro-gamer.de",
         "country": "DEU",
