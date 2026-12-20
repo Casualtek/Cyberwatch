@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-08",
+        "victim": "Michigan Department of Education",
+        "domain": "michigan.gov",
+        "country": "USA",
+        "summary": "L'agence de l'éducation du Michigan a mis hors ligne certains de ses systèmes informatiques le 8 décembre en précaution suite à une activité suspecte. Cet incident a perturbé les préparatifs des tests scolaires et le système d'examen des subventions de l'État. Le département n'a pas précisé la nature de l'activité suspecte ni si un accès non autorisé a eu lieu. La restauration des systèmes est attendue début janvier pour le système de suivi des subventions.",
+        "description": "",
+        "title": "Cybersecurity incident at Michigan Department of Education disrupts testing preparations",
+        "url": "https://dysruptionhub.com/michigan-education-cyber-incident-testing/",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-18",
         "victim": "White County Sheriff’s Office",
         "domain": "whitecountysheriff.org",
