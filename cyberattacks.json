@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-19",
+        "victim": "Department of Home Affairs",
+        "domain": "homeaffairs.gov.au",
+        "country": "AUS",
+        "summary": "Plusieurs incidents de cybersécurité ont touché des entités australiennes. Le Département des Affaires Intérieures (Department of Home Affairs) a été affecté, forçant la mise hors ligne de certains services en ligne non essentiels, comme confirmé dimanche. Parallèlement, Woolworths continue de subir des perturbations de sa chaîne d'approvisionnement suite à un incident survenu le 8 décembre, qui a exposé jusqu'à 14 millions de dossiers clients. Aldi a également signalé un incident de sécurité affectant ses applications internes et systèmes fournisseurs, sans impact sur la chaîne d'approvisionnement ou les données clients. De plus, des fuites de données ont été signalées impliquant la plateforme Yotpo, affectant des détaillants comme Kmart et Patagonia. D'autres entreprises, dont Bunnings, Australia Post, Boost Juice et 4WD Supacentre, ont rapporté des incidents distincts. Monash IVF a été ciblé, avec des pirates affirmant avoir obtenu les dossiers de plus de 18 000 clients.",
+        "description": "",
+        "title": "Home Affairs hit by cyber incident as Woolies reveals stock shortages",
+        "url": "https://www.dailymail.com/news/article-16382981/department-home-affairs-cyber-incident-online-services-offline.html",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Skalavenitis",
         "domain": "sklavenitis.gr",
