@@ -33,6 +33,17 @@
         "added": "2026-12-20"
     },
     {
+        "date": "2026-12-09",
+        "victim": "Red.es",
+        "domain": "red.es",
+        "country": "ESP",
+        "summary": "Une vague de cyberattaques affecte le secteur public espagnol. L'organisme Red.es, responsable de la gestion des noms de domaine .es, a été touché. L'attaque initiale, survenue le 9 décembre, a débuté à l'Agence d'Administration Numérique et s'est propagée au réseau SARA, reliant les administrations espagnoles et européennes. Le Ministère de l'Intérieur, notamment son Centre de Technologies de Sécurité (CETSE), a également été compromis. Renfe, dépendante du Ministère des Transports et de la Mobilité Durable, a reconnu une infiltration le 11 décembre, et l'Agence Fiscale et AENA ont également été victimes de piratages. Ces incidents surviennent alors que le gouvernement espagnol n'a pas transposé la directive européenne de cybersécurité dans les délais impartis.",
+        "description": "",
+        "title": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+        "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
+        "added": "2026-12-19"
+    },
+    {
         "date": "2026-12-15",
         "victim": "alwaysdata",
         "domain": "alwaysdata.fr",
