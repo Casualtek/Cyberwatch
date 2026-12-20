@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "AdvancedMD",
+        "domain": "advancedmd.com",
+        "country": "USA",
+        "summary": "AdvancedMD est temporairement hors ligne suite à une investigation concernant une préoccupation de sécurité. Les connexions sont suspendues par mesure de précaution pour protéger les comptes des utilisateurs. L'incident affecte de nombreux services, notamment l'engagement des patients (portail, kiosque, planification en ligne, messagerie), les rapports (généraux, analytiques, qualité clinique), la gestion de la pratique (PM), les dossiers de santé électroniques (DSE), l'IA clinique, la téléconsultation, et diverses intégrations tierces (Availity, Optum/Change Healthcare, Waystar).",
+        "description": "",
+        "title": "Users Unable to Access AdvancedMD Services",
+        "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-07",
         "victim": "Parchment",
         "domain": "parchment.com",
