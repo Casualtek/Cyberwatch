@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "Ofgem",
+        "domain": "ofgem.gov.uk",
+        "country": "GBR",
+        "summary": "L'organisme de réglementation énergétique britannique, Ofgem, a dû mettre hors ligne une base de données utilisée par les fournisseurs pour enregistrer les paiements aux propriétaires de panneaux solaires suite à une tentative de cyberattaque. Cette perturbation, survenue le 10 décembre, a entraîné un retard dans le traitement des demandes de paiement du système Smart Export Guarantee, ce qui pourrait laisser des milliers de ménages sans revenu. L'attaque visait à exploiter une vulnérabilité dans un logiciel Microsoft. Les experts en cybersécurité alertent sur l'augmentation du volume et de la sophistication des attaques, facilitée par l'intelligence artificielle.",
+        "description": "",
+        "title": "Solar power scheme used by 850,000 taken offline by cyber attack",
+        "url": "https://www.telegraph.co.uk/business/2026/12/20/solar-power-scheme-used-850000-taken-offline-cyber-attack/",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Bpost",
         "domain": "bpost.be",
