@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-09",
+        "victim": "JMCO",
+        "domain": "jm-contactless.ch",
+        "country": "CHE",
+        "summary": "Une cyberattaque a permis le vol de données personnelles de milliers de fonctionnaires valaisans via le prestataire informatique JMCO. La Fédération des magistrats, des enseignants et du personnel de l’Etat du Valais (FMEP) a été ciblée, avec le dérobement de près de 20 000 adresses e-mail, dont plus de 10 000 professionnelles. La FMEP a été informée de l'attaque le 9 décembre. D'autres entités cantonales, dont la commune de Liddes et le tunnel du Grand-Saint-Bernard, ont également été visées. La commune de Liddes a confirmé le vol de données personnelles non sensibles.",
+        "description": "",
+        "title": "Cyberattaque: données de fonctionnaires valaisans dérobées",
+        "url": "https://www.swissinfo.ch/fre/cyberattaque%3A-donn%C3%A9es-de-fonctionnaires-valaisans-d%C3%A9rob%C3%A9es/92573708",
+        "added": "2026-12-20"
+    },
+    {
         "date": "2026-12-17",
         "victim": "AdvancedMD",
         "domain": "advancedmd.com",
