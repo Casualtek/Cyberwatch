@@ -53833,6 +53833,17 @@
                 "group": "tridentlocker"
             },
             {
+                "date": "2026-12-20",
+                "type": "discovered",
+                "summary": "Bpost a été victime d'une cyberattaque, dont les activités suspectes ont été découvertes la veille au soir. Des personnes non autorisées ont accédé à certains systèmes de l'entreprise, ce qui affecte le fonctionnement de plusieurs services en ligne, y compris l'application permettant aux points de dépôt et aux boutiques en ligne (comme Bol) de créer leurs envois. Bpost enquête actuellement pour déterminer si des données ont été exfiltrées.",
+                "title": "Bpost cyberbeveiligingsincident: verschillende postpunten en webshops kunnen geen nieuwe verzendingen aanmaken",
+                "url": "https://nnieuws.be/artikel/bpost-cyberbeveiligingsincident-verschillende-postpunten-en-webshops-kunnen-geen-nieuwe"
+            },
+            {
+                "date": "2026-12-18",
+                "type": "reported"
+            },
+            {
                 "date": "2025-11-06",
                 "type": "assessed",
                 "group": "tridentlocker"
@@ -149316,6 +149327,11 @@
             {
                 "date": "2026-09-10",
                 "type": "claimed",
+                "group": "play"
+            },
+            {
+                "date": "2026-08-31",
+                "type": "assessed",
                 "group": "play"
             }
         ]
