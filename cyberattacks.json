@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-20",
+        "victim": "Orlando Health",
+        "domain": "orlandohealth.com",
+        "country": "USA",
+        "summary": "Orlando Health a signalé un « évènement » de cybersécurité affectant ses lignes de téléphone et plusieurs systèmes numériques. Les efforts de restauration sont en cours, sans qu'aucune date de retour à la normale ne puisse être avancée.",
+        "description": "",
+        "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
+        "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+        "added": "2026-12-21"
+    },
+    {
         "date": "2026-12-21",
         "victim": "Direction Générale du Trafic (DGT) en Espagne",
         "domain": "dgt.es",
