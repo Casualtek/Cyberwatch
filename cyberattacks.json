@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-19",
+        "victim": "LTT (Libyan Telecommunications and Technology Company)",
+        "domain": "lptic.ly",
+        "country": "LBY",
+        "summary": "Une cyberattaque a ciblé les serveurs d'hébergement de LTT, l'opérateur de télécommunications d'État en Libye, entraînant une interruption partielle de l'accès aux sites web gouvernementaux. L'incident a été détecté le 19 décembre. Les autorités libyennes (NISSA et LY-CERT) ont lancé un plan de réponse. Aucune information n'a été fournie concernant le nombre de sites affectés, l'étendue exacte de la perturbation, ou l'identification des auteurs.",
+        "description": "",
+        "title": "Λιβύη: Κυβερνοεπίθεση διέκοψε εν μέρει την πρόσβαση σε κυβερνητικούς ιστότοπους",
+        "url": "https://www.ethnos.gr/World/article/439210/libyhkybernoepitheshdiekopseenmereithnprosbashsekybernhtikoysistotopoys",
+        "added": "2026-12-21"
+    },
+    {
         "date": "2026-12-09",
         "victim": "JMCO",
         "domain": "jm-contactless.ch",
