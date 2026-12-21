@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "ScyllaDB",
+        "domain": "scylladb.com",
+        "country": "ISL",
+        "summary": "ScyllaDB Cloud a signalé un incident de sécurité. En précaution, les clients sont invités à prendre plusieurs mesures immédiates, notamment supprimer les utilisateurs et rôles CQL inconnus, révoquer les permissions non créées, changer les mots de passe des utilisateurs CQL, et réviser les journaux d'activité (CloudTrail/Cloud Audit Logs) pour la période du 16 décembre 2026 à 18 décembre 2026. L'équipe a mis hors ligne le plan de contrôle pour renouveler tous les secrets afin de garantir la sécurité de l'environnement.",
+        "description": "",
+        "title": "Security Incident",
+        "url": "https://status.cloud.scylladb.com/incidents/8fs1nfq141x0",
+        "added": "2026-12-21"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Argenta",
         "domain": "argenta.eu",
@@ -2692,6 +2703,17 @@
         "description": "",
         "title": "Cormeilles-en-Parisis : une cyberattaque frappe la mairie, une rançon exigée",
         "url": "https://www.cyberattaque.org/cormeilles-en-parisis-une-cyberattaque-frappe-la-mairie-une-rancon-exigee/",
+        "added": "2026-12-04"
+    },
+    {
+        "date": "2026-12-03",
+        "victim": "lootjestrekken.nl",
+        "domain": "lootjestrekken.nl",
+        "country": "NLD",
+        "summary": "Le site web lootjestrekken.nl a été victime d'une cyberattaque, exposant des informations personnelles sensibles telles que des listes de souhaits, les résultats de tirages et des détails personnels. Les données de l'application de l'utilisateur Wybe ont également fuité. L'opérateur du site, Piet Pietsma, a confirmé la violation et a indiqué que son équipe mettait tout en œuvre pour protéger les données. Les experts craignent un chaos généralisé, et il a été révélé que le groupe Shinyhunters est à l'origine de l'attaque.",
+        "description": "",
+        "title": "Lootjestrekken.nl gehackt: alle lootjes op straat",
+        "url": "https://speld.nl/2026/12/03/lootjestrekkennl-gehackt-alle-lootjes-op-straat",
         "added": "2026-12-04"
     },
     {
