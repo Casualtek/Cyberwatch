@@ -9595,6 +9595,18 @@
         ]
     },
     {
+        "victim": "Acclaim Health",
+        "domain": "acclaimhealth.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "Accolend",
         "domain": "accolend.com",
         "country": "US",
@@ -11408,6 +11420,18 @@
                 "date": "2026-08-07",
                 "type": "assessed",
                 "group": "lockbit5"
+            }
+        ]
+    },
+    {
+        "victim": "Actualize Consulting",
+        "domain": "actualizeconsulting.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "krybit"
             }
         ]
     },
@@ -16535,6 +16559,18 @@
         ]
     },
     {
+        "victim": "Air Communities",
+        "domain": "aircommunities.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-09-17",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "AIRCOND S.R.L.",
         "domain": "aircond.it",
         "country": "IT",
@@ -19112,6 +19148,18 @@
         ]
     },
     {
+        "victim": "ALEXION",
+        "domain": "alexion.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "La bibliothèque d'Alexandria",
         "domain": "alexlibraryva.org",
         "country": "US",
@@ -20091,6 +20139,18 @@
                 "date": "2023-07-19",
                 "type": "claimed",
                 "group": "clop"
+            }
+        ]
+    },
+    {
+        "victim": "Allegis Advisor Group",
+        "domain": "allegisag.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -25105,6 +25165,18 @@
         ]
     },
     {
+        "victim": "Andersen Construction",
+        "domain": "andersen-const.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-09-18",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Andersen Group Inc.",
         "domain": "andersen.com",
         "country": "US",
@@ -26688,6 +26760,18 @@
                 "date": "2024-10-05",
                 "type": "claimed",
                 "group": "stormous"
+            }
+        ]
+    },
+    {
+        "victim": "A&O Shearman",
+        "domain": "aoshearman.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "SilentRansomGroup"
             }
         ]
     },
@@ -30679,6 +30763,18 @@
         ]
     },
     {
+        "victim": "ARTHREX",
+        "domain": "arthrex.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-30",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Arthur Chapman Kettering Smetak Pikala PA",
         "domain": "arthurchapman.com",
         "country": "US",
@@ -32845,6 +32941,18 @@
                 "date": "2024-06-04",
                 "type": "assessed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Assiniboine Dental Group",
+        "domain": "assiniboinedentalgroup.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
             }
         ]
     },
@@ -38013,6 +38121,18 @@
                 "date": "2026-06-23",
                 "type": "assessed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "AWO Bundesverband",
+        "domain": "awo.org",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "bravox"
             }
         ]
     },
@@ -53705,6 +53825,18 @@
         ]
     },
     {
+        "victim": "BOZZUTO",
+        "domain": "bozzuto.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Groupe BPCE",
         "domain": "bpce-vietnam.com",
         "country": "VN",
@@ -56451,6 +56583,11 @@
         "domain": "broexp.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "play"
+            },
             {
                 "date": "2026-11-06",
                 "type": "assessed",
@@ -59246,6 +59383,18 @@
             {
                 "date": "2023-11-11",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Bear Valley Community Hospital",
+        "domain": "bvchd.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Dark Project"
             }
         ]
     },
@@ -80509,6 +80658,18 @@
         ]
     },
     {
+        "victim": "Collier Sports Medicine and Orthopedic Center",
+        "domain": "colliersportsmedicine.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "Collins Aerospace (An RTX Business)",
         "domain": "collinsaerospace.com",
         "country": "",
@@ -83381,6 +83542,18 @@
         "domain": "conectareus.es",
         "country": "ES",
         "timeline": []
+    },
+    {
+        "victim": "Conecuh Sausage Company Inc",
+        "domain": "conecuhsausage.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            }
+        ]
     },
     {
         "victim": "CONEX",
@@ -87442,6 +87615,18 @@
         ]
     },
     {
+        "victim": "Court Square Group",
+        "domain": "courtsquaregroup.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-04",
+                "type": "claimed",
+                "group": "Black X"
+            }
+        ]
+    },
+    {
         "victim": "Covenant Care",
         "domain": "covenantcare.com",
         "country": "US",
@@ -89019,6 +89204,18 @@
                 "date": "2023-06-19",
                 "type": "claimed",
                 "group": "clop"
+            }
+        ]
+    },
+    {
+        "victim": "CRESA",
+        "domain": "crefc.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Vortex"
             }
         ]
     },
@@ -91157,6 +91354,18 @@
         ]
     },
     {
+        "victim": "COMPUTER TASK GROUP, Inc.",
+        "domain": "ctg.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
+            }
+        ]
+    },
+    {
         "victim": "CTG",
         "domain": "ctgbrands.com",
         "country": "CA",
@@ -92094,6 +92303,18 @@
                 "date": "2023-06-01",
                 "type": "claimed",
                 "group": "ransomhouse"
+            }
+        ]
+    },
+    {
+        "victim": "Custom Floors Unlimited",
+        "domain": "customfloorsunlimited.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
             }
         ]
     },
@@ -95322,6 +95543,18 @@
                 "date": "2026-07-23",
                 "type": "claimed",
                 "group": "thegentlemen"
+            }
+        ]
+    },
+    {
+        "victim": "Day One RI",
+        "domain": "dayoneri.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -103972,6 +104205,29 @@
         ]
     },
     {
+        "victim": "DomusVi",
+        "domain": "domusvi.es",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Black X"
+            },
+            {
+                "date": "2026-11-26",
+                "type": "discovered",
+                "summary": "DomusVi, prestataire de services d'aide à domicile aux îles Baléares, a été victime d'une cyberattaque le 10 novembre. Cette intrusion a permis à des tiers d'accéder à des informations personnelles des utilisateurs, incluant des données bancaires et sanitaires. Le gouvernement estime que plus de 1 105 personnes sont potentiellement affectées. Les autorités ont informé les victimes et ont mis en place des mesures de protection, notamment des alertes par SMS, et recommandent aux usagers de surveiller leurs comptes et de se méfier des tentatives d'usurpation d'identité.",
+                "title": "Un ciberataque a DomusVi pudo dejar al descubierto datos de 1.105 usuarios del servicio de ayuda a domicilio en Balears",
+                "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/ciberataque-domusvi-pudo-descubierto-datos-136843763.html"
+            },
+            {
+                "date": "2026-11-10",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "Domy",
         "domain": "domy.co.jp",
         "country": "JP",
@@ -104686,6 +104942,18 @@
                 "date": "2025-10-27",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "Double Star Industry Co., Ltd.",
+        "domain": "doublestaricl.com",
+        "country": "CN",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -106546,14 +106814,19 @@
         ]
     },
     {
-        "victim": "dsv.com",
+        "victim": "DSV Cape Town",
         "domain": "dsv.com",
-        "country": "DK",
+        "country": "ZA",
         "timeline": [
             {
                 "date": "2025-10-13",
                 "type": "claimed",
                 "group": "coinbasecartel"
+            },
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "medusalocker"
             }
         ]
     },
@@ -111318,6 +111591,18 @@
         ]
     },
     {
+        "victim": "Emerging Display Technologies Corp",
+        "domain": "edtc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            }
+        ]
+    },
+    {
         "victim": "edtg.com",
         "domain": "edtg.com",
         "country": "US",
@@ -112886,6 +113171,18 @@
         ]
     },
     {
+        "victim": "El Camino Health",
+        "domain": "elcaminohealth.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-09-23",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "El Camino Real Academy (elcaminorealacademy)",
         "domain": "elcaminorealacademy.com",
         "country": "US",
@@ -114041,6 +114338,18 @@
         ]
     },
     {
+        "victim": "Elmcrest Children's Center, Inc",
+        "domain": "elmcrest.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            }
+        ]
+    },
+    {
         "victim": "Elmer W. Davis",
         "domain": "elmerdavis.com",
         "country": "US",
@@ -114218,6 +114527,18 @@
                 "date": "2025-06-22",
                 "type": "claimed",
                 "group": "beast"
+            }
+        ]
+    },
+    {
+        "victim": "El Portal Imaging Center",
+        "domain": "elportalimaging.com",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -115518,6 +115839,18 @@
             {
                 "date": "2023-12-28",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "EMW",
+        "domain": "emw.co.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -132432,6 +132765,18 @@
         ]
     },
     {
+        "victim": "Forus Deporte y Ocio S.L",
+        "domain": "forus.es",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Black X"
+            }
+        ]
+    },
+    {
         "victim": "forvismazars.com.fr ( mazars.fr )",
         "domain": "forvismazars.com",
         "country": "FR",
@@ -134512,6 +134857,18 @@
                 "date": "2026-10-19",
                 "type": "claimed",
                 "group": "N0n"
+            }
+        ]
+    },
+    {
+        "victim": "Frolina Home",
+        "domain": "frolinahome.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -140530,6 +140887,18 @@
             {
                 "date": "2025-08-22",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Georgetown Sleep Center",
+        "domain": "georgetownsleepcenter.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Booba Project"
             }
         ]
     },
@@ -159213,6 +159582,18 @@
         ]
     },
     {
+        "victim": "Herminio India Precision Technology",
+        "domain": "herminiogroup.com",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Orova"
+            }
+        ]
+    },
+    {
         "victim": "Hermon School Department",
         "domain": "hermon.net",
         "country": "US",
@@ -168445,6 +168826,29 @@
         ]
     },
     {
+        "victim": "Indiana Area School District",
+        "domain": "iasd.cc",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            },
+            {
+                "date": "2026-10-05",
+                "type": "discovered",
+                "summary": "Le district scolaire d'Indiana a signalé un incident de cybersécurité survenu dimanche soir. Le directeur, Robert J. Heinrich Jr., a indiqué qu'à l'heure actuelle, il n'y a aucune indication que les informations des élèves, du personnel ou les données financières gérées par les systèmes du district aient été compromises.",
+                "title": "Indiana Area School District reports a cyber attack",
+                "url": "https://www.indianagazette.com/news/local/indiana-area-school-district-reports-a-cyber-attack/article_b29d510f-07bb-4f3b-bf0c-f215cf68b926.html"
+            },
+            {
+                "date": "2026-10-04",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "iASK",
         "domain": "iask.hu",
         "country": "HU",
@@ -177431,6 +177835,18 @@
         ]
     },
     {
+        "victim": "Ipaco Inc.",
+        "domain": "ipaco.biz",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            }
+        ]
+    },
+    {
         "victim": "IPARBILBAO ABOGADOS - ROCA JUNYENT",
         "domain": "iparbilbao.com",
         "country": "ES",
@@ -182843,6 +183259,29 @@
         ]
     },
     {
+        "victim": "Jerome School District",
+        "domain": "jeromeschools.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            },
+            {
+                "date": "2026-10-19",
+                "type": "discovered",
+                "summary": "Le district scolaire de Jerome, situé dans l'Idaho, a été victime d'une cyberattaque qui a mis ses réseaux hors service samedi. Suite à cet incident, les cours ont été annulés le lundi. Les autorités locales et des agences fédérales enquêtent sur l'attaque, mais l'attaquant n'a pas été identifié et la nature exacte de l'incident (ransomware ou accès aux données) reste inconnue.",
+                "title": "Cyberattack forces Jerome School District in Idaho to cancel classes",
+                "url": "https://dysruptionhub.com/jerome-idaho-school-district-cyberattack/"
+            },
+            {
+                "date": "2026-10-17",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "www.jerryleigh.com",
         "domain": "jerryleigh.com",
         "country": "US",
@@ -187924,6 +188363,18 @@
                 "date": "2026-05-07",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "Karlstorz",
+        "domain": "karlstorz.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-09-18",
+                "type": "claimed",
+                "group": "Vortex"
             }
         ]
     },
@@ -198928,6 +199379,18 @@
             {
                 "date": "2024-05-13",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Landmark Group",
+        "domain": "landmarkgroup.com",
+        "country": "AE",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "N0n"
             }
         ]
     },
@@ -210991,6 +211454,18 @@
         ]
     },
     {
+        "victim": "Madison Honda",
+        "domain": "madisonhonda.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            }
+        ]
+    },
+    {
         "victim": "Madison Memorial Hospital",
         "domain": "madisonhospital.org",
         "country": "US",
@@ -215011,6 +215486,29 @@
         ]
     },
     {
+        "victim": "Maruki Medical Systems Inc.",
+        "domain": "maruki-ms.co.jp",
+        "country": "JP",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            },
+            {
+                "date": "2026-10-16",
+                "type": "discovered",
+                "summary": "Maruki Ikashikai, un fournisseur de matériel médical basé à Sendai, au Japon, a annoncé le 15 octobre 2026 que son système central de gestion des commandes, des achats et des stocks a été complètement paralysé suite à une cyberattaque survenue vers 10h00. Cet incident a entraîné l'arrêt des opérations normales de réception de commandes et d'expédition, provoquant des retards de livraison. L'entreprise a mis en place une mesure temporaire en acceptant les commandes par fax et travaille avec des experts externes pour identifier la cause et rétablir le système, sans avoir encore communiqué de calendrier de récupération.",
+                "title": "丸木医科器械にサイバー攻撃、医療機器の受注・出荷を停止―基幹システム全面ダウン、FAXで代替受付|セキュリティニュースのセキュリティ対策Lab",
+                "url": "https://rocket-boys.co.jp/security-measures-lab/maruki-medical-cyberattack-order-shipping-suspension-20261015/"
+            },
+            {
+                "date": "2026-10-15",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "marvell.com",
         "domain": "marvell.com",
         "country": "SG",
@@ -216751,6 +217249,18 @@
             {
                 "date": "2026-06-21",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Mayur Group",
+        "domain": "mayurgroup.com",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -227330,6 +227840,18 @@
         ]
     },
     {
+        "victim": "MiraeING Co.",
+        "domain": "miraeing.co.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            }
+        ]
+    },
+    {
         "victim": "miraense.com",
         "domain": "miraense.com",
         "country": "BR",
@@ -233448,6 +233970,18 @@
         ]
     },
     {
+        "victim": "MTM&O Gold Refinery DMCC",
+        "domain": "mtm-o.com",
+        "country": "AE",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Dark Project"
+            }
+        ]
+    },
+    {
         "victim": "mtmrobotics.com",
         "domain": "mtmrobotics.com",
         "country": "US",
@@ -234947,6 +235481,18 @@
                 "date": "2026-07-02",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "Meadows Valley School District",
+        "domain": "mvsd11.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
             }
         ]
     },
@@ -238886,6 +239432,18 @@
                 "date": "2023-08-22",
                 "type": "claimed",
                 "group": "alphv"
+            }
+        ]
+    },
+    {
+        "victim": "Nepal Electricity Authority",
+        "domain": "nea.org.np",
+        "country": "NP",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -248845,6 +249403,11 @@
         "domain": "nysnacks.com",
         "country": "US",
         "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "play"
+            },
             {
                 "date": "2026-11-05",
                 "type": "assessed",
@@ -277329,6 +277892,18 @@
         ]
     },
     {
+        "victim": "PYRAMID HEALTHCARE",
+        "domain": "pyramid-healthcare.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Pyramid Analytics B.V.",
         "domain": "pyramidanalytics.com",
         "country": "NL",
@@ -286579,6 +287154,18 @@
         ]
     },
     {
+        "victim": "Ridgway High School",
+        "domain": "ridgway.k12.co.us",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            }
+        ]
+    },
+    {
         "victim": "RIECO Industries Limited",
         "domain": "rieco.com",
         "country": "IN",
@@ -292433,6 +293020,29 @@
         ]
     },
     {
+        "victim": "Richmond Public Schools",
+        "domain": "rvaschools.net",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
+            },
+            {
+                "date": "2026-10-22",
+                "type": "discovered",
+                "summary": "Richmond Public Schools, en Virginie, a coupé l'accès à Internet suite à un incident de cybersécurité. Des messages ont été reçus par les employés affirmant que le réseau et les informations sensibles étaient compromis, menaçant de publier des données volées. Bien que l'incident soit confirmé, l'attaquant et la nature exacte de l'attaque (rançongiciel ou vol de données) ne sont pas encore identifiés. L'interruption a perturbé les outils d'enseignement en ligne et les fonctions administratives.",
+                "title": "Cyber incident forces Richmond Public Schools in Virginia to shut internet access",
+                "url": "https://dysruptionhub.com/richmond-schools-cyber-incident/"
+            },
+            {
+                "date": "2026-10-21",
+                "type": "reported"
+            }
+        ]
+    },
+    {
         "victim": "Regionale Verkehrsbetriebe",
         "domain": "rvbw.ch",
         "country": "CH",
@@ -295260,6 +295870,18 @@
                 "date": "2026-01-14",
                 "type": "claimed",
                 "group": "tengu"
+            }
+        ]
+    },
+    {
+        "victim": "SAMTEC",
+        "domain": "samtec.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "Vortex"
             }
         ]
     },
@@ -299960,6 +300582,18 @@
         ]
     },
     {
+        "victim": "Scripps",
+        "domain": "scripps.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-09-17",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Scranton School District",
         "domain": "scrsd.org",
         "country": "US",
@@ -303239,6 +303873,18 @@
                 "date": "2023-04-11",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Servicasa S.L.",
+        "domain": "servicasareformas.com",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -307565,8 +308211,13 @@
     {
         "victim": "Signworx",
         "domain": "signworx.net",
-        "country": "US",
+        "country": "GB",
         "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "play"
+            },
             {
                 "date": "2026-11-03",
                 "type": "assessed",
@@ -308258,7 +308909,7 @@
         ]
     },
     {
-        "victim": "SimonMed Imaging",
+        "victim": "SimonMed",
         "domain": "simonmed.com",
         "country": "US",
         "timeline": [
@@ -308266,6 +308917,11 @@
                 "date": "2025-02-10",
                 "type": "claimed",
                 "group": "medusa"
+            },
+            {
+                "date": "2026-09-23",
+                "type": "claimed",
+                "group": "Vortex"
             },
             {
                 "date": "2025-10-11",
@@ -313325,6 +313981,18 @@
         ]
     },
     {
+        "victim": "SOLENIS",
+        "domain": "solenis.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-29",
+                "type": "claimed",
+                "group": "Vortex"
+            }
+        ]
+    },
+    {
         "victim": "Soleol",
         "domain": "soleol.ch",
         "country": "CH",
@@ -315088,6 +315756,18 @@
                 "date": "2025-03-03",
                 "type": "claimed",
                 "group": "frag"
+            }
+        ]
+    },
+    {
+        "victim": "Southwest Orthopedic & Reconstructive Specialists",
+        "domain": "southwestortho.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "interlock"
             }
         ]
     },
@@ -321519,6 +322199,18 @@
                 "date": "2025-06-23",
                 "type": "claimed",
                 "group": "kairos"
+            }
+        ]
+    },
+    {
+        "victim": "Storage Mart",
+        "domain": "storage-mart.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-09-17",
+                "type": "claimed",
+                "group": "Vortex"
             }
         ]
     },
@@ -330132,6 +330824,18 @@
         ]
     },
     {
+        "victim": "tcadarwin",
+        "domain": "tcadarwin.com.au",
+        "country": "AU",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "HYFLOCK"
+            }
+        ]
+    },
+    {
         "victim": "Traverse City Area Public Schools",
         "domain": "tcaps.net",
         "country": "US",
@@ -334115,6 +334819,18 @@
         ]
     },
     {
+        "victim": "Texmo Group",
+        "domain": "texmo.com",
+        "country": "IN",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            }
+        ]
+    },
+    {
         "victim": "Texollini",
         "domain": "texollini.com",
         "country": "US",
@@ -336664,6 +337380,18 @@
         ]
     },
     {
+        "victim": "Setai Hotel Group (Nakash Holdings)",
+        "domain": "thesetaihotels.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
+            }
+        ]
+    },
+    {
         "victim": "theshootingwarehouse.com",
         "domain": "theshootingwarehouse.com",
         "country": "US",
@@ -338137,6 +338865,18 @@
                 "date": "2026-03-17",
                 "type": "claimed",
                 "group": "safepay"
+            }
+        ]
+    },
+    {
+        "victim": "Tiendaleon",
+        "domain": "tiendaleon.com",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -341566,6 +342306,18 @@
                 "date": "2024-04-13",
                 "type": "claimed",
                 "group": "hunters"
+            }
+        ]
+    },
+    {
+        "victim": "Toyota",
+        "domain": "toyota.jp",
+        "country": "JP",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "BYOD"
             }
         ]
     },
@@ -357370,6 +358122,18 @@
                 "date": "2026-09-17",
                 "type": "claimed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "Futura (VF Distribution SAS)",
+        "domain": "vf-distribution.fr",
+        "country": "FR",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
@@ -375835,6 +376599,18 @@
             {
                 "date": "2023-09-11",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Zetton Inc. (Aloha Table Inc.)",
+        "domain": "zetton.co.jp",
+        "country": "JP",
+        "timeline": [
+            {
+                "date": "2026-10-21",
+                "type": "claimed",
+                "group": "Climax Inc"
             }
         ]
     },
