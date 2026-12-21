@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-20",
+        "victim": "Caixa Geral de Depositos",
+        "domain": "cgd.pt",
+        "country": "PRT",
+        "summary": "Caixa Geral de Depositos (CGD), la plus grande banque du Portugal et propriété de l'État portugais, a temporairement suspendu l'accès à son site web et à son application suite à une cyberattaque survenue dimanche et détectée par ses systèmes de sécurité internes. La banque a assuré qu'aucune preuve de violation des données ou des comptes clients n'a été identifiée, et que les cartes de débit et de crédit fonctionnaient normalement. La Banque du Portugal a profité de cette attaque pour appeler les banques à renforcer leurs investissements en cybersécurité face à des attaques de plus en plus rapides et généralisées.",
+        "description": "",
+        "title": "Portugal’s largest bank latest victim in string of cyber attacks across Europe",
+        "url": "https://www.independent.co.uk/news/world/europe/portugal-caixa-geral-de-depositos-cyber-attack-b3106426.html",
+        "added": "2026-12-21"
+    },
+    {
+        "date": "2026-12-20",
         "victim": "Orlando Health",
         "domain": "orlandohealth.com",
         "country": "USA",
