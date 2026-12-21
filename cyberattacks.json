@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-21",
+        "victim": "Direction Générale du Trafic (DGT) en Espagne",
+        "domain": "dgt.es",
+        "country": "ESP",
+        "summary": "La Direction Générale du Trafic (DGT) en Espagne a annoncé avoir subi un incident de cybersécurité, entraînant des limitations temporaires de certains de ses services. L'organisme a pris des mesures exceptionnelles pour garantir la sécurité de ses systèmes et la protection des données des citoyens. La DGT travaille actuellement en coordination avec le Centre cryptologique national (CCN) et le Centre d'opérations de cybersécurité de l'administration générale de l'État (COCS) pour rétablir progressivement les services.",
+        "description": "",
+        "title": "",
+        "url": "https://x.com/DGTes/status/2135038574185623824",
+        "added": "2026-12-21"
+    },
+    {
+        "date": "2026-12-21",
         "victim": "Shree Renuka Sugars",
         "domain": "renukasugars.com",
         "country": "IND",
