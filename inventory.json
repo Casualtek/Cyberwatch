@@ -10200,6 +10200,18 @@
         ]
     },
     {
+        "victim": "Aviation Cargo Handling ExpAirts GmbH",
+        "domain": "ach-exp.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-10-27",
+                "type": "claimed",
+                "group": "osiris"
+            }
+        ]
+    },
+    {
         "victim": "ach.co.th",
         "domain": "ach.co.th",
         "country": "TH",
@@ -34604,6 +34616,18 @@
         ]
     },
     {
+        "victim": "atlashp.com",
+        "domain": "atlashp.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
+            }
+        ]
+    },
+    {
         "victim": "Atlas Ocean Voyages",
         "domain": "atlasoceanvoyages.com",
         "country": "US",
@@ -35376,6 +35400,18 @@
                 "date": "2023-03-09",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "Audio Note UK Ltd Information",
+        "domain": "audionote.co.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-10-26",
+                "type": "claimed",
+                "group": "osiris"
             }
         ]
     },
@@ -41690,6 +41726,18 @@
                 "date": "2025-06-20",
                 "type": "assessed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "baronandbudd.com",
+        "domain": "baronandbudd.com",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -105637,6 +105685,18 @@
         ]
     },
     {
+        "victim": "DraftKings",
+        "domain": "draftkings.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "N0n"
+            }
+        ]
+    },
+    {
         "victim": "draftPros",
         "domain": "draftpros.com",
         "country": "US",
@@ -116445,6 +116505,18 @@
         ]
     },
     {
+        "victim": "energreen.it",
+        "domain": "energreen.it",
+        "country": "IT",
+        "timeline": [
+            {
+                "date": "2026-10-12",
+                "type": "claimed",
+                "group": "settra"
+            }
+        ]
+    },
+    {
         "victim": "energyaction.com.au",
         "domain": "energyaction.com.au",
         "country": "AU",
@@ -123262,6 +123334,18 @@
                 "date": "2025-08-07",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "New Braunfels Vision Center",
+        "domain": "eyes4texas.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-06",
+                "type": "claimed",
+                "group": "osiris"
             }
         ]
     },
@@ -152830,6 +152914,18 @@
         ]
     },
     {
+        "victim": "Garden Valley School Division",
+        "domain": "gvsd.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "interlock"
+            }
+        ]
+    },
+    {
         "victim": "GV Service",
         "domain": "gvservice.com",
         "country": "IT",
@@ -157096,6 +157192,18 @@
             {
                 "date": "2024-10-04",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Herald Christian Health Center",
+        "domain": "hchla.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-10",
+                "type": "claimed",
+                "group": "osiris"
             }
         ]
     },
@@ -184549,7 +184657,7 @@
         ]
     },
     {
-        "victim": "JN attorney",
+        "victim": "jnattorney",
         "domain": "jnattorney.com",
         "country": "US",
         "timeline": [
@@ -184557,6 +184665,11 @@
                 "date": "2024-11-25",
                 "type": "claimed",
                 "group": "hunters"
+            },
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "incransom"
             },
             {
                 "date": "2024-10-20",
@@ -192731,6 +192844,18 @@
                 "date": "2025-01-01",
                 "type": "claimed",
                 "group": "ciphbit"
+            }
+        ]
+    },
+    {
+        "victim": "ki*****o.com",
+        "domain": "kitmondo.com",
+        "country": "CZ",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "everstake"
             }
         ]
     },
@@ -203277,14 +203402,19 @@
         ]
     },
     {
-        "victim": "leonardsexpress.com",
+        "victim": "Leonard's Express",
         "domain": "leonardsexpress.com",
-        "country": "US",
+        "country": "AU",
         "timeline": [
             {
                 "date": "2024-01-02",
                 "type": "claimed",
                 "group": "blackbasta"
+            },
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "qilin"
             },
             {
                 "date": "2023-12-05",
@@ -203742,6 +203872,18 @@
                 "date": "2024-10-03",
                 "type": "assessed",
                 "group": "blackbasta"
+            }
+        ]
+    },
+    {
+        "victim": "Leware Construction Company ofFlorida",
+        "domain": "lewarecc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -204979,6 +205121,18 @@
                 "date": "2026-04-28",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "lifelinescreening.com",
+        "domain": "lifelinescreening.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -206253,6 +206407,18 @@
                 "date": "2024-04-27",
                 "type": "assessed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "LiveRamp",
+        "domain": "liveramp.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "N0n"
             }
         ]
     },
@@ -215002,6 +215168,18 @@
         ]
     },
     {
+        "victim": "marquiscompanies.com",
+        "domain": "marquiscompanies.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
+            }
+        ]
+    },
+    {
         "victim": "marquscompanies.com",
         "domain": "marquscompanies.com",
         "country": "US",
@@ -223524,6 +223702,18 @@
         ]
     },
     {
+        "victim": "Methodist Hospitals in Northwest Indiana",
+        "domain": "methodisthospitals.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-06",
+                "type": "claimed",
+                "group": "osiris"
+            }
+        ]
+    },
+    {
         "victim": "www.metlife.com",
         "domain": "metlife.com",
         "country": "US",
@@ -226521,6 +226711,11 @@
         "country": "US",
         "timeline": [
             {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "play"
+            },
+            {
                 "date": "2026-10-30",
                 "type": "assessed",
                 "group": "play"
@@ -228609,6 +228804,29 @@
                 "date": "2026-04-05",
                 "type": "claimed",
                 "group": "nova"
+            }
+        ]
+    },
+    {
+        "victim": "MKG Bremen",
+        "domain": "mkg-bremen.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-10-22",
+                "type": "claimed",
+                "group": "osiris"
+            },
+            {
+                "date": "2026-11-13",
+                "type": "discovered",
+                "summary": "Un centre de soins médicaux (MKG Bremen) à Brême a été victime d'une cyberattaque ayant entraîné la fuite de données personnelles de patients. Les informations compromises incluent des données d'identification (nom, adresse, date de naissance, contacts) ainsi que des dossiers médicaux (notes de médecins, radiographies, diagnostics). Les autorités et des experts externes sont mobilisés pour enquêter sur l'étendue de la violation et prévenir les risques d'usurpation d'identité ou de phishing.",
+                "title": "Cyberangriff bei MKG Bremen: Hacker stehlen Daten aus Patientenakten",
+                "url": "https://www.weser-kurier.de/bremen/cyberangriff-bei-mkg-bremen-hacker-stehlen-daten-aus-patientenakten-doc88eyaphsi2b3ezx8jpm"
+            },
+            {
+                "date": "2026-10-07",
+                "type": "reported"
             }
         ]
     },
@@ -248446,6 +248664,18 @@
         ]
     },
     {
+        "victim": "NUCO Controls",
+        "domain": "nucocontrols.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-26",
+                "type": "claimed",
+                "group": "osiris"
+            }
+        ]
+    },
+    {
         "victim": "Nucor Corporation",
         "domain": "nucor.com",
         "country": "US",
@@ -255508,7 +255738,7 @@
         ]
     },
     {
-        "victim": "ORU Mabee Center",
+        "victim": "Oral Roberts University",
         "domain": "oru.edu",
         "country": "US",
         "timeline": [
@@ -255516,6 +255746,11 @@
                 "date": "2025-01-24",
                 "type": "claimed",
                 "group": "rhysida"
+            },
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -278961,6 +279196,18 @@
         ]
     },
     {
+        "victim": "Quality Air",
+        "domain": "qualityairinc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "akira"
+            }
+        ]
+    },
+    {
         "victim": "qualitybillingservice.com",
         "domain": "qualitybillingservice.com",
         "country": "US",
@@ -279217,6 +279464,18 @@
                 "date": "2026-07-27",
                 "type": "claimed",
                 "group": "CRPxO"
+            }
+        ]
+    },
+    {
+        "victim": "The Queenan Law Firm",
+        "domain": "queenanlaw.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "osiris"
             }
         ]
     },
@@ -279728,6 +279987,18 @@
                 "date": "2025-01-09",
                 "type": "claimed",
                 "group": "medusa"
+            }
+        ]
+    },
+    {
+        "victim": "R3 Composites",
+        "domain": "r3composites.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "akira"
             }
         ]
     },
@@ -280726,6 +280997,18 @@
                 "date": "2026-01-30",
                 "type": "assessed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "raleighortho.com",
+        "domain": "raleighortho.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -293947,6 +294230,18 @@
         ]
     },
     {
+        "victim": "sacheminc.com",
+        "domain": "sacheminc.com",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
+            }
+        ]
+    },
+    {
         "victim": "sacities.net",
         "domain": "sacities.net",
         "country": "ZA",
@@ -294148,6 +294443,18 @@
                 "date": "2025-11-20",
                 "type": "claimed",
                 "group": "coinbasecartel"
+            }
+        ]
+    },
+    {
+        "victim": "safcodental.com",
+        "domain": "safcodental.com",
+        "country": "SA",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -298516,6 +298823,18 @@
                 "date": "2025-06-24",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "sbhny.org",
+        "domain": "sbhny.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -305361,6 +305680,18 @@
                 "date": "2025-10-16",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "shannonhealth.com",
+        "domain": "shannonhealth.com",
+        "country": "IE",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Curious Worm"
             }
         ]
     },
@@ -325114,6 +325445,18 @@
         ]
     },
     {
+        "victim": "SUNNIER HOMES",
+        "domain": "sunnierhomes.com",
+        "country": "ES",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Panzer"
+            }
+        ]
+    },
+    {
         "victim": "Sunnking SustainableSolutions",
         "domain": "sunnking.com",
         "country": "US",
@@ -337228,6 +337571,18 @@
         ]
     },
     {
+        "victim": "Dep",
+        "domain": "thermogroup.com.ve",
+        "country": "VE",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "medusalocker"
+            }
+        ]
+    },
+    {
         "victim": "thermoid.com",
         "domain": "thermoid.com",
         "country": "US",
@@ -339173,6 +339528,18 @@
                 "date": "2024-10-13",
                 "type": "claimed",
                 "group": "sarcoma"
+            }
+        ]
+    },
+    {
+        "victim": "Professional baseball club Wisconsin Timber Rattlers",
+        "domain": "timberrattlers.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "qilin"
             }
         ]
     },
@@ -348195,6 +348562,18 @@
                 "date": "2023-06-18",
                 "type": "claimed",
                 "group": "rhysida"
+            }
+        ]
+    },
+    {
+        "victim": "Tyfone",
+        "domain": "tyfone.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-11",
+                "type": "claimed",
+                "group": "Aoqin"
             }
         ]
     },
