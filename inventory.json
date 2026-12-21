@@ -18471,6 +18471,18 @@
         ]
     },
     {
+        "victim": "Albion Online Data Project",
+        "domain": "albion-online-data.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "Vexy Ransomware"
+            }
+        ]
+    },
+    {
         "victim": "Albion College",
         "domain": "albion.edu",
         "country": "US",
@@ -64204,6 +64216,18 @@
         ]
     },
     {
+        "victim": "carrollins.com",
+        "domain": "carrollins.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "everstake"
+            }
+        ]
+    },
+    {
         "victim": "Carrollton Ear Nose and Throat",
         "domain": "carrolltonent.com",
         "country": "US",
@@ -74341,6 +74365,18 @@
             {
                 "date": "2024-08-25",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "citicpacific.com",
+        "domain": "citicpacific.com",
+        "country": "HK",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "krybit"
             }
         ]
     },
@@ -91665,6 +91701,18 @@
                 "date": "2025-02-17",
                 "type": "claimed",
                 "group": "play"
+            }
+        ]
+    },
+    {
+        "victim": "Cuomo LLC",
+        "domain": "cuomollc.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "anubis"
             }
         ]
     },
@@ -122428,6 +122476,18 @@
         ]
     },
     {
+        "victim": "Expedia Group, Inc.",
+        "domain": "expediagroup.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-03",
+                "type": "claimed",
+                "group": "N0n"
+            }
+        ]
+    },
+    {
         "victim": "EXPEDITOR",
         "domain": "expeditor.com",
         "country": "US",
@@ -127111,6 +127171,18 @@
                 "date": "2023-09-23",
                 "type": "claimed",
                 "group": "bianlian"
+            }
+        ]
+    },
+    {
+        "victim": "fhiworks",
+        "domain": "fhiworks.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "iah6477"
             }
         ]
     },
@@ -132033,6 +132105,18 @@
                 "date": "2023-10-12",
                 "type": "assessed",
                 "group": "blackbasta"
+            }
+        ]
+    },
+    {
+        "victim": "Fortox Security Group",
+        "domain": "fortoxsecurity.com",
+        "country": "CO",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Aoqin"
             }
         ]
     },
@@ -147987,6 +148071,18 @@
         ]
     },
     {
+        "victim": "Greentech Renewables",
+        "domain": "greentechrenewables.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "metaencryptor"
+            }
+        ]
+    },
+    {
         "victim": "GreenValley International",
         "domain": "greenvalleyintl.com",
         "country": "US",
@@ -148696,6 +148792,18 @@
                 "date": "2025-04-21",
                 "type": "assessed",
                 "group": "worldleaks"
+            }
+        ]
+    },
+    {
+        "victim": "Grupa ABS",
+        "domain": "groupa-abs.pl",
+        "country": "PL",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Panzer"
             }
         ]
     },
@@ -157439,6 +157547,18 @@
         ]
     },
     {
+        "victim": "Heartland Honda",
+        "domain": "heartlandhonda.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Global Secret Group"
+            }
+        ]
+    },
+    {
         "victim": "heartlandrvs.com",
         "domain": "heartlandrvs.com",
         "country": "US",
@@ -159840,6 +159960,18 @@
         ]
     },
     {
+        "victim": "Texas HHSC",
+        "domain": "hhs.texas.gov",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "BYOD"
+            }
+        ]
+    },
+    {
         "victim": "Hudson & Hudson SignProducts",
         "domain": "hhsignproducts.com",
         "country": "US",
@@ -162152,6 +162284,18 @@
                 "date": "2023-12-01",
                 "type": "claimed",
                 "group": "lockbit3"
+            }
+        ]
+    },
+    {
+        "victim": "hnopvm.org",
+        "domain": "hnopvm.org",
+        "country": "HK",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "AuditTeam"
             }
         ]
     },
@@ -170042,6 +170186,18 @@
             {
                 "date": "2026-01-20",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "IE & E Industries",
+        "domain": "ie-e.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-08",
+                "type": "claimed",
+                "group": "Orova"
             }
         ]
     },
@@ -178206,6 +178362,18 @@
         ]
     },
     {
+        "victim": "Irwin Automotive Group",
+        "domain": "irwinzone.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Aoqin"
+            }
+        ]
+    },
+    {
         "victim": "ISA",
         "domain": "isaitaly.com",
         "country": "IT",
@@ -183256,6 +183424,18 @@
         ]
     },
     {
+        "victim": "JH Technology",
+        "domain": "jhtechno.co.kr",
+        "country": "KR",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "metaencryptor"
+            }
+        ]
+    },
+    {
         "victim": "JHU.EDU",
         "domain": "jhu.edu",
         "country": "",
@@ -183728,6 +183908,18 @@
             {
                 "date": "2025-08-31",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "jltrust.com",
+        "domain": "jltrust.com",
+        "country": "SG",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "AuditTeam"
             }
         ]
     },
@@ -184309,6 +184501,18 @@
             {
                 "date": "2023-09-28",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Johnson Development Corp.",
+        "domain": "johnsondevelopment.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "aurora"
             }
         ]
     },
@@ -185675,6 +185879,18 @@
                 "date": "2023-07-14",
                 "type": "claimed",
                 "group": "clop"
+            }
+        ]
+    },
+    {
+        "victim": "JTK Solutions",
+        "domain": "jtksolutions.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "morpheus"
             }
         ]
     },
@@ -196767,6 +196983,18 @@
         ]
     },
     {
+        "victim": "La'ala Al Kuwait Real Estate Co KSCC",
+        "domain": "laalaalkuwait.com",
+        "country": "KW",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Eclipse"
+            }
+        ]
+    },
+    {
         "victim": "Alliance Virgil Roberts Leadership Academy",
         "domain": "laalliance.org",
         "country": "",
@@ -205681,6 +205909,18 @@
                 "date": "2023-01-17",
                 "type": "claimed",
                 "group": "royal"
+            }
+        ]
+    },
+    {
+        "victim": "Living Word Schools",
+        "domain": "livingwordschools.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-07",
+                "type": "claimed",
+                "group": "Vexy Ransomware"
             }
         ]
     },
@@ -218631,6 +218871,18 @@
                 "date": "2025-12-25",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "M.C.S. Steel Public Company Limited",
+        "domain": "mcssteel.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2025-12-13",
+                "type": "claimed",
+                "group": "rhysida"
             }
         ]
     },
@@ -242201,6 +242453,18 @@
         ]
     },
     {
+        "victim": "niclibya.com",
+        "domain": "niclibya.com",
+        "country": "LY",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "krybit"
+            }
+        ]
+    },
+    {
         "victim": "Nicole Miller",
         "domain": "nicolemiller.com",
         "country": "",
@@ -254425,6 +254689,18 @@
         ]
     },
     {
+        "victim": "Ornico",
+        "domain": "ornico.co",
+        "country": "ZA",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Global Secret Group"
+            }
+        ]
+    },
+    {
         "victim": "Office Of The Registrar Of Political Parties",
         "domain": "orpp.or.ke",
         "country": "KE",
@@ -261710,6 +261986,18 @@
             {
                 "date": "2025-03-13",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Pelican ICT",
+        "domain": "pelican-ict.nl",
+        "country": "NL",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "AuditTeam"
             }
         ]
     },
@@ -290636,6 +290924,18 @@
         ]
     },
     {
+        "victim": "roycegroup",
+        "domain": "roycegroup.ltd.uk",
+        "country": "GB",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "AuditTeam"
+            }
+        ]
+    },
+    {
         "victim": "roys.co.uk",
         "domain": "roys.co.uk",
         "country": "UK",
@@ -290866,6 +291166,29 @@
                 "date": "2026-10-30",
                 "type": "claimed",
                 "group": "qilin"
+            }
+        ]
+    },
+    {
+        "victim": "rrh.org",
+        "domain": "rrh.org",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "Scarlettgroup"
+            },
+            {
+                "date": "2026-11-11",
+                "type": "discovered",
+                "summary": "Ridgecrest Regional Hospital (RRH) a dû mettre ses systèmes hors ligne suite à un incident de cybersécurité. Le groupe ScarlettGroup a listé le domaine de l'hôpital sur son site d'extorsion, affirmant détenir des dossiers patients, employés, de paie, cliniques et financiers. L'incident a entraîné des retards dans le traitement des ordonnances à la pharmacie. Bien que des menaces d'extorsion aient été documentées, l'hôpital n'a pas confirmé l'attribution de l'attaque ni la nature exacte de l'incident (rançongiciel ou vol de données).",
+                "title": "Ridgecrest Regional Hospital in California takes systems offline after cyber incident",
+                "url": "https://dysruptionhub.com/ridgecrest-california-hospital-cyber-incident/?utm_source=rss"
+            },
+            {
+                "date": "2026-11-09",
+                "type": "reported"
             }
         ]
     },
@@ -316291,6 +316614,18 @@
         ]
     },
     {
+        "victim": "Cameroon government troops leaked",
+        "domain": "spm.gov.cm",
+        "country": "CM",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "HYFLOCK"
+            }
+        ]
+    },
+    {
         "victim": "Sociedad Portuaria Mardique S.A.",
         "domain": "spmardique.com",
         "country": "CO",
@@ -323607,6 +323942,18 @@
         ]
     },
     {
+        "victim": "sumoteks.com",
+        "domain": "sumoteks.com",
+        "country": "TR",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "krybit"
+            }
+        ]
+    },
+    {
         "victim": "sumperk.cz",
         "domain": "sumperk.cz",
         "country": "CZ",
@@ -329121,6 +329468,18 @@
                 "date": "2026-07-22",
                 "type": "assessed",
                 "group": "akira"
+            }
+        ]
+    },
+    {
+        "victim": "www.tasteofasia.com.hk",
+        "domain": "tasteofasia.com.hk",
+        "country": "HK",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "krybit"
             }
         ]
     },
@@ -349750,6 +350109,18 @@
         ]
     },
     {
+        "victim": "UNIC Technology (Thailand) Co., Ltd",
+        "domain": "unicgroup.com",
+        "country": "TH",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "krybit"
+            }
+        ]
+    },
+    {
         "victim": "Unico Data,INSYS Industriesysteme,PathA Suisse,PB Swiss Tools,Boess Gruppe",
         "domain": "unico.ch insys.ch pathe.ch pbswisstools.com boess.ch",
         "country": "CH",
@@ -354691,6 +355062,29 @@
                 "date": "2026-01-28",
                 "type": "claimed",
                 "group": "devman"
+            }
+        ]
+    },
+    {
+        "victim": "Vanderbilt EDU",
+        "domain": "vanderbilt.edu",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "BYOD"
+            },
+            {
+                "date": "2026-11-11",
+                "type": "discovered",
+                "summary": "L'Université Vanderbilt a été victime d'une cyberattaque par logiciel malveillant, attribuée au groupe \"BYOD\". L'attaque a commencé le lundi matin, entraînant la propagation de logiciels malveillants et la modification de fichiers au format .byod. L'université a dû demander à sa communauté de déconnectée immédiatement de son réseau. Selon les informations disponibles, les pirates auraient obtenu des données personnelles étendues, incluant des dossiers d'étudiants et plus d'un million de numéros de sécurité sociale.",
+                "title": "Ransomware Attack Puts Vanderbilt on Lockdown",
+                "url": "https://www.nashvillescene.com/news/pithinthewind/vanderbilt-university-cyber-attack-lockdown/article_c7136f1f-a103-4e75-93bc-826ca02e894e.html"
+            },
+            {
+                "date": "2026-11-09",
+                "type": "reported"
             }
         ]
     },
@@ -361066,6 +361460,18 @@
             {
                 "date": "2026-01-01",
                 "type": "reported"
+            }
+        ]
+    },
+    {
+        "victim": "Vertex Pharmaceuticals Incorporated",
+        "domain": "vrtx.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-02",
+                "type": "claimed",
+                "group": "N0n"
             }
         ]
     },
@@ -367710,6 +368116,18 @@
                 "date": "2023-11-28",
                 "type": "claimed",
                 "group": "8base"
+            }
+        ]
+    },
+    {
+        "victim": "Wilentz, Goldman & Spitzer",
+        "domain": "wilentz.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-09",
+                "type": "claimed",
+                "group": "SilentRansomGroup"
             }
         ]
     },
