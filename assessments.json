@@ -1,5 +1,12 @@
 [
   {
+    "victim": "Hurley",
+    "domain": "hurleyco.net",
+    "country": "US",
+    "date": "2026-09-14",
+    "group": "play"
+  },
+  {
     "victim": "Red Star Oil",
     "domain": "redstaroil.com",
     "country": "US",
@@ -513,7 +520,7 @@
   {
     "victim": "Signworx",
     "domain": "signworx.net",
-    "country": "US",
+    "country": "GB",
     "date": "2026-11-03",
     "group": "play"
   },
@@ -21910,7 +21917,7 @@
     "group": "frag"
   },
   {
-    "victim": "JN attorney",
+    "victim": "jnattorney",
     "domain": "jnattorney.com",
     "country": "US",
     "date": "2024-10-20",
@@ -30457,9 +30464,9 @@
     "group": "blackbasta"
   },
   {
-    "victim": "leonardsexpress.com",
+    "victim": "Leonard's Express",
     "domain": "leonardsexpress.com",
-    "country": "US",
+    "country": "AU",
     "date": "2023-12-05",
     "group": "blackbasta"
   },
