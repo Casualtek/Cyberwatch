@@ -311842,6 +311842,18 @@
         ]
     },
     {
+        "victim": "SLM Facilities",
+        "domain": "slmfacilities.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-30",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "San Luis Obispo County Office of Education",
         "domain": "slocoe.org",
         "country": "",
