@@ -150221,6 +150221,18 @@
         ]
     },
     {
+        "victim": "grupodapsa.com",
+        "domain": "grupodapsa.com",
+        "country": "MX",
+        "timeline": [
+            {
+                "date": "2026-11-16",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "Grupo D'arc",
         "domain": "grupodarc.com.ar",
         "country": "AR",
