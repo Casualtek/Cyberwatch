@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-20",
+        "victim": "YAGEO",
+        "domain": "yageogroup.com",
+        "country": "TWN",
+        "summary": "Après détection d'un incident de sécurité, Yageo a immédiatement mis en œuvre des mesures de confinement et a fait appel à des spécialistes externes pour l'enquête et la remédiation. Selon les premières constatations, aucune donnée personnelle n'a été compromise et l'incident n'a eu aucun impact matériel sur les opérations commerciales ou la rentabilité de l'entreprise.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=62030&spoke_date=20261222&co_id=2327",
+        "added": "2026-12-23"
+    },
+    {
+        "date": "2026-12-20",
         "victim": "Cathay United Bank",
         "domain": "cathaybk.com.tw",
         "country": "TWN",
