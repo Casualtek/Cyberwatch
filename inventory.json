@@ -33142,6 +33142,18 @@
         ]
     },
     {
+        "victim": "Assured Storm Protection",
+        "domain": "assuredstormwindow.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-11",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "www.assurified.com",
         "domain": "assurified.com",
         "country": "NL",
