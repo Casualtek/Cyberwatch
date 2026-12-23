@@ -345032,6 +345032,18 @@
         ]
     },
     {
+        "victim": "Tridus",
+        "domain": "tridus.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-12",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "triella.com",
         "domain": "triella.com",
         "country": "CA",
