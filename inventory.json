@@ -101890,6 +101890,18 @@
         ]
     },
     {
+        "victim": "directenergy.com",
+        "domain": "directenergy.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-11-29",
+                "type": "assessed",
+                "group": "lockbit5"
+            }
+        ]
+    },
+    {
         "victim": "directex.net",
         "domain": "directex.net",
         "country": "US",
