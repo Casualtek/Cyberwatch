@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-20",
+        "victim": "Cathay United Bank",
+        "domain": "cathaybk.com.tw",
+        "country": "TWN",
+        "summary": "Le 20 décembre 2026, la Cathay United Bank (filiale de Cathay Financial Holdings) a subi une cyberattaque visant ses services en ligne, notamment sa banque à distance et son assistant intelligent « Alpha ». La banque a réussi à bloquer les attaques et a temporairement suspendu les services concernés par mesure de sécurité. Des experts externes ont été engagés pour mener une enquête approfondie.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=65028&spoke_date=20261221&co_id=2882",
+        "added": "2026-12-23"
+    },
+    {
+        "date": "2026-12-20",
         "victim": "Caixa Geral de Depositos",
         "domain": "cgd.pt",
         "country": "PRT",
