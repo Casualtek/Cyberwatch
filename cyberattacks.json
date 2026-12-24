@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-19",
+        "victim": "Namibia Water Corporation (NamWater)",
+        "domain": "namwater.com.na",
+        "country": "NAM",
+        "summary": "L'équipe de réponse aux incidents de cybersécurité de Namibie (NAM-CSIRT) enquête sur une cyberattaque visant les systèmes informatiques de la Namibia Water Corporation (NamWater). L'incident a été détecté le 19 décembre 2026.",
+        "description": "",
+        "title": "NAM-CSIRT investigates cyberattack on NamWater",
+        "url": "https://www.nampa.org/text/23097253",
+        "added": "2026-12-24"
+    },
+    {
         "date": "2026-12-20",
         "victim": "YAGEO",
         "domain": "yageogroup.com",
