@@ -207088,11 +207088,16 @@
     {
         "victim": "Locati Architects",
         "domain": "locatiarchitects.com",
-        "country": "AU",
+        "country": "US",
         "timeline": [
             {
                 "date": "2026-07-04",
                 "type": "claimed",
+                "group": "play"
+            },
+            {
+                "date": "2026-06-29",
+                "type": "assessed",
                 "group": "play"
             }
         ]
