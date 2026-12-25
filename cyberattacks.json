@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-20",
+        "victim": "CAISM (Hospital da Mulher Prof. Dr. José Aristodemo Pinotti)",
+        "domain": "unicamp.br",
+        "country": "BRA",
+        "summary": "Un serveur Windows utilisé pour un accélérateur linéaire (équipement de radiothérapie) du CAISM a été victime d'une attaque par ransomware le 20 décembre 2026. Les attaquants ont chiffré le contenu du disque et ont exigé une rançon. Bien qu'il y ait eu un retard dans le traitement des patients de radiothérapie entre le 21 et le 23 décembre, aucune donnée n'a été exfiltrée. Les équipes informatiques ont pu restaurer le système à partir de sauvegardes sans perte de données ni de programmes, et aucune rançon n'a été payée. Des mesures de sécurité supplémentaires ont été prises et une enquête est en cours.",
+        "description": "",
+        "title": "Invasão de sistema computacional no CAISM-Unicamp - DETIC - Diretoria Executiva de Tecnologia de Informação e Comunicação",
+        "url": "https://www.detic.unicamp.br/2026/12/23/invasao-de-sistema-computacional-no-caism-unicamp/",
+        "added": "2026-12-25"
+    },
+    {
         "date": "2026-12-15",
         "victim": "SouthGobi",
         "domain": "southgobi.com",
