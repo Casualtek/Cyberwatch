@@ -367488,6 +367488,18 @@
         ]
     },
     {
+        "victim": "Western Scale",
+        "domain": "westernscale.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-12-08",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Western Supplies, Inc",
         "domain": "westernsupplies.com",
         "country": "US",
