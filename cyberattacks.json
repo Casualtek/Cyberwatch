@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-23",
+        "victim": "Advantech Co., Ltd.",
+        "domain": "advantech.com",
+        "country": "TWN",
+        "summary": "Le 23 décembre 2026, la société Advantech Co., Ltd. a été victime d'un incident de cybersécurité. L'entreprise a immédiatement activé ses protocoles de réponse en isolant les systèmes, en désactivant les comptes compromis, en renouvelant les identifiants et en supprimant les logiciels malveillants identifiés. L'incident n'a causé aucune perturbation opérationnelle ni impact matériel significatif, bien que l'évaluation des données potentiellement affectées soit toujours en cours.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=201824&spoke_date=20261223&co_id=2395",
+        "added": "2026-12-25"
+    },
+    {
         "date": "2026-12-20",
         "victim": "CAISM (Hospital da Mulher Prof. Dr. José Aristodemo Pinotti)",
         "domain": "unicamp.br",
