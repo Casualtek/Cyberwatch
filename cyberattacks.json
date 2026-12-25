@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-15",
+        "victim": "SouthGobi",
+        "domain": "southgobi.com",
+        "country": "CAN",
+        "summary": "SouthGobi a détecté une attaque par ransomware le 15 décembre 2026. Cette attaque a entraîné un accès non autorisé à des données confidentielles ainsi que le chiffrement d'informations relatives à la production, aux finances et à l'administration. Bien que les opérations minières et les ventes de charbon se poursuivent normalement, les activités commerciales pourraient être temporairement affectées pendant la phase de récupération.",
+        "description": "",
+        "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
+        "url": "https://www.tradingview.com/news/tradingview:c1b101eea51b3:0-southgobi-resources-ltd-sgq-reports-ransomware-incident-mine-operations-continue/",
+        "added": "2026-12-25"
+    },
+    {
         "date": "2026-12-19",
         "victim": "Namibia Water Corporation (NamWater)",
         "domain": "namwater.com.na",
