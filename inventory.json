@@ -223714,6 +223714,11 @@
                 "date": "2026-08-31",
                 "type": "claimed",
                 "group": "play"
+            },
+            {
+                "date": "2026-06-11",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
