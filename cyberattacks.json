@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-24",
+        "victim": "Kraków",
+        "domain": "krakow.pl",
+        "country": "POL",
+        "summary": "Le 24 décembre, la mairie de Cracovie a détecté un incident de cybersécurité touchant son infrastructure informatique. Par mesure de protection, l'accès à certains systèmes a été temporairement restreint, notamment le portail Open Data et certains services de l'application mKraków. Les autorités ainsi que l'équipe nationale de réponse aux incidents (CSIRT NASK) ont été informées. Les services informatiques de la ville travaillent actuellement à la sécurisation de l'infrastructure et à la restauration des services, tout en vérifiant si des données personnelles ont été divulguées.",
+        "description": "",
+        "title": "",
+        "url": "https://x.com/krakow_pl/status/2136115814172430720",
+        "added": "2026-12-25"
+    },
+    {
         "date": "2026-12-23",
         "victim": "Advantech Co., Ltd.",
         "domain": "advantech.com",
