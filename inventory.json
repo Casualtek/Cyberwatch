@@ -287832,6 +287832,18 @@
         ]
     },
     {
+        "victim": "Rhode Island Novelty",
+        "domain": "rinovelty.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-04",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "rioglass-solar",
         "domain": "rioglass.com",
         "country": "US",
