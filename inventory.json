@@ -112193,6 +112193,18 @@
         ]
     },
     {
+        "victim": "eGain",
+        "domain": "egain.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-01",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Egaraset",
         "domain": "egaraset.com",
         "country": "ES",
