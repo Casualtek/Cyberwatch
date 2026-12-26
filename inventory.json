@@ -13250,6 +13250,17 @@
                 "date": "2026-09-29",
                 "type": "claimed",
                 "group": "chaos"
+            },
+            {
+                "date": "2026-12-25",
+                "type": "discovered",
+                "summary": "Le 23 décembre 2026, la société Advantech Co., Ltd. a été victime d'un incident de cybersécurité. L'entreprise a immédiatement activé ses protocoles de réponse en isolant les systèmes, en désactivant les comptes compromis, en renouvelant les identifiants et en supprimant les logiciels malveillants identifiés. L'incident n'a causé aucune perturbation opérationnelle ni impact matériel significatif, bien que l'évaluation des données potentiellement affectées soit toujours en cours.",
+                "title": "Today's Information",
+                "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=201824&spoke_date=20261223&co_id=2395"
+            },
+            {
+                "date": "2026-12-23",
+                "type": "reported"
             }
         ]
     },
@@ -18062,6 +18073,18 @@
                 "date": "2023-10-27",
                 "type": "claimed",
                 "group": "incransom"
+            }
+        ]
+    },
+    {
+        "victim": "A la mode",
+        "domain": "alamode.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-10-26",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
