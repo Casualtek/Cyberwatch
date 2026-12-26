@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-24",
+        "victim": "Lion Travel Service Co., Ltd.",
+        "domain": "liontravel.com",
+        "country": "TWN",
+        "summary": "Le 24 décembre 2026, la société Lion Travel Service Co., Ltd. a détecté un accès anormal à certains de ses systèmes. L'équipe de sécurité a immédiatement mis à jour les mécanismes de protection et a signalé l'incident aux autorités compétentes ainsi qu'aux forces de l'ordre. L'entreprise a également diffusé des alertes anti-fraude à destination des voyageurs via son site web, par SMS et par annonces vocales. L'incident n'a eu aucun impact matériel sur les opérations de la société, dont tous les services fonctionnent normalement. Lion Travel a précisé être couverte par une assurance cybersécurité pour cet événement.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=133154&spoke_date=20261226&co_id=2731",
+        "added": "2026-12-26"
+    },
+    {
+        "date": "2026-12-24",
         "victim": "Kraków",
         "domain": "krakow.pl",
         "country": "POL",
