@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-25",
+        "victim": "Elite Semiconductor Microelectronics Tech (ESMT)",
+        "domain": "esmt.com.tw",
+        "country": "TWN",
+        "summary": "Qilin a revendiqué sur le dark web avoir dérobé des données appartenant à ESMT. L'entreprise a immédiatement activé son plan de réponse, isolant les systèmes touchés et initiant des procédures de récupération via des sauvegardes. Bien que certaines données aient été confirmées comme compromises (la nature et l'étendue restant à déterminer), l'activité opérationnelle de la société n'est pas perturbée. L'incident n'a pas eu d'impact matériel significatif sur les finances ou les opérations commerciales de l'entreprise.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=151904&spoke_date=20261226&co_id=3006",
+        "added": "2026-12-26"
+    },
+    {
         "date": "2026-12-24",
         "victim": "Lion Travel Service Co., Ltd.",
         "domain": "liontravel.com",
