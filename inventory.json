@@ -373619,6 +373619,18 @@
         ]
     },
     {
+        "victim": "Western Water",
+        "domain": "wwwsco.com",
+        "country": "US",
+        "timeline": [
+            {
+                "date": "2026-12-11",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Wyatt Detention Center",
         "domain": "wyattdetention.com",
         "country": "US",
