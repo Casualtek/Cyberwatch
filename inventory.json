@@ -254993,6 +254993,18 @@
         ]
     },
     {
+        "victim": "Oralhome",
+        "domain": "oralhome.com.co",
+        "country": "CO",
+        "timeline": [
+            {
+                "date": "2026-12-16",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "orange.com",
         "domain": "orange.com",
         "country": "FR",
