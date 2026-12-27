@@ -195683,6 +195683,11 @@
                 "date": "2026-08-31",
                 "type": "claimed",
                 "group": "play"
+            },
+            {
+                "date": "2026-08-23",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
@@ -206124,6 +206129,17 @@
             },
             {
                 "date": "2023-11-20",
+                "type": "reported"
+            },
+            {
+                "date": "2026-12-26",
+                "type": "discovered",
+                "summary": "Le 24 décembre 2026, la société Lion Travel Service Co., Ltd. a détecté un accès anormal à certains de ses systèmes. L'équipe de sécurité a immédiatement mis à jour les mécanismes de protection et a signalé l'incident aux autorités compétentes ainsi qu'aux forces de l'ordre. L'entreprise a également diffusé des alertes anti-fraude à destination des voyageurs via son site web, par SMS et par annonces vocales. L'incident n'a eu aucun impact matériel sur les opérations de la société, dont tous les services fonctionnent normalement. Lion Travel a précisé être couverte par une assurance cybersécurité pour cet événement.",
+                "title": "Today's Information",
+                "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=1&spoke_time=133154&spoke_date=20261226&co_id=2731"
+            },
+            {
+                "date": "2026-12-24",
                 "type": "reported"
             }
         ]
