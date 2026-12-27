@@ -104699,6 +104699,18 @@
         ]
     },
     {
+        "victim": "E doppler",
+        "domain": "dopplerschirme.com",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-12-08",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "doprastav.sk",
         "domain": "doprastav.sk",
         "country": "SK",
