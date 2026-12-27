@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-21",
+        "victim": "Adesso SE",
+        "domain": "adesso.de",
+        "country": "DEU",
+        "summary": "Adesso SE a détecté une cyberattaque le 21 décembre 2026 ciblant des systèmes Atlassian (Jira et Confluence) hébergés chez un prestataire, ainsi que le système de développement interne Aurum. Les premières activités suspectes ont été relevées le 18 décembre. Des mesures immédiates ont été prises, incluant la mise hors service des systèmes affectés. Une enquête forensique est en cours pour déterminer l'étendue des données compromises. Les autorités compétentes ont été informées.",
+        "description": "",
+        "title": "adesso informiert über Sicherheitsvorfall im Zusammenhang mit Projekt-Tools",
+        "url": "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+        "added": "2026-12-27"
+    },
+    {
         "date": "2026-11-03",
         "victim": "Mistral AI",
         "domain": "mistral.ai",
