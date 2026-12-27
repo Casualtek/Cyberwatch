@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Université de Californie (UC)",
+        "domain": "universityofcalifornia.edu",
+        "country": "USA",
+        "summary": "L'Université de Californie (UC) a été informée d'une vulnérabilité de sécurité affectant Trellix, une plateforme logicielle de cybersécurité tierce utilisée sur certains de ses sites. Des mises à jour de sécurité d'urgence ont été appliquées. L'UC enquête actuellement sur l'étendue de l'incident avec Trellix et des experts externes. À ce stade, il n'y a aucune preuve que des données personnelles aient été compromises, mais les individus concernés seront notifiés si cela est confirmé.",
+        "description": "",
+        "title": "Trellix cybersecurity incident under investigation | UCnet",
+        "url": "https://ucnet.universityofcalifornia.edu/employee-news/trellix-cybersecurity-incident-under-investigation/",
+        "added": "2026-12-27"
+    },
+    {
         "date": "2026-12-24",
         "victim": "University of Arizona",
         "domain": "arizona.edu",
