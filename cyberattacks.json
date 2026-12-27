@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-24",
+        "victim": "University of Arizona",
+        "domain": "arizona.edu",
+        "country": "USA",
+        "summary": "L'Université d'Arizona a signalé un incident de cybersécurité survenu le jeudi 24 décembre. Par mesure de précaution, l'accès temporaire à plusieurs systèmes universitaires nécessitant un identifiant et un mot de passe (incluant Microsoft 365, UAccess, EDGE Learning, Brightspace et Box) a été suspendu pendant que les équipes travaillent à la résolution du problème.",
+        "description": "",
+        "title": "Cybersecurity Incident Updates",
+        "url": "https://it.arizona.edu/incident",
+        "added": "2026-12-27"
+    },
+    {
         "date": "2026-12-25",
         "victim": "Elite Semiconductor Microelectronics Tech (ESMT)",
         "domain": "esmt.com.tw",
