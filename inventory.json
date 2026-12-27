@@ -215972,6 +215972,18 @@
         ]
     },
     {
+        "victim": "Maschek Automobile GmbH",
+        "domain": "maschek-automobile.de",
+        "country": "DE",
+        "timeline": [
+            {
+                "date": "2026-12-09",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "Maschinen-Stockert",
         "domain": "maschinen-stockert.de",
         "country": "DE",
