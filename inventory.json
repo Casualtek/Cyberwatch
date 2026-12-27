@@ -200836,11 +200836,16 @@
     {
         "victim": "Latoplast",
         "domain": "latoplast.com",
-        "country": "LV",
+        "country": "CA",
         "timeline": [
             {
                 "date": "2026-08-20",
                 "type": "claimed",
+                "group": "play"
+            },
+            {
+                "date": "2026-08-12",
+                "type": "assessed",
                 "group": "play"
             }
         ]
