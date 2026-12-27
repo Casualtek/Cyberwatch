@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-11-03",
+        "victim": "Mistral AI",
+        "domain": "mistral.ai",
+        "country": "FRA",
+        "summary": "Mistral AI, une société française d'intelligence artificielle, a informé certains utilisateurs d'une cyberattaque ayant affecté son infrastructure cloud, spécifiquement les environnements de travail (sandboxes) de ses outils Vibe Code et Vibe Work. L'accès non autorisé a été confirmé sur des sandboxes créées les 3 et 4 novembre 2026. Les données potentiellement compromises incluent du code source, des fichiers confidentiels, des historiques de conversations et des secrets informatiques (clés API, jetons d'authentification). Mistral AI n'a pas pu déterminer précisément le contenu volé. L'entreprise a envoyé cette notification le 24 décembre 2026, soit plusieurs semaines après les faits. Elle recommande aux utilisateurs de révoquer et de remplacer tous les identifiants sensibles.",
+        "description": "",
+        "title": "Cyberattaque : Mistral AI confirme une intrusion dans Vibe",
+        "url": "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+        "added": "2026-12-27"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Université de Californie (UC)",
         "domain": "universityofcalifornia.edu",
