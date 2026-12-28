@@ -1,6 +1,17 @@
 [
     {
         "date": "2026-12-24",
+        "victim": "Springer Nature",
+        "domain": "springernature.com",
+        "country": "DEU",
+        "summary": "Le géant de l'édition académique Springer Nature a dû mettre hors ligne certains de ses systèmes et plateformes suite à une cyberattaque détectée le 24 décembre. L'entreprise a pris cette mesure préventive et a confirmé que les données des clients n'ont pas été compromises, ni les archives de recherche. Les utilisateurs rencontrent actuellement des erreurs de service. Springer Nature travaille à rétablir l'accès aux plateformes (Nature, Springer Nature Link, BioMed Central, SNAPP) par étapes au cours de la semaine à venir, mais n'a pas encore précisé si les attaquants ont accédé aux systèmes ou si une demande de rançon a été faite.",
+        "description": "",
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "added": "2026-12-28"
+    },
+    {
+        "date": "2026-12-24",
         "victim": "H-E-B México",
         "domain": "heb.com",
         "country": "MEX",
