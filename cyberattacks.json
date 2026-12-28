@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-24",
+        "victim": "H-E-B México",
+        "domain": "heb.com",
+        "country": "MEX",
+        "summary": "H-E-B México a signalé un incident de sécurité sur ses plateformes d'achat en ligne (H-E-B et Mi Tienda del Ahorro). L'accès non autorisé a été détecté le 24 décembre et a conduit à la mise en pause préventive des applications et sites. L'enquête révèle que les informations de certains clients, telles que le nom, l'e-mail, le téléphone, l'adresse de livraison et l'historique des commandes, ont été compromises. Les données de paiement et les informations d'accès n'ont pas été affectées. H-E-B informe directement les utilisateurs concernés et conseille la vigilance face aux tentatives de phishing.",
+        "description": "",
+        "title": "Comunicado - H-E-B México",
+        "url": "https://hebmexico.com.mx/2026/12/27/comuniado-oficial-plataforma-de-compras-en-linea/",
+        "added": "2026-12-28"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Centrum Usług Logistycznych",
         "domain": "cul.com.pl",
