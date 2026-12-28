@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Centrum Usług Logistycznych",
+        "domain": "cul.com.pl",
+        "country": "POL",
+        "summary": "Le Centrum Usług Logistycznych (CUL), une entité du secteur des finances publiques spécialisée dans l'hôtellerie, la restauration et le service de traiteur, a été victime d'une cyberattaque par ransomware. L'incident, survenu le 18 décembre 2026, a entraîné le chiffrement des fichiers et des données du système comptable RAKS sur le serveur principal de CUL. Les données compromises incluent le nom de l'entreprise, le numéro NIP, l'adresse, le numéro de compte bancaire, le libellé du virement et le montant. CUL a immédiatement pris des mesures pour sécuriser les systèmes, a isolé le serveur affecté et travaille à la restauration des fonctionnalités sur un nouveau serveur. L'entreprise a notifié les autorités compétentes (CERT Polska, NASK, Préfecture de la Protection des Données Personnelles et la Police) et a alerté ses partenaires et employés sur les risques d'hameçonnage. Une reconstruction de l'infrastructure informatique est en cours. La cyberattaque a été revendiquée par Qilin le 25 décembre.",
+        "description": "",
+        "title": "Centrum Usług Logistycznych",
+        "url": "https://cul.com.pl",
+        "added": "2026-12-28"
+    },
+    {
         "date": "2026-12-24",
         "victim": "Bengaluru Electricity Supply Company (BESCOM)",
         "domain": "bescom.co.in",
