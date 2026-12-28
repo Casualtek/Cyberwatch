@@ -123532,14 +123532,19 @@
         ]
     },
     {
-        "victim": "ezpaybuildings.net",
+        "victim": "EZ Pay Buildings",
         "domain": "ezpaybuildings.net",
-        "country": "",
+        "country": "US",
         "timeline": [
             {
                 "date": "2023-09-28",
                 "type": "claimed",
                 "group": "lockbit3"
+            },
+            {
+                "date": "2026-12-08",
+                "type": "assessed",
+                "group": "play"
             }
         ]
     },
