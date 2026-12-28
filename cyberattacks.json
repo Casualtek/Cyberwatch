@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Dataiku",
+        "domain": "dataiku.com",
+        "country": "JPN",
+        "summary": "Dataiku a confirmé qu'un accès non autorisé par un tiers a eu lieu sur son service cloud, Dataiku Cloud. L'incident, survenu le 18 décembre 2026 (heure japonaise), a permis à un tiers d'accéder de manière illicite à une partie des données dans certains environnements clients. Dataiku a détecté l'anomalie le jour même, a bloqué l'accès du tiers et appliqué des correctifs. Des communications individuelles ont été envoyées aux clients affectés. À ce jour, aucune autre intrusion n'a été détectée sur les environnements des autres clients.",
+        "description": "",
+        "title": "Dataiku Cloudへの不正アクセスに関するお詫びとお知らせ",
+        "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224",
+        "added": "2026-12-28"
+    },
+    {
         "date": "2026-12-21",
         "victim": "Adesso SE",
         "domain": "adesso.de",
