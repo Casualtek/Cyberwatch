@@ -64511,6 +64511,18 @@
         ]
     },
     {
+        "victim": "CARSTAR",
+        "domain": "carstar.ca",
+        "country": "CA",
+        "timeline": [
+            {
+                "date": "2026-12-17",
+                "type": "assessed",
+                "group": "play"
+            }
+        ]
+    },
+    {
         "victim": "CARSTAR Business Group",
         "domain": "carstar.com",
         "country": "US",
