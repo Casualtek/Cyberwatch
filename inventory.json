@@ -129073,11 +129073,16 @@
     {
         "victim": "First Tek",
         "domain": "first-tek.com",
-        "country": "TW",
+        "country": "US",
         "timeline": [
             {
                 "date": "2026-08-04",
                 "type": "claimed",
+                "group": "play"
+            },
+            {
+                "date": "2026-07-30",
+                "type": "assessed",
                 "group": "play"
             }
         ]
