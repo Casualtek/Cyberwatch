@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-24",
+        "victim": "Bengaluru Electricity Supply Company (BESCOM)",
+        "domain": "bescom.co.in",
+        "country": "IND",
+        "summary": "La Bengaluru Electricity Supply Company (BESCOM) a subi une cyberattaque par ransomware de type LockBit 3.0 sur son serveur d'application SRTPV/DSPV hébergé sur Microsoft Azure. L'attaque, survenue le 24 décembre, a chiffré tous les fichiers, y compris la base de données MySQL 8.0, rendant l'application web et le site inaccessible. L'incident a été signalé aux autorités compétentes indiennes.",
+        "description": "",
+        "title": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-power-utilitys-server-hit-by-lockbit-30-ransomware-attack-fir-filed-4268484",
+        "added": "2026-12-28"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Dataiku",
         "domain": "dataiku.com",
