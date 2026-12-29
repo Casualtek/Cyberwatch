@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-28",
+        "victim": "Simple Mart Retail Co., Ltd.",
+        "domain": "simplemartretail.com",
+        "country": "TWN",
+        "summary": "Simple Mart Retail Co., Ltd. annonce le 28 décembre 2026 un incident cybersécurité : une réinitialisation anormale de mots de passe ayant modifié les mots de passe de certains comptes de membres, ainsi qu’un accès non autorisé à des systèmes de la filiale Sanyou Beauty & Wellness Marketing impliquant des données de membres et de commandes. La société et la filiale ont immédiatement activé les procédures de réponse et d’enquête, déposé les rapports requis, informé les membres, mis à jour les clés API et identifiants d’accès, désactivé les interfaces de données concernées et renforcé la vérification d’identité. Les investigations préliminaires ne montrent pas d’usage concret des détails transactionnels ni d’impact significatif sur les finances ou les opérations, et la société poursuit les contrôles, la surveillance des anomalies, la supervision des filiales et fournisseurs tiers et la sensibilisation des membres, sans réclamation d’assurance possible à ce stade.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=2&spoke_time=190654&spoke_date=20261228&co_id=2945",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-27",
         "victim": "Winbond Electronics Corporation",
         "domain": "winbond.com",
