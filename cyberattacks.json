@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-13",
+        "victim": "Rocky View County",
+        "domain": "rockyview.ca",
+        "country": "CAN",
+        "summary": "Rocky View County a été victime d’une cyberattaque par ransomware annoncée par le groupe Barracuda, débutée le 13 décembre 2026. L’incident a perturbé les services en ligne, les demandes de permis, les outils de cartographie, la délivrance de licences pour animaux et le traitement des paiements, et a entraîné l’annulation d’une audition publique prévue le 12 janvier 2027. Le groupe Barracuda a affirmé avoir exfiltré environ 1,5 million de fichiers, dont des documents budgétaires et des données de résidents, sans confirmation publique complète de la part du comté.",
+        "description": "",
+        "title": "Rocky View County affected by cybersecurity incident",
+        "url": "https://cjwe.ca/2026/12/21/rocky-view-county-hit-by-ransomware-attack-services-still-disrupted/",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-17",
         "victim": "Deutscher Akademischer Austauschdienst (DAAD)",
         "domain": "daad.de",
