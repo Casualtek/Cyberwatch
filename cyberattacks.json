@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-10",
+        "victim": "ABZ Zahnärztliches Rechenzentrum für Bayern",
+        "domain": "abz-zr.de",
+        "country": "DEU",
+        "summary": "Le ABZ Zahnärztliches Rechenzentrum für Bayern a été victime d'un cyberattaque ayant permis à des inconnus d'accéder à un portail partagé avec le DZR et l'AÄA. Les données concernées incluent des noms, dates de naissance, adresses, données de facturation telles que diagnostics et informations d'assurance, pour environ 730 000 factures et 6 600 clients, sans indication de fuite de données bancaires. L'incident a été détecté le 10 décembre 2026 et les autorités ont été informées, tandis que les patients sont invités à vérifier leurs factures.",
+        "description": "",
+        "title": "Zahnarzt-Rechenzentrum meldet Cyberangriff",
+        "url": "https://www.mainpost.de/bayern/cyberkriminalitaet-zahnarzt-rechenzentrum-meldet-cyberangriff-115932762",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-27",
         "victim": "Ville de Lausanne",
         "domain": "lausanne.ch",
