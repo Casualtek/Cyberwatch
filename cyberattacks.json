@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-19",
+        "victim": "Erie County",
+        "domain": "erie.gov",
+        "country": "USA",
+        "summary": "Le comté d'Erie (New York) a été victime d'une cyberattaque non réussie qui a affecté environ 20 des 100 serveurs du comté. L'incident, survenu samedi, a perturbé l'accès à certains systèmes, mais les experts ont pu l'arrêter avant des dommages importants et le comté n'a pas été rançonné. Le système a été remis en ligne lundi matin avec l'émission de nouveaux mots de passe, ce qui a causé des retards, tandis que l'origine en termes de modèle d'IA reste non déterminée.",
+        "description": "",
+        "title": "IT staff, cybersecurity specialists stop cyberattack on Erie County network",
+        "url": "https://spectrumlocalnews.com/nys/buffalo/technology/2026/12/21/it-staff--cybersecurity-specialists-stop-cyberattack-on-erie-county-network",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-13",
         "victim": "Rocky View County",
         "domain": "rockyview.ca",
