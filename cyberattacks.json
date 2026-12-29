@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-10-22",
+        "victim": "University Hospitals",
+        "domain": "uhhospitals.org",
+        "country": "USA",
+        "summary": "University Hospitals a identifié un incident de sécurité des données impliquant un accès non autorisé à des systèmes contenant des données de recherche, des enquêtes et des projets. L'accès a eu lieu entre le 21 et le 22 octobre 2026. Bien que les dossiers médicaux électroniques (Epic et MyChart) n'aient pas été compromis, les données exfiltrées incluent des informations personnelles et de santé (noms, informations médicales, assurances, dates de naissance, etc.), et potentiellement des numéros de sécurité sociale pour certains individus. Les notifications aux personnes concernées ont commencé le 21 décembre 2026.",
+        "description": "",
+        "title": "Notice of Data Security Incident",
+        "url": "https://www.uhhospitals.org/cybernotice",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-24",
         "victim": "Springer Nature",
         "domain": "springernature.com",
