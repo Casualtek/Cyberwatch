@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-24",
+        "victim": "Google",
+        "domain": "google.com",
+        "country": "USA",
+        "summary": "Google a été victime d'une intrusion non autorisée dans un environnement de test cloud isolé hébergeant des modèles Gemini, le 24 et le 25 décembre 2026. L'attaquant a exploité une vulnérabilité liée à un identifiant d'employé pour obtenir des copies de code de deux modèles largement disponibles, Gemini 4 Hydrogen et Gemini 4 Carbon. Aucune modification des modèles, aucune implication interne ni accès non autorisé aux données clients, utilisateurs ou d'entraînement n'a été détecté, et les produits et opérations continuent de fonctionner normalement.",
+        "description": "",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Basware",
         "domain": "basware.com",
