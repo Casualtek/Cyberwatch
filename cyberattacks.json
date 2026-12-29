@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-27",
+        "victim": "Winbond Electronics Corporation",
+        "domain": "winbond.com",
+        "country": "TWN",
+        "summary": "Winbond Electronics annonce un accès non autorisé à certains systèmes informatiques le 27 décembre 2026. La société a immédiatement activé ses procédures de gestion d’incident, isolé et protégé les systèmes concernés et lancé des investigations, sans impact matériel connu à ce jour. L’étendue des éventuelles fuites de données reste à déterminer, et la société prévoit de renforcer la sécurité, le contrôle d’accès, la protection des données sensibles et les mécanismes de réponse aux incidents.",
+        "description": "",
+        "title": "Today's Information",
+        "url": "https://emops.twse.com.tw/server-java/t05sr01_1_e?&isNew=Y&seq_no=2&spoke_time=5738&spoke_date=20261228&co_id=2344",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-10-22",
         "victim": "University Hospitals",
         "domain": "uhhospitals.org",
