@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-27",
+        "victim": "Ville de Lausanne",
+        "domain": "lausanne.ch",
+        "country": "CHE",
+        "summary": "Le service informatique de la Ville de Lausanne a détecté dimanche une cyberattaque, et une cellule de crise a été mise en place avec des experts de la Force d’intervention cantonale en cybersécurité et des partenaires externes. L’évaluation des impacts est en cours : le site lausanne.ch était hors service lundi et les infrastructures des Vélobox ne fonctionnent plus. L’incident intervient alors que les transports publics lausannois ont récemment subi une cyberattaque avec vol de données de clients.",
+        "description": "",
+        "title": "La Ville de Lausanne visée à son tour par une cyberattaque - Le Temps",
+        "url": "https://www.letemps.ch/cyber/cybersecurite/la-ville-de-lausanne-visee-a-son-tour-par-une-cyberattaque",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-18",
         "victim": "Carnegie Mellon University",
         "domain": "cmu.edu",
