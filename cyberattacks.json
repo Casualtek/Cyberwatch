@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Carnegie Mellon University",
+        "domain": "cmu.edu",
+        "country": "USA",
+        "summary": "Carnegie Mellon University a été victime d'une attaque assistée par intelligence artificielle sur ses systèmes informatiques, identifiée le 18 décembre 2026. L'incident a perturbé l'accès au réseau pour le personnel et les étudiants pendant la période de vacances d'hiver, et Duke University a également été affectée. Aucune donnée institutionnelle ou personnelle n'a été exfiltrée selon l'université, qui a restreint temporairement l'accès à distance avant de le rétablir progressivement.",
+        "description": "",
+        "title": "Carnegie Mellon University hit by AI-assisted cyber attack",
+        "url": "https://www.audacy.com/kdkaradio/news/local/carnegie-mellon-cyber-attack",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-19",
         "victim": "Erie County",
         "domain": "erie.gov",
