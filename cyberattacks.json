@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-17",
+        "victim": "Deutscher Akademischer Austauschdienst (DAAD)",
+        "domain": "daad.de",
+        "country": "DEU",
+        "summary": "Le Deutscher Akademischer Austauschdienst (DAAD), basé à Bonn, a été victime d'un cyberattaque le 17 décembre 2026. Les attaquants ont réussi à pénétrer dans certains services, dont un outil de monitoring et une plateforme d'enseignement et d'apprentissage, et ont probablement obtenu des adresses e-mail personnelles. Les plateformes concernées restent indisponibles pendant la restauration technique et la recherche des auteurs, tandis que la victime a informé la Landesdatenschutzbehörde et prévoit d'informer les utilisateurs.",
+        "description": "",
+        "title": "Nordrhein-Westfalen: Datenklau: DAAD in Bonn schaltet nach Cyberangriff Plattformen ab",
+        "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-datenklau-daad-in-bonn-schaltet-nach-cyberangriff-plattformen-ab-100.html",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-24",
         "victim": "Google",
         "domain": "google.com",
