@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-18",
+        "victim": "Basware",
+        "domain": "basware.com",
+        "country": "FIN",
+        "summary": "Basware, prestataire finlandais de facturation électronique utilisé par de grandes entreprises françaises (Michelin, VINCI, Carglass, Clarins, JCDecaux, LISI Group), a été victime d’une cyberattaque détectée le 18 décembre 2026, avec des alertes émises le 21 décembre et des conséquences confirmées pour certaines entreprises. Engie Belgique a suspendu temporairement ses échanges puis rétabli la connexion le 24 décembre ; Ramirent/Loxam a alerté sur des retards possibles de paiement et des données de fournisseurs, de facturation et de comptes utilisateurs potentiellement compromises, sans volume global confirmé. En France, aucun impact public confirmé sur les données des clients n’a été signalé à ce stade, mais des alertes concernent aussi GEODIS/SNCF, Alstom, Bemove, Islington et Europabank, et des avertissements de vigilance contre les fausses factures et les changements de RIB ont été lancés.",
+        "description": "",
+        "title": "frenchbreaches.com",
+        "url": "https://frenchbreaches.com/blog/basware-cyberattaque-facturation-electronique-france",
+        "added": "2026-12-29"
+    },
+    {
         "date": "2026-12-28",
         "victim": "Simple Mart Retail Co., Ltd.",
         "domain": "simplemartretail.com",
