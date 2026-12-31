@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "WellSky",
+        "domain": "wellsky.com",
+        "country": "USA",
+        "summary": "WellSky, dont le siège est à Overland Park (Kansas), a mis hors ligne jeudi 16 décembre 2026 ses plateformes de soins à domicile, d'hospice et de soins personnels en réponse à une activité suspecte. Les interruptions affectent l'ordonnancement électronique, la documentation des visites, la coordination des aidants et la vérification des salaires, tandis que le service Hospice & Palliative reste opérationnel. WellSky n'a pas précisé la nature de l'activité suspecte ni confirmé une compromission de données patients ou clients.",
+        "description": "",
+        "title": "WellSky takes home care platforms offline over cybersecurity concern",
+        "url": "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/",
+        "added": "2026-12-31"
+    },
+    {
         "date": "2026-12-10",
         "victim": "ABZ Zahnärztliches Rechenzentrum für Bayern",
         "domain": "abz-zr.de",
