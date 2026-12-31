@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-20",
+        "victim": "Wyoming",
+        "domain": "wyo.gov",
+        "country": "USA",
+        "summary": "Le gouvernement du Wyoming a mis hors ligne ses serveurs web dimanche après une cyberattaque détectée par les équipes de cybersécurité. L’incident a perturbé le site du gouverneur et plusieurs services en ligne du secrétaire d’État, qui supervise les élections, l’enregistrement des entreprises et la régulation des titres. Aucune donnée personnelle n’a été signalée comme compromise, et les équipes travaillent avec des partenaires pour investiguer et restaurer l’accès.",
+        "description": "",
+        "title": "Wyoming takes state websites offline after cyberattack",
+        "url": "https://dysruptionhub.com/wyoming-state-government-cyberattack/",
+        "added": "2026-12-31"
+    },
+    {
         "date": "2026-12-16",
         "victim": "WellSky",
         "domain": "wellsky.com",
