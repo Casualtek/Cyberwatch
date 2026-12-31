@@ -1,5 +1,16 @@
 [
     {
+        "date": "2026-12-16",
+        "victim": "FreshBooks",
+        "domain": "freshbooks.com",
+        "country": "USA",
+        "summary": "FreshBooks a été victime d'une menace de sécurité détectée le 16 décembre 2026, ce qui a conduit à la mise hors ligne de sa plateforme le 17 décembre. L'incident a perturbé la facturation, les paiements et la paie américaine, et les clients n'ont pas pu accéder aux informations clients, aux factures ni aux relevés comptables. Les services ont été rétablis le 20 décembre, sans indication que les données clients ont été compromises, et l'enquête continue.",
+        "description": "",
+        "title": "FreshBooks restores accounting and payroll after cyber threat",
+        "url": "https://dysruptionhub.com/freshbooks-cyber-threat-payroll-outage/",
+        "added": "2026-12-31"
+    },
+    {
         "date": "2026-12-20",
         "victim": "Wyoming",
         "domain": "wyo.gov",
